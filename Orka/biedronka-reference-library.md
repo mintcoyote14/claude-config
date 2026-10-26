@@ -8,7 +8,14 @@ Registry of every reference Artem has put on a Magnific board for Biedronka work
 
 **Updating from any session:** every session working on a Biedronka board reads this file first, then adds its own board's nodes (name, what it shows, source, scenes) and moves "Boards" status. Read → merge → write the full file back; never drop rows other sessions added.
 
-Last updated: 2026-10-13
+Last updated: 2026-10-26
+
+## MASTER reference board — `BIEDRONKA REFERENCES AP`
+Space `a3131796-7033-425b-8caf-351af6f6281e` (https://www.magnific.com/app/spaces/a3131796-7033-425b-8caf-351af6f6281e). **First place to take references from through MCP**: 288 downsized JPGs (long side ~1600 px, enough as refs), one creation node per file, node name = file name without extension. 14 group panels in a 4-column block (gaps 500 px between panels, 700 px between columns): col 1 SKLEP WEWN, SKLEP ZEWN, ELEWACJA I LOGO, GRADE, TORBY, ZAKUPY TORBA; col 2 LADA WEDLINY, MIESO, WARZYWA; col 3 KUCHNIA DOMOJEJIDE, RYBY, OWOCE; col 4 WIECEJ KADRY, OPAKOWANIA WEDLINY. Move a panel with `patch x/y` — its nodes move with it.
+- Index `D:\Claude\Orka\biedronka-master-board-index.tsv` (creation_id, group, name) — grep it, then add the creation to a working board with `spaces_add_creations` (identifier) and immediately patch its `layout` (relativeToNodeId + groupId) because new nodes land far away.
+- Originals: `D:\_AI_\REFERENCJE` (Artem's own, keeps growing; new files → upload downsized to the master board on request and append to the index), `D:\OTHER` (my sorted copies), `D:\_AI_` (older sources). Full-resolution is taken from disk when a project needs it.
+- Not uploaded: the two big `.mov` in `D:\_AI_\video`. `Papryka`/`papryka` are the same picture (case-insensitive name clash).
+- Adding to the board: `spaces_create_node` with `nodeType: creation`, `data.creationIdentifier`, `layout.groupId` = panel id (the panel auto-grids members; refit may shift neighbours, so add panels one after another with `relativeToNodeId` + `direction: below`).
 
 ## Boards
 | Board | Project | Date | Project doc |

@@ -6,7 +6,58 @@
 - [Не пропонувати рендер](feedback_no_render_offers.md) — рендер лише за командою, не питати
 - [Файли — клікабельними лінками](feedback_file_links.md) — markdown-лінки в панель застосунку, провідник не відкривати
 - [JTI03: версії войсоверу](jti03-voiceover-versions.md) — «варіант №3» = VO3 (All-Rounder, id 13), VO7 = Explore (id 23); що де стоїть і як замінити
-- [Дані Claude на D: (домашній ПК)](claude-data-on-d.md) — `C:\Users\tequi\.claude` = junction на `D:\ClaudeHome\.claude`; робочий ПК не переносимо
+- [Biedronka WIECEJ_CHARCUTERIE](biedronka-wiecej-charcuterie.md) — спот Артема, модель тоді Nano Banana 2 (тепер стілки на Seedream), борди/папки референсів, очікуємо скрипт
+- [Не звітувати про кредити](feedback_no_credit_reports.md) — Magnific: просто запускай, вартість не згадуй
+- [Дисципліна промптів](feedback_prompt_discipline.md) — короткі промпти, одна зміна за ітерацію, мало рефів, різні ракурси
+- [Charcuterie: базовий спот в AE](project_charcuterie_ae_master.md) — _MASTER/WIECEJ_CHARCUTERIE 30 с, стілки в genai\20261026, тайминг сцен
+- [Референси: REFERENCJE і D:\OTHER](reference_general_refs_folders.md) — загальні референси Артема й мої розкладені копії
+- [Дані Claude на D: (домашній ПК)](claude-data-on-d.md) — `~\.claude` = junction на `D:\ClaudeHome\.claude` на обох ПК (робочий з 03.11.2026); AppData не переносили
+- [Master ref board AP](reference_master_ref_board.md) — Magnific board with 288 Biedronka refs in 14 groups + local index
+- [MOJA_MA SNACKS/BEV/SWEETS](project_moja_ma_snacks.md) — пісенний спот 30 с, борд a314b572, лірика/аудіо 20261027
+- [Stills: касти, лук, полиці](feedback_stills_casting_look.md) — польський ринок, кіно+грейн, нові обличчя, соки на полицях, латинська розкладка
+- [Правка = базовий промпт, не gen-from-gen](feedback_rewrite_base_prompt_not_regen.md) — не ставити готову генерацію референсом; переписувати промпт генератора і запускати знову
+- [Не копіювати чужі борди Magnific](feedback_dont_copy_others_boards.md) — лише окремі ноди/зображення через add_creations, борд і так перенасичений
+- [Черга рендеру AE: не чистити](feedback_ae_render_queue_keep_old.md) — не clear_queue, старі DONE свого проєкту лишати; чужі успадковані прибирати
+- [MOJA_MA DETERGENTS/HYGIENE](project_moja_ma_detergents.md) — стілки Дар'ї, AE mojama_detergents_still_v001 у wiecej_detergents, мапа лірики
+- [Magnific: борди в папку Artem](reference_magnific_artem_folder.md) — Biedronka (1) → Artem, нові борди одразу туди
+- [Kling → AE: 25 fps + зайва секунда](feedback_kling_25fps_extra_second.md) — conform 25 після імпорту, duration з запасом +1 с (×0,96)
+- [Назви рендер-файлів (Piotr)](feedback_render_file_names_piotr.md) — список обов'язкових імен для випуску, перевіряти перед render.set_output
+- [Перейменовувати винесені генерації](feedback_rename_picked_generations.md) — Creation #N → PICK <шот> · опис, одразу при знаходженні
+- [Стілки: Seedream 5 Pro за замовчуванням](feedback_default_stills_model_seedream.md) — з 29.10 основна модель стілок, Nano Banana тягне в мадженту
+- [AE: спершу звірити відкритий проєкт](feedback_check_open_project_before_ae_ops.md) — Артем перемикає проєкти, ID збігаються; footage.replace не відкочується undo
+- [Нова винесена генерація замінює стару](feedback_replace_old_pick.md) — стару винесену ноду того ж шоту видаляти, працювати з новою
+- [Номер проєкту = номер рендеру](feedback_project_version_matches_render.md) — AE vNNN збігається з рендером vNNN; правки в версії надписують файл, нова версія = Save As + новий рендер
+- [Анімація над своєю стілкою](feedback_anim_above_still.md) — відео-шар одразу над стілкою шоту, стілку вимкнути
+- [LADA MIESNA: рефи для MEAT/Charcuterie](project_lada_miesna_refs.md) — таск замінити стілки на ладу з кампанії LADA, 12 рефів на борді MEAT, далі Charcuterie
+- [PET FOOD / Moja Biedronka PUPILE](project_pet_food_pupile.md) — 4 спота пес/кіт 15/30, KV жетона й картки, AE v004, борд PIES AP 01
+- [Генерації: чекати вибору перед вставкою в AE](feedback_wait_for_pick_before_ae_insert.md) — не вставляти всі нові варіанти в проєкт, лише винесену Артемом
+- [Ценувки робить Артем](feedback_pricetags_user_makes.md) — не згадувати в промптах, лишати місце, шукати схожий шаблон у NISKIE CENY, давати текст
+- [Magnific: правка = той самий генератор](feedback_magnific_blocks_panels.md) — переписати промпт у існуючій ноді й перезапустити, нові ноди лише впритул, без панелей
+- [Задачі по черзі](feedback_queue_tasks_sequentially.md) — нові доповнення посеред роботи ставити в чергу, не перемикатися
+- [Генерації запускати одразу](feedback_launch_generations_dont_wait.md) — не чекати завершення однієї перед запуском наступної
+- [Реф торби Biedronka](reference_biedronka_bag_ref.md) — з 26.11 НОВА торба A («i dużo więcej», creation eI4RMjKdqL, Dairy/Charcuterie), стара v005 лише для старих; реф у кожну стілку з торбою
+- [ВАЖЛИВО: інтер'єр магазину лише з рефів](feedback_store_interior_refs_never_from_scratch.md) — SKLEP WEWN на master-борді, не генерувати магазин з нуля
+- [Стисло, кадри не перевіряти](feedback_terse_no_frame_checks.md) — відповіді 1–3 речення, візуально кадри не оцінювати, Артем сам
+- [Варіанти: стілки по 3, відео по 1](feedback_variant_counts.md) — загальне правило для всіх спотів
+- [Генерації не з головної сесії](feedback_no_generation_in_main_session.md) — запускати лише у відповідних форках по спотах
+- [Кінцівка v015 (15 і 30 с)](reference_end_animation_v015.md) — таймінги шару: 15 с in 13,12; 30 с in 28,12; пастки імпорту
+- [Opoczno DC v010 (90 с)](project_opoczno_dc_v010.md) — чекаємо дрон-кадри Діогу і бріф Пьотра; Folia_002 замінено, DPX вимкнено
+- [Гілки: ноди, потім чекати команди на генерацію](feedback_branches_build_nodes_wait_generate_command.md) — у форках спершу ноди, генерацію (особливо відео) лише за командою Артема
+- [Назви дошок/нод англійською](feedback_english_board_node_names.md) — польська лише коли справді потрібно (бренд, напис, список Піотра)
+- [Без резервів mp4](feedback_no_mp4_backups.md) — рендер надписувати без бекапу, особливо на C:
+- [AE: папка __MASTER](feedback_ae_master_folder_name.md) — головні томи в `__MASTER` (два підкреслення), щоб була вгорі
+- [Розмір упаковки дуже важливий](feedback_pack_size_matters.md) — Biedronka-пакшоти: продукт у правильному масштабі до руки, 1 кг має виглядати як 1 кг; пачка ніколи не виходить за кадр і safe zones
+- [Python на робочому ПК](reference_python_work_pc.md) — Python312 per-user + pillow/numpy; кликати повним шляхом
+- [Відступи під винесені варіанти](feedback_board_spacing_for_picks.md) — генератори рядками з кроком 1000, List праворуч, далі вільно
+- [Więcej Dairy: поправки стіломатіку](project_wiecej_dairy_stilomatic_fixes.md) — лише стілки, борд Pavel_R a312b4f4, блоки KITCHEN / DAD-FRIDGE-STORE
+- [Старий PICK видаляти з борду](feedback_delete_superseded_pick_on_board.md) — після виносу нового шоту стару creation-ноду прибирати, список лишається
+- [PSD цінівок: Retain Layer Sizes](feedback_import_psd_retain_layer_sizes.md) — імпорт як COMP_CROPPED_LAYERS лише для названих файлів
+- [Piotr: 4 типи пакшотів](reference_piotr_packshot_categories.md) — hero / beauty / люди у фоні / top shot, дозум-відзум, перехід з божою корівкою
+- [Charcuterie: правки 24.11, стан на борді](project_charcuterie_corrections_2026-11-24.md) — 1a/1b/2c/overhead/4 + P1–P4 пакшоти, AE v10 ще не чіпали
+- [Правки: поправляти наявне, не вигадувати](feedback_correct_existing_not_invent.md) — польський асортимент, реалістичні пропорції, без хамону
+- [MOJA_MA FROZEN (Mrozonki)](project_moja_ma_frozen.md) — борд a34f9afb, F1–F12, AE v001 з Groceries v014, шляхи пачок/ценувок/морозилок у CNC
+- [AE: називати adjustment-шари за ефектом](feedback_name_adjustment_layers.md) — `ADJ Match Grain`, не «Adjustment Layer 4»
+- [Не перейменовувати чужі файли](feedback_dont_rename_foreign_files.md) — свої копії можна, чужі ні (output packshots)
 - [Garage spot-sharing app](garage-sharing-app.md) — E:\garage\app, PWA for 29a neighbours; layout 54–105, lifts, demo vs Supabase
 - [Garaż: публікація лише після погодження](feedback_garage_publish.md) — на сайт, у живу базу й функцію тільки після «так» і перевірки
 - [Сайт Warsaw Cheerleaders](wawcheers-site.md) — `G:\WAWCHEERS\Claude`; спершу польські сторінки, тексти за SEO-скілами й переклад потім, дизайн звіряти з UI-скілами
