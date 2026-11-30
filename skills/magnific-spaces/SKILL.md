@@ -115,6 +115,18 @@ Keyboard: `Enter`/`Space` selects a node, then arrow keys move it. Select an **e
 
 A Text node takes two clicks to reach: the first selects the node, the second puts the caret in its rich-text editor. Text sent after only the first click goes to the canvas as keyboard shortcuts, not into the node — so type a few words and confirm they landed before sending a long prompt. Send long text in one piece: the editor can expand into a full-screen view mid-way and drop focus, silently swallowing whatever is sent next. Read the whole body afterwards, not just the opening line.
 
+## House rules for Artem's boards
+
+Rules the user has given for this workflow; they override the generic habits above.
+
+- **Generate inside the Space, in nodes.** Build an `image-generator` (or `video-generator`), wire the source `creation` node into its reference port, and wire its output into a `List`. Do not generate outside with `images_generate` and drop the results in with `spaces_add_creations`: they land in the Personal project and often do not load on the board.
+- **The user looks at the results, not Claude.** Queue the generation, then stop. Do not call `creations_read`, `creations_show` or `video_view_frames` to judge the output, and do not wait on it with `creations_wait`/`spaces_run_status`. Look at a result only if the user asks, or if a check is needed to fix a failed run.
+- **Launch every needed generation at once**, do not wait for one to finish before starting the next.
+- **Stills: 3 variants** (`numberOfGenerations` 3). **Video: 1.**
+- **No credit reports.** Do not mention what a run costs.
+- **Node and board names in English** (Polish only when the name is literally Polish: a brand, text on the pack). Rename a `List` right away after what it holds (`Bauble text 2 lines · list`), never leave `List #N`.
+- **Leave room around the generators**: generator, its List to the right, and free space further right for the variants the user pulls out of the list.
+
 ## Reading someone else's board
 
 When you inherit a Space, read it in this order: what are the entry nodes (assets and prompts with no input), where do wires converge (those are the generators doing the real work), and what do the terminal nodes hold (the deliverables). The numbered node titles and the Status fields tell you what stage the job is at faster than opening every node.

@@ -1,0 +1,94 @@
+<!doctype html>
+<html lang="pl">
+<head>
+<meta charset="utf-8">
+<title>Biedronka · AI packshoty · podsumowanie 11–13.11.2026</title>
+<style>
+  @page { size: A4; margin: 16mm 16mm 16mm 16mm; }
+  body { font-family: "Segoe UI", Arial, sans-serif; font-size: 10.2pt; line-height: 1.42; color: #1d1d1f; }
+  h1 { font-size: 17pt; margin: 0 0 2mm; color: #c8102e; }
+  .sub { color: #666; margin-bottom: 6mm; font-size: 9.5pt; }
+  h2 { font-size: 12.5pt; margin: 6mm 0 2mm; padding-bottom: 1mm; border-bottom: 1.5px solid #c8102e; }
+  ul, ol { margin: 1mm 0 1mm 5mm; padding-left: 4mm; }
+  li { margin: 0.8mm 0; }
+  table { border-collapse: collapse; width: 100%; margin: 2mm 0; font-size: 9.6pt; }
+  th, td { border: 1px solid #d0d0d5; padding: 1.6mm 2.2mm; text-align: left; vertical-align: top; }
+  th { background: #f3f3f5; }
+  td:nth-child(2) { white-space: nowrap; }
+  tr.total td { font-weight: 700; background: #fff4f5; }
+  code { font-family: Consolas, monospace; font-size: 9pt; background: #f3f3f5; padding: 0 1mm; }
+  .note { color: #555; font-size: 9.2pt; }
+  h2, table { page-break-inside: avoid; }
+</style>
+</head>
+<body>
+<h1>Biedronka · AI packshoty w spotach</h1>
+<div class="sub">Podsumowanie 11–13.11.2026</div>
+
+<h2>Co zrobiliśmy</h2>
+<ul>
+  <li><b>11.11:</b> test formatu na W43B_1 (Gouda, Meltié, Olej): pierwsze packshoty AI, stillomatik i animatik.</li>
+  <li><b>12.11:</b> W43B_1 v2–v3: ujęcia sklepu, punktowe poprawki napisów, dopasowanie do cenówki, pierwsze wideo.</li>
+  <li><b>13.11:</b> W43B_1 v4 z premium metalowymi półkami oraz nowe packshoty do dwóch spotów: MOJA MA GROCERIES (4 produkty) i WIĘCEJ DAIRY (2 produkty + ujęcie archiwalne).</li>
+  <li>Gotowe rendery spotów: <code>X:\BiedronkaAITest_231450\output\</code> (foldery według dat).</li>
+</ul>
+
+<h2>Jak wygląda proces (na jeden produkt)</h2>
+<ol>
+  <li><b>Materiały:</b> wizka (zdjęcie opakowania), w razie potrzeby artwork do druku, klatka spotu z cenówką, referencja półki lub lodówki.</li>
+  <li><b>Kadr 4K:</b> AI generuje produkt w dłoni na rozmytym tle kategorii, 3 warianty; Artem wybiera jeden.</li>
+  <li><b>Przymiarka w spocie:</b> kadr od razu trafia do After Effects pod cenówkę i legal; jeśli produkt wchodzi na cenówkę, przesuwamy go.</li>
+  <li><b>Overscan:</b> AI dobudowuje brakujące krawędzie kadru po przesunięciu; szwy Artem poprawia w Photoshopie.</li>
+  <li><b>Punktowe poprawki:</b> AI przerysowuje drobne napisy z wizki lub artworku w wyciętych fragmentach (cropach), które wracają do kadru.</li>
+  <li><b>Wideo:</b> z poprawionego kadru 7 s w Kling 4K – dłoń żyje, produkt się nie obraca.</li>
+  <li><b>Spot:</b> wideo w AE i render do output. Wszystkie wideo AI są generowane w 24 fps, a spot jest w 25 fps, dlatego w After Effects każde wideo konformujemy do 25 fps (Interpret Footage).</li>
+</ol>
+<p class="note">Wybór wariantów i ocenę jakości robi Artem; generacje, wstawianie do AE, pliki i render wykonuje Claude.</p>
+
+<h2>Przeszkody przy wdrożeniu na taśmę</h2>
+<ul>
+  <li><b>Wideo jest nieprzewidywalne:</b> AI często obraca produkt w dłoni, pojawiają się wymyślone boki i teksty, czasem łamie się fizyka produktu (majonez chlupie jak mleko). Trudno to naprawić w compositingu, trzeba generować ponownie. Należy zakładać 2–3 próby na ujęcie.</li>
+  <li><b>Wideo przerysowuje napisy:</b> poprawki trzymają się w 100% tylko w nieruchomym kadrze. Kling trzyma napisy najlepiej, ale bez gwarancji.</li>
+  <li><b>Słabe wizki:</b> wizka 424 px nie pozwala AI odczytać tekstu. Potrzebne wizki w wysokiej rozdzielczości lub artwork do druku, a ich szukanie zajmuje czas.</li>
+  <li><b>Skala i położenie:</b> AI nie zna rzeczywistych wymiarów opakowania i nie trzyma dokładnego miejsca w kadrze. Potrzebne wymiary produktu, a pozycję względem cenówki dopracowujemy w AE.</li>
+  <li><b>Zmiany od agencji:</b> jeśli zmieni się cenówka lub legal (większy, w innym miejscu), łańcuch od kadru do wideo trzeba powtórzyć.</li>
+  <li><b>Poprawki klienta:</b> każda poprawka to nowy zestaw wariantów. Poprawianie „na” gotowym kadrze daje gorszy wynik niż ponowna generacja.</li>
+  <li><b>Praca ręczna zostaje:</b> szwy overscanu, maski poprawek i ostateczna ocena to ręczna praca w Photoshopie i AE.</li>
+</ul>
+
+<h2>Co trzeba uwzględnić</h2>
+<ul>
+  <li>Baza wizek: wizki HQ i artworki z rzeczywistymi wymiarami (wysokość, szerokość, waga).</li>
+  <li>Cenówka i legal dla każdego ujęcia z wyprzedzeniem od agencji, żeby od razu generować pod nie.</li>
+  <li>Zatwierdzone referencje półek, lodówek i dłoni dla każdej kategorii, żeby spoty były spójne.</li>
+  <li>Jedna osoba zatwierdzająca kadr przed uruchomieniem wideo, bo wideo jest najdroższe.</li>
+  <li>Zapas budżetu na powtórki wideo.</li>
+</ul>
+
+<h2>Czas</h2>
+<table>
+  <tr><th>Dzień</th><th>Praca</th><th>Czas</th></tr>
+  <tr><td>11.11</td><td>test formatu, 3 produkty</td><td>~1 dzień roboczy (bez pomiaru godzinowego)</td></tr>
+  <tr><td>12.11</td><td>W43B_1 v2–v3</td><td>~7 h (10:00–17:00)</td></tr>
+  <tr><td>13.11</td><td>W43B_1 v4 (3 produkty, z porównaniem modeli wideo)</td><td>~4 h</td></tr>
+  <tr><td>13.11</td><td>GROCERIES, 4 produkty do gotowego spotu</td><td>~2,5 h</td></tr>
+  <tr><td>13.11</td><td>DAIRY, 2 produkty do gotowego spotu</td><td>~1,5 h</td></tr>
+</table>
+<p>Na dopracowanym procesie jeden produkt od briefu do gotowego wideo w spocie to ok. <b>40–60 min</b> plus praca Artema w Photoshopie.</p>
+
+<h2>Kredyty Magnific</h2>
+<table>
+  <tr><th>Dzień</th><th>Kredyty</th><th>Na co poszło najwięcej</th></tr>
+  <tr><td>11.11</td><td>~40 000</td><td>pierwsze kadry i wideo Seedance</td></tr>
+  <tr><td>12.11</td><td>~100 500</td><td>wideo Seedance (5 530 za 7 s) i powtórki</td></tr>
+  <tr><td>13.11</td><td>~102 600</td><td>porównanie wideo 4K (Seedance 12 320 vs Kling 2 660 za 7 s), testy Kling z obrotem produktu</td></tr>
+  <tr class="total"><td>Razem</td><td>~243 000</td><td></td></tr>
+</table>
+<ul>
+  <li>13.11: stille, overscany i poprawki ~23 000; wideo ~79 600 (w tym Seedance 4K ~37 000).</li>
+  <li>Obecnie jeden produkt na Kling 4K (1–2 próby wideo) kosztuje <b>~5 000–8 500 kredytów</b>; wideo to 60–70% ceny.</li>
+  <li>Seedance 4K to samo ujęcie kosztowałoby ~13 000–25 000 i gorzej trzyma napisy.</li>
+</ul>
+<p class="note">Kwoty za 12.11 i 13.11 pochodzą z dziennika pracy, za 11.11 z podsumowania tego dnia; wszystkie są przybliżone.</p>
+</body>
+</html>

@@ -1,0 +1,5 @@
+fitted by measurement: outpaint scale 1.09193, original at 250.3,138.6
+outpaint AI 5504x3072 -> canvas 6010x3354 (planned 6007x3379, AI crop 0.0,0.0)
+original at 250,139
+layers: original | outpaint (AI)
+saved X:\BiedronkaAITest_231450\vfx\shots\AP\source\20261113\V4_DAIRY_MLEKO_archiveSleeve_4k_var3_overscan110.psd 6010x3354; in AE: same scale as planned, position = comp centre

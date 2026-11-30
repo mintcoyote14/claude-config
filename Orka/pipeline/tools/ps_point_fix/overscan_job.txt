@@ -1,0 +1,13 @@
+CANVAS_W=6054
+CANVAS_H=3406
+ORIG_X=275
+ORIG_Y=52
+PREVIEW_W=5504
+PREVIEW_H=3097
+OVERSCAN=1.1
+ORIGINAL=X:/BiedronkaAITest_231450/vfx/shots/AP/source/20261113/V4_GOUDA_far_4k_var3_PSfix.png
+OUT_PSD=X:/BiedronkaAITest_231450/vfx/shots/AP/source/20261113/V4_GOUDA_far_4k_var3_overscan110.psd
+OUTPAINT1=C:/Users/A7069~1.POP/AppData/Local/Temp/claude/9c888c795717402e/c40685fb-7133-489f-8bb1-4e8cccbb9161/scratchpad/os4k_gouda/op1.png
+OUTPAINT2=C:/Users/A7069~1.POP/AppData/Local/Temp/claude/9c888c795717402e/c40685fb-7133-489f-8bb1-4e8cccbb9161/scratchpad/os4k_gouda/op2.png
+OUTPAINT3=C:/Users/A7069~1.POP/AppData/Local/Temp/claude/9c888c795717402e/c40685fb-7133-489f-8bb1-4e8cccbb9161/scratchpad/os4k_gouda/op3.png
+PLANSZA=C:/Users/A7069~1.POP/AppData/Local/Temp/claude/9c888c795717402e/c40685fb-7133-489f-8bb1-4e8cccbb9161/scratchpad/os4k_gouda/ae_plansza.png

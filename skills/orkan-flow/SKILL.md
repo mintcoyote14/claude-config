@@ -1,0 +1,76 @@
+---
+name: orkan-flow
+description: "Use when generating images or video through Orkan-x Flow (the studio's node app, .ofl documents) with Artem: writing Flow nodes (prompt + model + references) as snippets, running the Flow board (localhost:8766) where he picks takes and leaves notes, the «📨 Ask Claude» watcher, copying picks into genai with ORKA Katalog names, and the Biedronka 2027 WIECEJ / MOJA MA packshot rules."
+---
+
+# Orkan-x Flow with Claude
+
+Orkan-x Flow is the studio's desktop node app for AI generation (Seedream, Seedance, Nano Banana, GPT Image, Ideogram, FLUX via Magnific). It has **no API for Claude**. The bridge is the **clipboard**: Claude writes nodes as a *snippet*, Artem pastes it into Flow (Ctrl+V) and presses Generate; Flow's job records on disk feed the **Flow board**, where Artem picks takes and writes notes.
+
+Division of work (Artem's rule): **he gives the request, Claude writes the prompt and picks the model/parameters, he picks the generations.** Talk to him in Ukrainian («ти»), spot names as-is (WIECEJ DAIRY, MOJA MA FROZEN…).
+
+## Where things are
+
+| What | Path |
+|---|---|
+| Tools folder | `X:\BiedronkaMojaMaWiecej2027_233050\vfx\shots\PRODUCTION\GEN_AI\LOKACJA_SKLEP\TESTY\ARTEM\_tools` |
+| Snippets (Claude's nodes) | `_tools\snippets\*.json` — one file per round, e.g. `WIECEJ_DAIRY_packshots_v3.json` |
+| Board state (picks, notes, targets) | `X:\BiedronkaMojaMaWiecej2027_233050\production\PROJEKT_ORKAN\GRUDZIEN\ARTEM\_flow_board.json` |
+| Ask-Claude request | same folder, `_claude_request.json` |
+| Flow document we paste into | `...\PROJEKT_ORKAN\GRUDZIEN\AP_001.ofl` (gzip JSON, format orkan-flow v7) |
+| Flow job records | `%APPDATA%\orkan-flow\jobs\<id>\job.json` + `output-N.*` (read-only) |
+| Flow app | `%LOCALAPPDATA%\Programs\orkan-x-flow` (`resources\app.asar` = source, for lookup only) |
+| Workflow doc (UA) | `TESTY\ARTEM\ORKAN_FLOW_robota_z_Claude.md`; packshot plan `TESTY\ARTEM\PACKSHOTY_WIECEJ_plan.md` |
+| ORKA Katalog (Artur) | shortcut `X:\BiedronkaMojaMaWiecej2027_233050\ORKA_Katalog.lnk`, docs `vfx\assets\PRODUKTY\PROGRAM\v03\CZYTAJ.txt` |
+
+**Never:** edit an `.ofl` (Flow may have it open — read only), read the central Flow config/credentials (`X:\3d_storage\orkan-flow\config`), call model providers directly (that bypasses Flow's accounting). Drive X: is the company server — no overwrites, no deletes except files you just created, MD5 after copies.
+
+## The loop
+
+1. **Request** from Artem (e.g. "5 packshots for WIECEJ FISH").
+2. **Gather**: the spot's latest render/AE edit (price-card slots, locations), product pack photos (`vfx\assets\PRODUKTY\WIZKI_PNG_PSD`, client packshots `client\20261125_PACKSHOTY`, frames from the edit), style refs (`X:\BiedronkaAITest_231450\production\packshots\NA_CC` — client-approved packshot look). Look at the images (contact sheets) before writing.
+3. **Write a snippet** `_tools\snippets\<NAME>_vN.json` (format in `references/snippet-and-presets.md`), validate it (all ref files exist, `flow_clip.build` runs).
+4. Artem opens the board → **Claude nodes** → *Copy to clipboard* → Ctrl+V in Flow → Generate. The board places each version as a new column right of everything on the page, refs wrapped in a Flow group named after the version (`label`).
+5. Takes appear on the board live. Artem presses **★** (copies the take into genai with the ORKA name), writes **notes**, then presses **📨 Ask Claude**.
+6. Claude's watcher wakes → read the new notes + look at the takes → write the next version → mark the request done with one reply per note → re-arm the watcher.
+
+**Versioning rule:** if the latest version's nodes have **not been generated yet** (no job with that `_gen_vN` sourceName in the jobs folder), add the new fixes into **that same snippet** — don't make a new file per note. Start vN+1 only after vN was generated. Put only the shots that change into the new version.
+
+## Running the board
+
+- In the D:\Biedr project: `preview_start` with name `flow-board` (`.claude\launch.json`).
+- Elsewhere: add the same launch config (`uv run --quiet --script <tools>\flow_board.py`, port 8766) or run it in the background with Bash. **Never** run `flow_board.py` in the foreground or with extra args — it is a server and blocks.
+- After editing `flow_board.py` or `flow_clip.py` restart the server; `flow_board.html` changes need only F5.
+
+Board features (for answering Artem's questions): rows per generator node, version tabs All/v1/v2… (newest by default), ←→ takes / ↑↓ shots / P pick-unpick / N note / H hide / Esc, lightbox with prompt+refs, ★ toggles (unpick deletes the board's own genai copy, no dialog), "★ also: V01 · v3 ✕" shows/removes picks of the same shot in other versions, 💬 Notes panel (● not sent / ⏳ sent / ✓ Claude did it + reply), ✎ on a row overrides the genai target name. The browser's own `confirm()` is blocked in the Claude browser pane — the board uses in-page dialogs.
+
+## «📨 Ask Claude» watcher
+
+Keep one watcher running in the background while Artem works on the board:
+
+```
+py -I "<tools>\wait_request.py"          # run_in_background; exits when a request arrives, prints REQUEST + NOTE lines
+```
+
+When it fires:
+
+```
+py -I "<tools>\claude_status.py" working "reading notes"
+... read notes, look at the takes (job output-N files), write/update the snippet ...
+py -I "<tools>\claude_status.py" done "v4 nodes ready (Claude nodes)" --reply <jobId:i> "v4: what changed" [--reply ...]
+```
+
+then start `wait_request.py` again. `claude_status.py keep --reply …` adds replies without touching status. The watcher lives only as long as the session; in a new session start it when Artem says «запусти вотчер борду».
+
+## Picks → genai (ORKA Katalog naming)
+
+★ copies the take to `vfx\shots\2027\<KAMPANIA>\<KATEGORIA>\<MIESIAC>\genai\<KAMPANIA>_<KATEGORIA>_<MIESIAC name>_<PRODUKT>_Vnn.png` (e.g. `WIECEJ_DAIRY_STYCZEN_MLEKO_V01.png`), versions continue from the highest in the folder, never overwrite, MD5-checked. The target comes from the **generator node name**, so name gen nodes `<KATEGORIA>_Pnn_<produkt>_gen[_vN]` (e.g. `FISH_P03_losos_rodzinna_porcja_gen_v2` → WIECEJ / FISH / 01_STYCZEN / LOSOS_RODZINNA_PORCJA). Default month: 01_STYCZEN. Shots without a category in the name (tests) go to the picks folder. Don't write Artur's catalog CSV — his program picks up new genai files by itself. Other people's files in genai (e.g. Artur's `SER_V01…V23`) are not ours: don't touch them.
+
+## Prompts
+
+Write prompts for the chosen model in its own format (load `nano-banana-prompting`, `gpt-image-prompting`, `seedance-prompting` as needed). Refs are wired to the generator's `references` port in order — refer to them in the prompt as "image 1, image 2…" in that order. For packshots follow `references/packshot-rules-2027.md` (life situation, pack on the left out of the overlays, hand works on the food, no pouring, no steam, flat packs → top shot…).
+
+## References
+
+- `references/snippet-and-presets.md` — snippet JSON format, presets and their parameters, clipboard/paste facts learned from Flow's code.
+- `references/packshot-rules-2027.md` — Biedronka 2027 packshot rules and Artem's accumulated notes.

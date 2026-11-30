@@ -13,6 +13,7 @@
 - [Референси: REFERENCJE і D:\OTHER](reference_general_refs_folders.md) — загальні референси Артема й мої розкладені копії
 - [Дані Claude на D: (домашній ПК)](claude-data-on-d.md) — `~\.claude` = junction на `D:\ClaudeHome\.claude` на обох ПК (робочий з 03.11.2026); AppData не переносили
 - [Master ref board AP](reference_master_ref_board.md) — Magnific board with 288 Biedronka refs in 14 groups + local index
+- [WIECEJ_MEAT spot](project_wiecej_meat.md) — scenes, board a3134d2d, waiting for Kraina Mięs Nature packshot
 - [MOJA_MA SNACKS/BEV/SWEETS](project_moja_ma_snacks.md) — пісенний спот 30 с, борд a314b572, лірика/аудіо 20261027
 - [Stills: касти, лук, полиці](feedback_stills_casting_look.md) — польський ринок, кіно+грейн, нові обличчя, соки на полицях, латинська розкладка
 - [Правка = базовий промпт, не gen-from-gen](feedback_rewrite_base_prompt_not_regen.md) — не ставити готову генерацію референсом; переписувати промпт генератора і запускати знову

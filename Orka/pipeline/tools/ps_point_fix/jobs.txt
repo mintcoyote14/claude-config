@@ -1,0 +1,2 @@
+DOC=V4_GOUDA_far_4k_var3.psd
+01|X:\BiedronkaAITest_231450\vfx\shots\AP\genai\20261113\crop\V4_CROP_GOUDA_01_labelTop_textfix_nanobanana_v3.png|0|0|1173|fix v3 (colour-locked, all lettering)

@@ -36,3 +36,11 @@
 - [JTI03: папка фіналів і правила рендеру](jti03-final-folder-and-render-rules.md) — `_out\final`, версія з субтитрами як у тизері, один шматок на папку (нумерація кадрів)
 - [Magnific: спершу уточнити акаунт](magnific-confirm-account-before-generation.md) — перед генерацією/апскейлом спитати акаунт; не мовчки міняти конектор (27.11 помилка на ≈100 тис. кредитів)
 - [JTI03: редакторські скорочення — спершу питати](jti03-editorial-cuts-ask-first.md) — не різати цитати самому; запропонувати речення з таймінгами; техн. нотатки про TZ/ripple
+- [Помилки збірки 27.10: PREVIEW 50% і стікери](biedronka-spot-assembly-mistakes-2026-10-27.md) — Opacity через property.set; стікер зсувати, не обрізати
+- [Чужі споти — за нашою інструкцією](biedronka-colleague-spots-follow-our-scheme.md) — правлячи спот колег, доводити оферту до нашої схеми + чекліст
+- [Перевіряти файли агенції](biedronka-check-agency-files.md) — розміри, краї альфи, зайві шари, fps, legal; агенція часто помиляється
+- [Зведення правил пайплайну Biedronka](biedronka-pipeline-rules-summary.md) — єдиний чекліст у skill references/pipeline-rules.md
+- [Жодної російської мови](no-russian-language.md) — категорично, ніколи, за жодних обставин; записано й у CLAUDE.md
+- [Нові шаблони 11.2026 (v11 - demo, Fresh v13 - beta)](biedronka-new-templates-2026-11.md) — Cenowka N комп-и, бампер без порожнього кадру; що ще перевірити
+- [Лінк на фрейми після рендеру](biedronka-render-link-always.md) — завжди давати повний шлях до папки з кадрами
+- [Magnific: генерую в Space, результат дивиться користувач](magnific-user-views-results.md) — генератор+List у ноді, без creations_read, без кредитів; зведено в skill magnific-spaces

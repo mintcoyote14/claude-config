@@ -1,0 +1,20 @@
+﻿Test AI, 12.11 – drobny tekst na opakowaniach
+
+Sprawdziłem range Meltié i Olej z nowym wyglądem półki: porównałem je z wizkami w skali 1:1.
+
+Co AI zachowuje: logo i duże nazwy produktów (Meltié, Wyborny Olej, VANILLA MOUSSE, JELLY & CHOCOLATE, DARK CHOCOLATE 70%, RZEPAKOWY, SŁONECZNIKOWY, 1 L).
+
+Czego nie zachowuje: całego drobnego tekstu. Z daleka wygląda jak napis, ale z bliska to zmyślone litery:
+- „PODNIEBNE MLECZKO” → „POONIZEHE HEECANO”
+- „GALARETKA W CZEKOLADZIE” → „CALCBETKA W OEEPOTAOTIE”
+- „DARK 64% COCOA” → „OAUB BOA GARDO”
+- „Idealny do pieczenia, smażenia i grilla” → „inesesis do ysuectwer…”
+- w tabelce wartości odżywczych „6% RWS” zamieniło się w „83%”
+
+Wniosek: napisów mniejszych niż ok. 2–3% wysokości kadru AI w ogóle nie odtwarza. Przy „filmowym” range’u trzeba je odtwarzać compositingiem z oryginalnych wizek, dopasowując światło i perspektywę. To dodatkowa praca przy każdym ujęciu.
+
+Warunek: potrzebujemy wizek w wysokiej rozdzielczości. W obecnych drobny tekst jest rozmyty już w samej wizce.
+
+Dodatkowo AI przesuwa kolory (olej wyszedł bursztynowy, butelka z pestek winogron ciemniejsza niż na wizce). To też poprawiamy w compositingu.
+
+Przykłady w załącznikach: text_compare_meltie.jpg, text_compare_olej.jpg (u góry wizka, pod spodem AI).

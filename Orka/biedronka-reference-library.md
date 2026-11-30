@@ -8,7 +8,7 @@ Registry of every reference Artem has put on a Magnific board for Biedronka work
 
 **Updating from any session:** every session working on a Biedronka board reads this file first, then adds its own board's nodes (name, what it shows, source, scenes) and moves "Boards" status. Read → merge → write the full file back; never drop rows other sessions added.
 
-Last updated: 2026-10-26
+Last updated: 2026-11-30 (added the 2027 campaign sources on X:)
 
 ## MASTER reference board — `BIEDRONKA REFERENCES AP`
 Space `a3131796-7033-425b-8caf-351af6f6281e` (https://www.magnific.com/app/spaces/a3131796-7033-425b-8caf-351af6f6281e). **First place to take references from through MCP**: 288 downsized JPGs (long side ~1600 px, enough as refs), one creation node per file, node name = file name without extension. 14 group panels in a 4-column block (gaps 500 px between panels, 700 px between columns): col 1 SKLEP WEWN, SKLEP ZEWN, ELEWACJA I LOGO, GRADE, TORBY, ZAKUPY TORBA; col 2 LADA WEDLINY, MIESO, WARZYWA; col 3 KUCHNIA DOMOJEJIDE, RYBY, OWOCE; col 4 WIECEJ KADRY, OPAKOWANIA WEDLINY. Move a panel with `patch x/y` — its nodes move with it.
@@ -24,6 +24,7 @@ Space `a3131796-7033-425b-8caf-351af6f6281e` (https://www.magnific.com/app/space
 | **MojaMa AP 01** | "Do mojej idę" Stilomatic 3 — "Moja ma" song | 2026-09-22 → 23 | `biedronka-do-mojej-ide-style-guide.md` — 14 scenes prompted, nodes logged below |
 | **Torba AP 01** | Stillomatic "Ma / torba z Biedronki" | 2026-09-23 | `biedronka-stillomatic-ma-torba-shotlist.md` |
 | **Kurs Grill AP 01** | "Więcej, taniej" 2027 — stillomatics KURS 30" + GRILL 30" | 2026-10-13 | `biedronka-stillomatic-kurs-grill-shotlist.md` — 12 scenes, v1 generated |
+| **WIECEJ_MEAT AP 01** | "Więcej" MEAT stillomatic, only the V.O. part: sirloin steak, tatar, store (meat cooler + counter), final close-up of Kraina Mięs Nature chicken breast | 2026-10-26 | space a3134d2d-e396-4972-a8f3-78390fbd60ba; refs from the master board (MIESO, lada, 01123 Kraina Mięs, kitchen frames); Nature packshot to come from Weronika |
 
 Below: Cafedor = Cafedor AP 01, MojaMa = MojaMa AP 01, Torba = Torba AP 01, KursGrill = Kurs Grill AP 01.
 
@@ -120,6 +121,20 @@ Store layout rule (Artem): the Kraina Mięs meat counter always stands in a corn
 |---|---|---|
 | `stb grandpa` | Older man, grey hair, white beard, grey knitted sweater (storyboard) | Cafedor |
 
+## 2027 campaign (MOJA MA / WIECEJ) — reference sources on X:
+Project `X:\BiedronkaMojaMaWiecej2027_233050`, stillomatics/edits in `X:\BiedronkaAITest_231450`. Files on X: are read-only for us: copy/downscale what a board needs, never write into these folders. Generation mostly runs in Orkan-x Flow (skill `orkan-flow`); same sources work for Magnific boards.
+
+| Source | What it is | Use for |
+|---|---|---|
+| `vfx\assets\PRODUKTY\STILL_SHOT_KAMEROWE\KATALOG_20261129\` | 995 sharp 1920×1080 stills from the 2026-11-29 shoot (real store). `_INDEX.csv` (`;` file;source_frame;reviewed_frame;section;shot;people;product;tags;note), `_PRZEGLAD\` contact sheets; folders `01_DZIALY` (NABIAL, SPOZYWCZE_SUCHE, KAWA_HERBATA, OWOCE_WARZYWA, KASA, MROZONKI, WEDLINY_LODOWKA, CHEMIA_PAPIER, PIECZYWO, KOSMETYKI, ZWIERZETA), `02_RAKURSY` (WIDE_ALEJKA, MEDIUM_POSTAC, POV_WOZEK, TOP, POLKA_PRODUKT, DLON_PRODUKT, LOW_PRODUKT_FG, TASMA_KASA, CLOSEUP_TWARZ), `03_AKTORZY`, `04_SWIATLO_LOOK`, `05_PRODUKTY`, `06_TOP_PICK`, `07_TLO_PUSTE_NA_PACKSHOTY` (100 empty store backgrounds), `08_TORBA_WOZEK`. Agent notes `AGENTS.md`, Polish guide `INSTRUKCJA_PL.md` one level up | **First choice for any store interior / in-store packshot** (2027 store look, shelves, freezers, checkout, light). Cast = benchmark talent → composition/camera/light only, never faces. Gaps: meat/fish counters, exterior → master board `BIEDRONKA REFERENCES AP` / `D:\_AI_\REFERENCJE` |
+| `X:\BiedronkaAITest_231450\production\packshots\NA_CC\` (from `NA_CC.zip`) | 39 approved-direction packshots: kefir + pancakes, Gouda sandwiches/toast, pstrąg, łosoś, winogrona, awokado, grill, store exits; warm low window light, wood/stone counters, ultra-wide 10–12 mm at the counter, top shot / POV | **Packshot approach** (product in a life situation, hand on the food). Don't copy their kitchens (WIECEJ uses the spot's locations) or packs placed top-left |
+| `client\20261125_PACKSHOTY\` | Client-facing packshots 25.11: KEFIR (+hero), BONITKI, KREWETKI, PSTRĄG, SERY, PARÓWKI, WINOGRONA JASNE, AWOKADO, FILET KURCZAK, QUEEN, EDEN; `DO_PREZENTACJI\HOME|STORE` | Exact pack look for those products, price-card layout |
+| `vfx\assets\PRODUKTY\WIZKI_PNG_PSD\` | Product pack photos (wizki) by brand folder + `Packshoty\` (numbered jpg, Marinero shrimps/trout PSD…); numbers → brand in `vfx\assets\PRODUKTY\PROGRAM\KATALOG\_wizki.csv` | Pack references (copy text exactly) |
+| `production\20261121_produkty_styczen\PRODUKTY NA STYCZEŃ (na bazie planu z 01.2026).xlsx` | Product list per category (RYBY, DAIRY, MIĘSO, CHARCUTERIE, OWOCE/WARZYWA… + "sposób przedstawienia") | Which products a packshot round covers |
+| `vfx\shots\2027\<KAMPANIA>\<KATEGORIA>\<MM_MIESIAC>\genai\` | Picked generations named by ORKA Katalog (`WIECEJ_DAIRY_STYCZEN_MLEKO_V01.png`); Artur's program `X:\BiedronkaMojaMaWiecej2027_233050\ORKA_Katalog.lnk` | Approved/picked stills of the campaign; Artur's SER_V01–V23 in DAIRY are his |
+| AITest spot folders, e.g. `X:\BiedronkaAITest_231450\vfx\shots\RYBY\source\WIECEJ_FISH_v007_reduce\(Footage)\IMAGES…`, `…\Wiecej Dairy\genai\20261123\`; renders `X:\BiedronkaAITest_231450\output\<YYYYMMDD>\` | Stillomatic frames of each 30" spot (locations, cast, current packshots and price-card slots) | WIECEJ location consistency: packshot backgrounds come from these |
+
 ## Still missing (asked, not yet supplied)
 - Torba AP 01: skyr pack (scene 7), checkout/receipt (10).
+- 2027 WIECEJ FISH: pack photos for ŁOSOŚ ŚWIEŻY PORCJA, PSTRĄG ŁOSOSIOWY, MINTAJ FILET (January list) — only DORSZ / PSTRĄG patroszony / KREWETKI gotowane / ŁOSOŚ porcja rodzinna exist.
 - MojaMa AP 01: nothing outstanding — all nodes used on that board are logged above.
