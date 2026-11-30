@@ -1,0 +1,10 @@
+- [Biedronka LAB stillomatic](biedronka-lab-stillomatic.md) — files on X:\BiedronkaAITest_231450\...\Biedronka_Lab\source, Magnific board id, panel structure
+- [Magnific board layout preference](magnific-board-layout-preference.md) — refs panels on top, generator column per spot, List right, 3 gens, no cost talk
+- [Orkan / Orkan-x Flow](orkan-mcp.md) — Orkan = Electron node app with .ofl docs; old orkan-x.app Replicate API; test/doc folders on X:. Full workflow now in user skill `orkan-flow` (source D:\Claude\skills\orkan-flow, git-synced; ~/.claude/skills/orkan-flow is a junction) — keep it updated when the board/rules change
+- [Packshot rules 2027](packshot-rules-2027.md) — approved packshot approach: everyday scene + person action, hero product wide lens, store bg for in-store, 1-2 products for promo, WIECEJ location-consistent
+- [ORKA Katalog naming](orka-katalog-naming.md) — Artur's program link, shots\2027 folder tree, KAMPANIA_KATEGORIA_MIESIAC_OPIS_Vnn file names
+- [Merge pending Flow nodes](feedback-flow-nodes-merge.md) — not-yet-generated vN gets new fixes added, no separate snippet per note
+- [«випусти» = render](feedback-vypusty-render.md) — «випусти» means queue AND start the AE render myself
+- [One version per spot](feedback-one-version-per-spot.md) — fixes overwrite the same .aep/render; new version only on Artem's command
+- [Spot names untranslated](feedback-spot-names.md) — write WIECEJ / MOJA MA / DAIRY etc. as-is in chat, never translate
+- [Shoot 2026-11-29 reference catalog](shoot-20261129-reference-catalog.md) — USE for new shots: 995 sharp stills on X: (vfx/assets/PRODUKTY/STILL_SHOT_KAMEROWE), how to pick refs, rules
