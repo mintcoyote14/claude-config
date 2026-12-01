@@ -1,0 +1,23 @@
+---
+name: ai-video-edit-pipeline
+description: "Approved pipeline for AI edits of shot footage (AE section → 24 fps cut → Seedance edit in Orkan Flow with assets, preferred, or Magnific → back in AE at 25 fps); full steps in user skill ai-video-edit"
+metadata:
+  node_type: memory
+  type: project
+  originSessionId: 0f9cee4a-5bd4-4cf7-a901-9b0abc8a8a93
+  modified: 2026-12-01T10:42:21.972Z
+---
+
+Artem approved (2026-12-01) the pipeline for changing things in live-action footage: AE project (ask him which one each time) → cut the section → encode 24 fps frame-for-frame (seconds×24+1) → Seedance 2.5 edit → take into `offline\<TASK>_DO_AI\ai` → import in AE, conform 25 fps, layer over the original.
+
+Two routes, **Flow preferred**: (A) Orkan Flow — Claude writes a snippet, Artem pastes it via the board's clipboard copy and converts the video + photos to assets himself (assets get past BytePlus's real-person filter), then generates; (B) Magnific Modify video on a board he names (ask which).
+
+Folders: put NOTHING into `offline\` for now (Artem 2026-12-01); 24 fps cuts, refs, takes → `X:\BiedronkaAITest_231450\vfx\shots\ai_video_edit\source\<TASK>_<clip>\`; finished tests and comparison mp4s → `output\<YYYYMMDD>\zmiana_ujec_testy\` when he says.
+
+Flow takes: job record `%APPDATA%\orkan-flow\jobs\*\job.json` (sourceName = gen node, outputs[].path = output-N.mov) → copy with MD5 to source/genai + offline ai. Assets visible (read only) in `%APPDATA%\orkan-flow\asset-library\<account>\library.json`.
+
+Refs: few (2–3), the most accurate, best-quality images, matched to what the shot shows (angles/expressions as in the shot). In Flow every photo with a person must also be an asset.
+
+**Why:** without assets BytePlus blocks real people; the 24→25 trick keeps the take 1:1 with the plate.
+
+**How to apply:** load skill `ai-video-edit` (source `D:\Claude\skills\ai-video-edit`, junction in `~/.claude/skills`). Related: [[orkan-mcp]], [[feedback-one-version-per-spot]].

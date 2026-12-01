@@ -7,4 +7,7 @@
 - [«випусти» = render](feedback-vypusty-render.md) — «випусти» means queue AND start the AE render myself
 - [One version per spot](feedback-one-version-per-spot.md) — fixes overwrite the same .aep/render; new version only on Artem's command
 - [Spot names untranslated](feedback-spot-names.md) — write WIECEJ / MOJA MA / DAIRY etc. as-is in chat, never translate
+- [AI video edit pipeline](ai-video-edit-pipeline.md) — ask which AE project → section → 24 fps cut → Seedance edit: Orkan Flow with assets (preferred, Artem converts) or Magnific → AE at 25 fps; skill `ai-video-edit`
+- [Video = 1 take first](feedback-video-batch-one.md) — Seedance nodes start with batchCount 1; stills stay at 3
+- [Queue new tasks](feedback-task-queue.md) — new task mid-work = queue it; "спочатку X" reorders, then deliver the queued ones without being asked
 - [Shoot 2026-11-29 reference catalog](shoot-20261129-reference-catalog.md) — USE for new shots: 995 sharp stills on X: (vfx/assets/PRODUKTY/STILL_SHOT_KAMEROWE), how to pick refs, rules

@@ -5,6 +5,7 @@
 ```json
 {
  "title": "WIECEJ FISH · 5 packshots v1",          // card title on the board
+ "page": "packshots",                                // Flow page the nodes go to (placement), by page name
  "label": "WIECEJ FISH v1",                          // Flow group name around the refs column; also the v-badge
  "note": "what this round changes / why",            // card text + group annotation (≤500 chars)
  "doc": "X:\\BiedronkaMojaMaWiecej2027_233050\\production\\PROJEKT_ORKAN\\GRUDZIEN\\AP_001.ofl",
@@ -18,7 +19,9 @@
 }
 ```
 
+- **Prompt as a text node — tried 2026-12-01, not used:** pasting a text node only adds a new node set, it cannot update an existing generator, so Artem keeps working with full snippets (new version = new column). Support stays in `flow_clip` but don't use it unless he asks. Details: Flow text node = `data.kind "text"`, output port `text` → generator input `prompt` (the generator then uses the text node as its prompt prefix). In a snippet: `"prompt_node": true` on a gen puts its prompt into a text node `<gen>_prompt` wired to Prompt (gen's own text left empty); a prompt-only fix is a snippet with just `{"type": "text", "name": "...", "text": "..."}` (optional `"for": "<gen name in the same snippet>"`), Artem wires it to the existing generator's Prompt and clears the generator's own text.
 - Node **names must be unique on the Flow page**. Prefix refs per round (`D3_…`, `F1_…`) so a new version can be pasted next to the old ones; dedupe a ref used by several gens inside one snippet.
+- **Keep node names SHORT so Flow shows the version** (Artem, 2026-12-01; the node header cuts at ~20 chars): gen `<CAT>_<produkt>_vN` (e.g. `FV_pomidory_v5`, `FISH_dorsz_v9`, `DAIRY_skyr_v8`), no `Pnn`, no `_gen`; F&V = `FV` (alias of FRUITS_AND_VEGGIES, also `CHARC` = CHARCUTERIE, see `CAT_ALIASES` in flow_board.py); short ref prefixes (`P5_wizka`, `D9_grade`…); group `label` like `F&V pomidory v5`; short `title`; `note` = one short line (it becomes the group annotation, e.g. "closer, more blur, refs: wizka + grade"); ref names ≤ ~14 chars (`P5_wizka`, `P5_stand`, `P5_grade`, `P5_kolor`). Shorten everything that shows in Flow. The board strips the trailing `_vN` for the shot name, so the genai product is `POMIDORY`, `DORSZ`…
 - Gen names drive the genai pick name: `<KATEGORIA>_Pnn_<produkt>_gen[_vN]` (or `<KAMPANIA>_<KATEGORIA>_…`). `_gen` / `_gen_vN` is stripped for the shot; `Pnn` is dropped from the product.
 - `refs` order = image 1, 2, 3… in the prompt. Default port `references`; video presets also take `first-frame` / `last-frame` (`-image` mode), `source-video` (`-extend` / edit).
 - Write JSON with the Write tool (bash heredocs mangle backslashes).
@@ -42,17 +45,18 @@ Image, via Magnific (`batchCount` + controls):
 Image, BytePlus: `seedream-5-5`, `seedream-5-0-pro|flash|lite` — imageSize auto_2K (lite) / auto_1.5K, aspectRatio auto, outputFormat png, layerDecomposition (pro, 5.5); 10 refs (lite 14).
 
 Video, BytePlus Seedance: `seedance-2-5-{text,image,reference,extend}`, `seedance-2-5-flash-…`, `seedance-2-0[-fast|-mini]-…`.
-- duration: string "4"…max ("-1" = auto); **minimum 4 s** (2.0 max 15, 2.5 max 30). Trim in AE (e.g. packshot 55 frames = 2.2 s).
+- duration: string "4"…max ("-1" = auto); **minimum 4 s** (2.0 max 15, 2.5 max 30). Trim in AE (e.g. packshot 62 frames = 2.48 s).
 - resolution 480p/720p/1080p/4k (base models; flash/fast/mini only 480p/720p) · aspectRatio (not for 2.5 `-image`/`-extend`: adaptive) · generateAudio (default true — set false for packshots) · draft (2.5 base) · videoOutputFormat mp4 (2.5).
 - 2.5 reference mode: up to 30 images / 10 videos (flash 10/5); 2.0: 9/3.
 
-Defaults we use for packshot stills: `nano-banana-2-1`, 2K, 16:9, thinkingLevel medium, batchCount 3.
+Defaults we use for packshot stills: `nano-banana-2-1`, 2K, 16:9, thinkingLevel medium, batchCount 3 (benchmark/final takes: 4K + thinkingLevel high). Video (Seedance) nodes: **batchCount 1** for the first round (Artem, 2026-12-01), more only on request.
 
 ## Paste / group facts (from Flow's code)
 
 - Clipboard text = JSON `{"format":"orkan-flow-selection","version":1,sourcePath,documentId,pageId,nodes,edges,groups,assets,generationJobs}`. Ref image nodes: `kind` image, preset `seedream-5-0-lite`, `parameters {batchCount:1}`, `assetId` → external asset with absolute path + ffprobe `mediaMetadata`.
-- Paste keeps the snippet's absolute positions (+40 px per repeated paste). The board reads the saved `.ofl` (read-only) + its own last paste and puts the new snippet `COLUMN_GAP` (900 px) right of the right-most node, top-aligned. Artem keeps versions as columns.
+- Paste keeps the snippet's absolute positions (+40 px per repeated paste). The board reads the saved `.ofl` (read-only) and puts the new snippet `COLUMN_GAP` (600 px) right of the right-most node of the snippet's page, top-aligned. **Give every snippet `"page": "<Flow page name>"`** (e.g. `"packshots"`, `"dairy"`, `"video edit"`): without it the board uses the page that was active at Flow's last save, and if Artem switched pages since, the nodes land far off-screen (happened 2026-12-01). The board only sees the **saved** file: nodes deleted or moved since Flow's last save still count, so tell Artem to press Ctrl+S in Flow before Copy (Flow does not autosave often). Its own last copy counts only if it is newer than Flow's last save and for the same page; re-copying the same snippet reuses its place (fix 2026-12-01: unpasted copies used to push every next paste ~900 px further right, nodes ended up far off-screen). Artem keeps versions as columns.
 - **Groups may contain only image/video/asset nodes, and each member must carry `data.groupId`** — a group with generator nodes is rejected ("Groups may contain only their own image, video or library nodes"). So the version group wraps the refs column only. Group position = members' top-left − (24, 86).
+- **Assets (BytePlus library):** any local input showing a real person (video or photo) fails with `Input{Video,Image}SensitiveContentDetected.PrivacyInformation`. Artem converts such nodes to assets himself; Claude only reads `%APPDATA%\orkan-flow\asset-library\<account>\library.json` (`referenceName`, `providerAssetId`, `status` Ready). Asset node = `data.kind: "asset"` + `data.libraryRef`, edge `sourceHandle: "asset"`. Snippet: add `"asset": "<referenceName|providerAssetId>"` to a `ref` node → `flow_clip` uses the Ready asset, else the local `path` (first time Artem converts by hand); `{"type": "asset"}` without path requires it. Full video-edit workflow: skill `ai-video-edit`.
 - Job record (`jobs\<id>\job.json`): `sourceName` (= gen node name), `state` (succeeded / failed / canceled / submission_unknown = Magnific 502), `plan.payload` (prompt + params), `outputs[].path` / `tempPath` (doc's `TEMP` folder), `inputs`, `documentPath`.
 
 ## Board API (localhost:8766), if you need it from code
