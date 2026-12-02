@@ -1,4 +1,4 @@
----
+﻿---
 name: orkan-flow
 description: "Use when generating images or video through Orkan-x Flow (the studio's node app, .ofl documents) with Artem: writing Flow nodes (prompt + model + references) as snippets, running the Flow board (localhost:8766) where he picks takes and leaves notes, the «📨 Ask Claude» watcher, copying picks into genai with ORKA Katalog names, and the Biedronka 2027 WIECEJ / MOJA MA packshot rules."
 ---
@@ -60,7 +60,7 @@ py -I "<tools>\claude_status.py" working "reading notes"
 py -I "<tools>\claude_status.py" done "v4 nodes ready (Claude nodes)" --reply <jobId:i> "v4: what changed" [--reply ...]
 ```
 
-then start `wait_request.py` again. `claude_status.py keep --reply …` adds replies without touching status. The watcher lives only as long as the session; in a new session start it when Artem says «запусти вотчер борду».
+then start `wait_request.py` again. `claude_status.py keep --reply …` adds replies without touching status. Reply to every note you handle (`--reply <key>`, keys can be `job:i`, `snip:<snippet file>`, `gen:<snippet file>|<gen>`). On the video-edit board (`localhost:8766/edit`) comments are sent per snippet as one batch ("📨 Send to Claude" under the snippet; request field `snippets`) — answer each batch with ONE new version of that snippet; while you are working batches wait in the request's `queue` and the board server sends them after your `done` — so only ever change the request file through `claude_status.py` (it keeps `queue` / `held`). The watcher lives only as long as the session; in a new session start it when Artem says «запусти вотчер борду».
 
 ## Picks → genai (ORKA Katalog naming)
 

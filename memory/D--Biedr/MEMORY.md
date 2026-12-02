@@ -13,3 +13,5 @@
 - [Video = 1 take first](feedback-video-batch-one.md) — Seedance nodes start with batchCount 1; stills stay at 3
 - [Queue new tasks](feedback-task-queue.md) — new task mid-work = queue it; "спочатку X" reorders, then deliver the queued ones without being asked
 - [Shoot 2026-11-29 reference catalog](shoot-20261129-reference-catalog.md) — USE for new shots: 995 sharp stills on X: (vfx/assets/PRODUKTY/STILL_SHOT_KAMEROWE), how to pick refs, rules
+- [AI edit AE project: only ours](feedback-ae-edit-project-only-ours.md) — no colleagues' tests; _MASTER\01_BAZOWE (BAZA_) + 02_DEMO_MP4 (DEMO_) / FOOTAGE\ORIGINAL + AI; green DONE, yellow IN PROGRESS
+- [Full paths from X:](feedback-full-paths.md) — every path in chat and in reports for colleagues written in full from the drive letter
