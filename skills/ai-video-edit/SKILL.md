@@ -80,6 +80,8 @@ Pick the **most accurate, highest-quality** refs, chosen **for the shot**:
 
 ### Assets in Flow: every file with a person must be an asset
 
+> **Since Flow 0.1.16 (2026-12-03) — no manual asset conversion needed (Artem).** Flow now recovers from the BytePlus real-person rejection itself (its built-in Seedance cache: on `Input{Image,Video}SensitiveContentDetected.PrivacyInformation` it prepares and resends the rejected reference videos/images). Snippets carry plain local files; don't tell Artem to convert anything. Ready assets can still be used via the `"asset"` key (harmless). If a job still fails on the privacy filter, report it and only then suggest converting that node. The notes below are the history before 0.1.16.
+
 - BytePlus rejects any **local** input that shows a real person: video → `InputVideoSensitiveContentDetected.PrivacyInformation`, photo → `InputImageSensitiveContentDetected.PrivacyInformation` ("may contain real person"). This covers the source video and every photo of a person (actor, test model, a generated image with someone in the background). Product-only images can stay local.
 - The fix is a Flow **asset** (BytePlus asset library, registered with moderation skipped). **Artem converts the nodes to assets himself** in Flow; Claude cannot register assets and never edits the `.ofl`. Always list in the report which nodes he must convert.
 - Claude can see the assets: `%APPDATA%\orkan-flow\asset-library\<account>\library.json` (read only; account `studio`). Each entry: `referenceName` (= node name it was made from), `mediaKind`, `providerAssetId`, `status` (`Ready` = usable), size/duration. `operations` = registrations still running. Check there that everything needed is `Ready` before telling Artem to generate.
