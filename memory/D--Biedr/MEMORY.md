@@ -15,3 +15,4 @@
 - [Shoot 2026-11-29 reference catalog](shoot-20261129-reference-catalog.md) — USE for new shots: 995 sharp stills on X: (vfx/assets/PRODUKTY/STILL_SHOT_KAMEROWE), how to pick refs, rules
 - [AI edit AE project: only ours](feedback-ae-edit-project-only-ours.md) — no colleagues' tests; _MASTER\01_BAZOWE (BAZA_) + 02_DEMO_MP4 (DEMO_) / FOOTAGE\ORIGINAL + AI; green DONE, yellow IN PROGRESS
 - [Full paths from X:](feedback-full-paths.md) — every path in chat and in reports for colleagues written in full from the drive letter
+- [Temp files on D:](feedback-temp-files-on-d.md) — temp per project on D: (Biedronka → D:\Biedr\_tmp, Orly → D:\Orly\_tmp), never clutter C:
