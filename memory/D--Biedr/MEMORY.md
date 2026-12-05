@@ -16,3 +16,4 @@
 - [AI edit AE project: only ours](feedback-ae-edit-project-only-ours.md) — no colleagues' tests; _MASTER\01_BAZOWE (BAZA_) + 02_DEMO_MP4 (DEMO_) / FOOTAGE\ORIGINAL + AI; green DONE, yellow IN PROGRESS
 - [Full paths from X:](feedback-full-paths.md) — every path in chat and in reports for colleagues written in full from the drive letter
 - [Temp files on D:](feedback-temp-files-on-d.md) — temp per project on D: (Biedronka → D:\Biedr\_tmp, Orly → D:\Orly\_tmp), never clutter C:
+- [Keep the render queue](feedback-keep-render-queue.md) — never render.clear_queue after rendering; no backup of old MP4 when told to overwrite

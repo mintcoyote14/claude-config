@@ -5,7 +5,7 @@ metadata:
   node_type: memory
   type: project
   originSessionId: cc65da71-9aa1-4806-a72c-144c2f3fa098
-  modified: 2026-11-27T13:49:05.436Z
+  modified: 2026-12-04T17:01:02.164Z
 ---
 
 Stillomatic for two Biedronka spots (Route 1 = LAB mockumentary, Route 2 = couple "granola na lunch"), brief PDF from agency :D with client notes in red.
@@ -23,3 +23,5 @@ Stillomatic for two Biedronka spots (Route 1 = LAB mockumentary, Route 2 = coupl
 - Logo ref on board: logo_lab_only (cropped from the NOWOŚĆ Z badge). Board nodes were re-prompted in place; new takes are 3 per generator.
 
 **New agency storyboard deck (received 2026-12-03):** `X:\BiedronkaAITest_231450\client\20261203_lab\BiedronkaLAB_8323.pdf` (20 pages, 1920x1080). Route 1 became the "This is" format (host says "A to jest..." on every beat; reference = "This is The Opera" video): customers outside the store (campaign footage) -> optional woman at fridge -> host with TV in LAB -> interview room (host cups ear) -> testing room -> 3 packs + badges -> yoghurt/salad/soup close-ups -> thumbs-up wide -> store host with pack -> price close-up -> endframe. Door opening and kitchen-prep variety shot (old S1·03) are gone. Route 2 is back to breakfast with "A co gdyby granola nie byla na slodko?"; host jumps out of the kitchen cabinet with pack + LAB mic, then stands by the table with 3 packs; fridge and trolley-room-service are gone; LAB host with mic, store couple, price, endframe stay. Deck contains our stills (labels S1-05 etc.) mixed with other frames.
+
+**AE stillomatic project (2026-12-04):** `X:\BiedronkaAITest_231450\vfx\shots\Biedronka_Lab\dmp\BiedronkaLAB_stillomatic_v001.aep` (renamed from _20261204; AE 2027, 25 fps; price tag in S1_12 = untouched client PSD base W49A_Queen_v02 in folder CENOWKA, the user edits its text himself; S1_01/S1_02 = `*_VAR` comps with bright-daylight generations, match the LAB look, not the dark teal client grade). Brief `client\20261204_lab\BiedronkaLab TVC 03122026 (1).pdf` = 3 spots, audio in `audio\20261204\` (OPROWADZANIE = "This is" 30 s, A_KTO_TO_WYMYSLIL 30 s, DO_POCZATKU 35 s). User chose to start with "This is" only; comp `OPROWADZANIE_THIS_IS` is built (13 beats, VO markers, S1_03/05/06 = `*_VAR` comps with 3 variants, v1 on). Frames/logos copied to `source\stillomatic_0412\` (new\, old\, logos\). Beat times were snapped from VO energy dips (no speech recognition), so the user fine-tunes by voice. S1·11 thumbs-up is crossed out in the deck, unused. `eval.run` is enabled in the AE MCP now (return a string; `$.evalFile` a BOM jsx).
