@@ -5,14 +5,14 @@ metadata:
   node_type: memory
   type: project
   originSessionId: 0f9cee4a-5bd4-4cf7-a901-9b0abc8a8a93
-  modified: 2026-12-03T12:16:56.535Z
+  modified: 2026-12-07T09:07:13.395Z
 ---
 
 Artem approved (2026-12-01) the pipeline for changing things in live-action footage: AE project (ask him which one each time) → cut the section → encode 24 fps frame-for-frame (seconds×24+1) → Seedance 2.5 edit → take into the work folder → import in AE, conform 25 fps, layer over the original.
 
 Two routes, **Flow preferred**: (A) Orkan Flow — Claude writes a snippet, Artem pastes it via the board's clipboard copy and generates; (B) Magnific Modify video on a board he names (ask which).
 
-**Assets: since Flow 0.1.16 (2026-12-03) not needed** — Flow handles BytePlus's real-person rejection itself (built-in Seedance cache). Snippets carry local files; don't ask Artem to convert. Ready assets may still be referenced with the `"asset"` key. Before 0.1.16 every file with a person had to be converted by hand.
+**Assets: since Flow 0.1.16 (2026-12-03) not needed** — Flow handles BytePlus's real-person rejection itself (built-in Seedance cache). Snippets carry local files; don't ask Artem to convert. **Flow 0.1.19 (2026-12-07) removed asset nodes entirely** (Artem: "Бартек це обійшов"); flow_clip ignores `"asset"` keys. 0.1.19 also auto-conforms video edit inputs (<4 s frame hold, padding, transcode, lossless 24 fps). Before 0.1.16 every file with a person had to be converted by hand.
 
 Folders: put NOTHING into `offline\` for now (Artem 2026-12-01); 24 fps cuts, refs, takes → `X:\BiedronkaAITest_231450\vfx\shots\ai_video_edit\source\<TASK>_<clip>\`; finished tests and comparison mp4s → `output\<YYYYMMDD>\zmiana_ujec_testy\` when he says.
 

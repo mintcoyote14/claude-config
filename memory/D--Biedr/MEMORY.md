@@ -2,7 +2,9 @@
 - [Magnific board layout preference](magnific-board-layout-preference.md) — refs panels on top, generator column per spot, List right, 3 gens, no cost talk
 - [Orkan / Orkan-x Flow](orkan-mcp.md) — Orkan = Electron node app with .ofl docs; old orkan-x.app Replicate API; test/doc folders on X:. Full workflow now in user skill `orkan-flow` (source D:\Claude\skills\orkan-flow, git-synced; ~/.claude/skills/orkan-flow is a junction) — keep it updated when the board/rules change
 - [Packshot rules 2027](packshot-rules-2027.md) — approved packshot approach: everyday scene + person action, hero product wide lens, store bg for in-store, 1-2 products for promo, WIECEJ location-consistent
-- [ORKA Katalog naming](orka-katalog-naming.md) — Artur's program link, shots\2027 folder tree, KAMPANIA_KATEGORIA_MIESIAC_OPIS_Vnn file names
+- [Biedronka 2027 production](biedronka-2027-production.md) — since 2026-12-07 real work on 10 spots; plan every task from Weronika's breakdown xlsx (WIECEJ / MOJA MA), Artem's shots only
+- [KROPKA: write on command](feedback-kropka-write-on-command.md) — tasks/status/paths in KROPKA only when Artem says so; never the csv; Artem = "Artem" in breakdowns
+- [KROPKA = ORKA Katalog](orka-katalog-naming.md) — codename for Artur's program; KATALOG data files I read (csv, _zadania json), naming scheme, shots\2027 tree, never write its csv
 - [Merge pending Flow nodes](feedback-flow-nodes-merge.md) — not-yet-generated vN gets new fixes added, no separate snippet per note
 - [«випусти» = render](feedback-vypusty-render.md) — «випусти» means queue AND start the AE render myself
 - [One version per spot](feedback-one-version-per-spot.md) — fixes overwrite the same .aep/render; new version only on Artem's command
@@ -13,7 +15,14 @@
 - [Video = 1 take first](feedback-video-batch-one.md) — Seedance nodes start with batchCount 1; stills stay at 3
 - [Queue new tasks](feedback-task-queue.md) — new task mid-work = queue it; "спочатку X" reorders, then deliver the queued ones without being asked
 - [Shoot 2026-11-29 reference catalog](shoot-20261129-reference-catalog.md) — USE for new shots: 995 sharp stills on X: (vfx/assets/PRODUKTY/STILL_SHOT_KAMEROWE), how to pick refs, rules
+- [On-set photos 2027](on-set-photos-2027.md) — vfx\assets\_on_set: DAY_1 store (person-free dairy fridges), DAY_2 home, DAY_3 loft + AKTORZY actor photos; OK for refs and generation spaces
 - [AI edit AE project: only ours](feedback-ae-edit-project-only-ours.md) — no colleagues' tests; _MASTER\01_BAZOWE (BAZA_) + 02_DEMO_MP4 (DEMO_) / FOOTAGE\ORIGINAL + AI; green DONE, yellow IN PROGRESS
 - [Full paths from X:](feedback-full-paths.md) — every path in chat and in reports for colleagues written in full from the drive letter
 - [Temp files on D:](feedback-temp-files-on-d.md) — temp per project on D: (Biedronka → D:\Biedr\_tmp, Orly → D:\Orly\_tmp), never clutter C:
+- [AE names = Flow node names](feedback-ae-names-from-flow.md) — take file, AE footage item and layer named like the Flow gen node (WD_A003C028_pawel_v4)
+- [No assets talk](feedback-no-assets-talk.md) — Flow assets / real-person filter solved by Bartek; never mention as cause or step
 - [Keep the render queue](feedback-keep-render-queue.md) — never render.clear_queue after rendering; no backup of old MP4 when told to overwrite
+- [Output folders 2027](output-folders-2027.md) — renders go to output\<WIECEJ|MOJA_MA>\<SPOT>\<YYYYMMDD>; existing spot folder names
+- [One shot at a time](feedback-one-shot-at-a-time.md) — person-by-person swaps: finish one shot before the next; a 2nd shot in parallel only on his command
+- [Frames first, video after client OK](workflow-frames-first-2027.md) — since 2026-12-07 (Piotr): shot changes = stills for the breakdown first; video only after the client accepts
+- [Chained pass = whole take](feedback-chain-whole-take.md) — next swap on an AI take uses the whole take as source-video; AE take layers full length, no trim

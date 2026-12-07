@@ -1,6 +1,6 @@
 ﻿---
 name: ai-video-edit
-description: Use when changing something inside existing live-action footage with AI (Seedance edit video: product swap on the shelf, swapping an actor for a test model; Biedronka SOKI / SEREK / DARYA tests): pick the section in After Effects, cut a 24 fps source clip, run Seedance 2.5 edit in Orkan Flow with assets (preferred) or Magnific Modify video, bring the take back into AE at 25 fps and check it over the original.
+description: Use when changing something inside existing live-action footage with AI (Seedance edit video: product swap on the shelf, swapping an actor for a test model; Biedronka SOKI / SEREK / DARYA tests): pick the section in After Effects, cut a 24 fps source clip, run Seedance 2.5 edit in Orkan Flow (preferred; plain local files, no assets since Flow 0.1.16) or Magnific Modify video, bring the take back into AE at 25 fps and check it over the original.
 ---
 
 # AI video edit pipeline (AE → 24 fps → Seedance edit in Flow or Magnific → AE)
@@ -9,11 +9,12 @@ Artem's approved pipeline for editing shot footage with AI (confirmed 2026-12-01
 
 ## Two routes — prefer Orkan Flow
 
-| | **A. Orkan Flow with assets (preferred)** | B. Magnific Spaces (alternative) |
+| | **A. Orkan Flow (preferred)** | B. Magnific Spaces (alternative) |
 |---|---|---|
 | Model | `seedance-2-5-reference`, Edit mode (BytePlus) | `video-modify-seedance2.5` |
 | How Claude delivers | snippet JSON → board *Claude nodes* → Artem copies to clipboard → Ctrl+V in Flow | Claude builds nodes on the Magnific board via MCP |
-| People in the video | Artem converts the video and photo nodes **to assets** himself before Generate (BytePlus asset library, moderation skipped). Without assets BytePlus rejects real people: `InputVideoSensitiveContentDetected.PrivacyInformation` | accepted as is |
+| People in the video | plain local files; Flow handles the BytePlus real-person check itself (since 0.1.16; asset nodes are gone in 0.1.19) | accepted as is |
+| Input conforming | Flow 0.1.19 conforms video edit inputs itself: shots under 4 s (frame hold), other aspect ratios (padding), video above BytePlus limits (transcode), any fps → 24 losslessly. We still cut 24 fps 1920x1080 ourselves so the take maps 1:1 onto the AE comp | — |
 | Who presses Generate | Artem in Flow | Claude after Artem's "запускай" |
 
 Use Magnific only when Artem asks for it or Flow is not available.
@@ -72,15 +73,18 @@ Pick the **most accurate, highest-quality** refs, chosen **for the shot**:
 ## 4A. Orkan Flow (preferred)
 
 1. Every snippet carries `"page": "video edit"` (the Flow page for AI edits). Without it the board places the nodes right of the page that was active at Flow's last save (packshots, x≈55 000) — on 2026-12-02 ZMIANA landed far right. Also ask Artem to Ctrl+S in Flow before copying.
-1. Write `_tools\snippets\<TASK>_<clip>_edit_vN.json` (format in skill `orkan-flow`, `references/snippet-and-presets.md`): `ref` nodes for the 24 fps source and the image refs (prefix names per round, e.g. `DY1_…`), one `gen` node `<TASK>_<clip>_edit_gen`, preset `seedance-2-5-reference`, params `{"referenceTaskType": "edit", "resolution": "1080p", "generateAudio": false, "videoOutputFormat": "mov", "batchCount": 1}`, refs `[{"name": "<src>", "port": "source-video"}, "<img1>", …]`. `note` says what to convert to assets and where the take goes in AE.
+1. Write `_tools\snippets\<TASK>_<clip>_edit_vN.json` (format in skill `orkan-flow`, `references/snippet-and-presets.md`): `ref` nodes for the 24 fps source and the image refs (prefix names per round, e.g. `DY1_…`), one `gen` node `<TASK>_<clip>_edit_gen`, preset `seedance-2-5-reference`, params `{"referenceTaskType": "edit", "resolution": "1080p", "generateAudio": false, "videoOutputFormat": "mov", "batchCount": 1}`, refs `[{"name": "<src>", "port": "source-video"}, "<img1>", …]`. `note` says where the take goes in AE.
 2. Prompt in the model's format: `EDIT Video 1 …`, `REFERENCES` (Video 1 = the shot, action in order; Image n = what each ref is for), `WHAT CHANGES`, `WHAT STAYS EXACTLY THE SAME`, `STYLE`, `AVOID`, "No scene cuts throughout, one continuous shot." See `seedance-prompting`.
+   **One person per pass (2026-12-07):** A003C028 v1 and v2 tried to swap two people at once and failed both times (faces only drifted, hair/beard stayed); the single-person Darya swap (A009C013) worked first try. Swap one person, approve, then the next person on that take. Clothes: Biedronka 2027 swaps the outfit too, from the actor's AKTORZY fitting photos (Artem picks the outfit); use 4 refs from that one outfit: face close, front head+shoulders, full body, profile.
+   **Actor swap (2026-12-07, A003C028 v1 failed):** never describe the ORIGINAL people's faces/hair/beard in the prompt, not even in AVOID ("no dark ponytail", "no full beard") — Seedance edit kept exactly those (her dark hair, his beard; faces only drifted). Name the new identity first and positively (face + hair from Images n-m, "keep nothing of the original faces or hair"), keep the shot description to the action only.
+   **Flow pads edit sources to whole seconds** (0.1.19 build 2026-12-07: 169 fr → 8 s, hold of the last frame; the take had 185 fr). The take still maps 1:1 from frame 0 — use the first N frames.
 3. Validate (all ref files exist, `flow_clip.build` runs, ports: one `source-video` + `references`) and check the board lists it (`GET localhost:8766/api/snippets`).
-4. Report to Artem: source file and the edit range it covers, refs, node names, what the prompt changes, and **which nodes must become assets** (see below). He copies the snippet from the board, pastes it into Flow, converts them and generates.
+4. Report to Artem: source file and the edit range it covers, refs, node names, what the prompt changes. He copies the snippet from the board, pastes it into Flow and generates.
 5. Take the result — see "Taking a take from Flow" below.
 
-### Assets in Flow: every file with a person must be an asset
+### Assets in Flow: history only (gone since 0.1.16 / 0.1.19)
 
-> **Since Flow 0.1.16 (2026-12-03) — no manual asset conversion needed (Artem).** Flow now recovers from the BytePlus real-person rejection itself (its built-in Seedance cache: on `Input{Image,Video}SensitiveContentDetected.PrivacyInformation` it prepares and resends the rejected reference videos/images). Snippets carry plain local files; don't tell Artem to convert anything. Ready assets can still be used via the `"asset"` key (harmless). If a job still fails on the privacy filter, report it and only then suggest converting that node. (2026-12-03 `PR_B003C008_puszysty_v1`: 4 runs failed with `InputVideoSensitiveContentDetected` on the local source video, the 5th succeeded with the same local inputs — the recovery can take a few Generate presses.) The notes below are the history before 0.1.16.
+> **Flow 0.1.19 (2026-12-07): the `asset` node kind no longer exists** (node kinds: text, image, video, generate-image, generate-video, finalize-draft); old library items open as image/video nodes. `flow_clip.py` ignores the `"asset"` key and always builds image/video nodes from the local `path` (a ref without `path` is an error). `flow_check.py` now checks Flow's node-kind list. **Since Flow 0.1.16 (2026-12-03) — no manual asset conversion needed (Artem).** Flow recovers from the BytePlus real-person rejection itself (its built-in Seedance cache: on `Input{Image,Video}SensitiveContentDetected.PrivacyInformation` it prepares and resends the rejected reference videos/images). Snippets carry plain local files; don't tell Artem to convert anything. If a job still fails on the privacy filter, report it (the edit board says "tell Claude"). (2026-12-03 `PR_B003C008_puszysty_v1`: 4 runs failed with `InputVideoSensitiveContentDetected` on the local source video, the 5th succeeded with the same local inputs — the recovery can take a few Generate presses.) The notes below are the history before 0.1.16.
 
 - BytePlus rejects any **local** input that shows a real person: video → `InputVideoSensitiveContentDetected.PrivacyInformation`, photo → `InputImageSensitiveContentDetected.PrivacyInformation` ("may contain real person"). This covers the source video and every photo of a person (actor, test model, a generated image with someone in the background). Product-only images can stay local.
 - The fix is a Flow **asset** (BytePlus asset library, registered with moderation skipped). **Artem converts the nodes to assets himself** in Flow; Claude cannot register assets and never edits the `.ofl`. Always list in the report which nodes he must convert.
@@ -93,7 +97,7 @@ Pick the **most accurate, highest-quality** refs, chosen **for the shot**:
 
 1. Find the job: `%APPDATA%\orkan-flow\jobs\*\job.json` where `sourceName` = the gen node name (`grep -l '<TASK>_<clip>' */job.json`), newest `createdAt`, `state: succeeded` (`failed` → read `error`; `submission_unknown` = provider 502, ask Artem to retry). Check `inputs` (assets vs local) and tell Artem if he generated from another node than the latest version (e.g. the v1 node instead of v2).
 2. File: `outputs[].path` = `jobs\<id>\output-N.mov` (a copy also sits in the doc's `TEMP` folder, `outputs[].tempPath`). HEVC 10-bit 4:4:4, 24 fps — check with `ffprobe -count_frames` that it has N frames.
-3. Copy (never move — the job folder is Flow's) with MD5 check into the work folder `source\<TASK>_<clip>\` (or the shot's `genai`) as `<clip>_<task>_v001.mov` (next free version if one exists; never overwrite). Import that copy into AE (section 5). Look at the take only to check it imported, not to judge it.
+3. Copy (never move — the job folder is Flow's) with MD5 check into the work folder `source\<TASK>_<clip>\` (or the shot's `genai`) as `<gen node name>.mov` (Artem 2026-12-07: names in AE = names in Flow, so the source is obvious; the AE footage item and its layer get the same gen node name, no suffixes; never overwrite). Import that copy into AE (section 5). Look at the take only to check it imported, not to judge it.
 
 ## 4B. Magnific (alternative)
 

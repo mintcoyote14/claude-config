@@ -19,3 +19,5 @@ Older thing: https://orkan-x.app = "ORKAN-X-Replicate" web front-end, open API w
 
 Folders (campaign `X:\BiedronkaMojaMaWiecej2027_233050`): tests go to Artur's `production\PROJEKT_ORKAN\GRUDZIEN` (STYCZEN structure pending from Artur, the supervisor who owns structure). Docs for UI and other Claude stuff go to `vfx\shots\PRODUCTION\GEN_AI\LOKACJA_SKLEP\TESTY\ARTEM`. Orkan projects are created by producers.
 See [[biedronka-lab-stillomatic]], [[magnific-board-layout-preference]].
+
+**Flow MCP (2026-12-07):** Flow 0.1.19 exposes no local port/API (checked). Bartek is already implementing MCP in Flow; Artem doesn't want to rush him — just ask him about it when the time comes, no pushing. The spec file was dropped; instead my and Artem's observations on Flow and Seedance edit (Polish) are in `D:\Biedr\UWAGI_Flow_dla_Bartka.md` — Artem passes them on himself when he wants. Until then: snippets → board → Ctrl+V.
