@@ -72,3 +72,8 @@
 - [JTI03: правки ефектами AE](jti03-fixes-as-ae-effects.md) — колір/різкість інтерв'ю ефектами на шарі, не перерендером файлу
 - [JTI03: звук інтерв'ю через Adobe Enhance](jti03-interview-audio-adobe-enhance.md) — я ріжу _raw, користувач проганяє Enhance у _adobe, проєкт бере _adobe
 - [Деплой warsawcheer.pl](wawcheers-deploy.md) — Cloudflare Pages через wrangler, лише на сигнал користувача: прев'ю-гілка, тест, потім main
+- [HR Camp: відео на премію (фриланс)](project_hr_camp_award_video.md) — не Orka; E:\EVENT, 2:00 англ. AI-VO, качка світанок→захід, дедлайн 30.12
+- [Фриланс: перевіряти акаунт перед генерацією](feedback_freelance_check_account.md) — Magnific/ElevenLabs не під акаунтом Orka; інакше стоп і питати
+- [Premiere Pro MCP](reference_premiere_mcp.md) — premiere-pro-mcp 1.32.0 через CEP-панель, сервер premiere-pro; перший виклик verify_premiere_connection
+- [Biedronka вдома: дзеркало OneDrive](reference_biedronka_onedrive_mirror.md) — без X:, спершу CLAUDE.md і _pipeline\STATUS.txt у дзеркалі
+- [Кеш і темп на D:](feedback_cache_temp_on_d.md) — усе тимчасове й службові папки інструментів на D:, не на C:; захищені — окремою папкою в корені D:
