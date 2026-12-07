@@ -136,6 +136,14 @@ Crops go to `source\<TASK>_<clip>\crop\<clip>_crop_<zone>_v001.mp4`. Crop the ta
 2. Verify with `ae_render_frame` at a few times inside the range (AE decodes the HEVC fine). Rendering creates an empty `Solids` folder — remove it. Save the project.
 3. Artem compares by toggling the AI layer; trimming and the final cut are his.
 
+## 6. OneDrive mirror (Artem reviews at home in AE, since 2026-12-07)
+
+X: stays the master; OneDrive (`D:\OneDrive\OneDrive - OTO FAMILY\BiedronkaMojaMaWiecej2027_233050`) is a 1:1 mirror. A separate OneDrive sync session owns syncing (`D:\Biedr\_tmp\onedrive_pipeline\odp.ps1 push`), and only when Artem asks. Do not push from here. Instead, mention which category got new takes or renders. Status: `_pipeline\REPORT.cmd`.
+
+Home edits of files that came from X: go back on sync (`odp.ps1 pull` / `sync`) and overwrite X:. The old X: version is backed up first to `X:\BiedronkaMojaMaWiecej2027_233050\_backup_onedrive\<stamp>\`. A file changed on both sides is a conflict that Artem decides.
+
+So an .aep or take on X: may be replaced by its home version. After a sync, reopen the .aep in AE (do not save the old open copy over it). The sync itself relinks a home-saved .aep back to X: footage (`aep_relink.py`). New files made at home come in only through `_pipeline\_approved.txt` + `odp.ps1 promote`. Details: memory `onedrive-mirror-pipeline`.
+
 ## Done log
 
 - 2026-11-30 SOKI_DO_AI: TRANSFER_1 4 shots → Riviva orange juice, Magnific (`soki_do_ai_sh01..04_riviva_v001.mov`). Same in Flow without assets failed on the real-person filter.

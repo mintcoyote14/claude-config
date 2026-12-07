@@ -26,3 +26,6 @@
 - [One shot at a time](feedback-one-shot-at-a-time.md) — person-by-person swaps: finish one shot before the next; a 2nd shot in parallel only on his command
 - [Frames first, video after client OK](workflow-frames-first-2027.md) — since 2026-12-07 (Piotr): shot changes = stills for the breakdown first; video only after the client accepts
 - [Chained pass = whole take](feedback-chain-whole-take.md) — next swap on an AI take uses the whole take as source-video; AE take layers full length, no trim
+- [Priorities + 2K/4K plates](biedronka-2027-priorities-4k.md) — FRUITS VEGGIES, DAIRY, CHARCUTERIE, GROCERY first; swaps at 2K/4K from camera plates (waiting)
+- [Packs & labels: change only listed](feedback-packs-labels-change-only-listed.md) — watch pack/label text in swaps; change only what the breakdown/Artem names, rest stays as shot
+- [OneDrive mirror pipeline](onedrive-mirror-pipeline.md) — X: master, OneDrive 1:1 mirror; home edits overwrite X: on sync (backup first); odp.ps1 push/pull/sync/promote/cleanup + REPORT.cmd; home CLAUDE.md
