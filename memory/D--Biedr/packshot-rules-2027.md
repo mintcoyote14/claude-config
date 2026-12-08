@@ -5,8 +5,10 @@ metadata:
   node_type: memory
   type: project
   originSessionId: ce8738f3-f744-4b56-a947-6488c983d1c3
-  modified: 2026-11-30T13:43:35.567Z
+  modified: 2026-12-08T08:39:08.610Z
 ---
+
+**UPDATE 2026-12-08 (Piotr Kłosowicz, Teams 09:32, to everyone) — overrides the packshot work below:** Darya Kruk's packshots are **the benchmark and the guideline** for all further packshots. For the next category products **Darya designs the packshots, we (Artem and team) animate them**. Packshot design tests are over; wait for the final offers. **In every preview (from the editors or from us) only Darya's packshots go in**, for visual consistency. Her packshots: `X:\BiedronkaMojaMaWiecej2027_233050\vfx\assets\PACKSHOTS\BENCHMARK\DOM` (home: KEFIR, MLEKO, PSTRAG, SER_GOUDA, WINOGRONA, LOKALIZACIA; she keeps adding) and `…\BENCHMARK\SKLEP` (store). In free time animate a few of them, so the film previews can carry packshot shots. → Don't design or generate new packshot stills; animate Darya's (still → Seedance 2.5 image-to-video, rule 11: 62 frames, static camera, one small natural gesture, pack never moves).
 
 "Approach to packshots" sent to the team on 2026-11-30 (current production assumptions). Apply to every packshot generation:
 

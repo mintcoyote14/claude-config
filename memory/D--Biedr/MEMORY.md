@@ -1,7 +1,7 @@
 - [Biedronka LAB stillomatic](biedronka-lab-stillomatic.md) — files on X:\BiedronkaAITest_231450\...\Biedronka_Lab\source, Magnific board id, panel structure
 - [Magnific board layout preference](magnific-board-layout-preference.md) — refs panels on top, generator column per spot, List right, 3 gens, no cost talk
 - [Orkan / Orkan-x Flow](orkan-mcp.md) — Orkan = Electron node app with .ofl docs; old orkan-x.app Replicate API; test/doc folders on X:. Full workflow now in user skill `orkan-flow` (source D:\Claude\skills\orkan-flow, git-synced; ~/.claude/skills/orkan-flow is a junction) — keep it updated when the board/rules change
-- [Packshot rules 2027](packshot-rules-2027.md) — approved packshot approach: everyday scene + person action, hero product wide lens, store bg for in-store, 1-2 products for promo, WIECEJ location-consistent
+- [Packshot rules 2027](packshot-rules-2027.md) — since 12-08 Darya designs packshots (BENCHMARK\DOM|SKLEP), we only animate; previews use only hers; older rules: everyday scene, wide lens, 62 fr
 - [Biedronka 2027 production](biedronka-2027-production.md) — since 2026-12-07 real work on 10 spots; plan every task from Weronika's breakdown xlsx (WIECEJ / MOJA MA), Artem's shots only
 - [KROPKA: write on command](feedback-kropka-write-on-command.md) — tasks/status/paths in KROPKA only when Artem says so; never the csv; Artem = "Artem" in breakdowns
 - [KROPKA = ORKA Katalog](orka-katalog-naming.md) — codename for Artur's program; KATALOG data files I read (csv, _zadania json), naming scheme, shots\2027 tree, never write its csv
@@ -26,6 +26,12 @@
 - [One shot at a time](feedback-one-shot-at-a-time.md) — person-by-person swaps: finish one shot before the next; a 2nd shot in parallel only on his command
 - [Frames first, video after client OK](workflow-frames-first-2027.md) — since 2026-12-07 (Piotr): shot changes = stills for the breakdown first; video only after the client accepts
 - [Chained pass = whole take](feedback-chain-whole-take.md) — next swap on an AI take uses the whole take as source-video; AE take layers full length, no trim
-- [Priorities + 2K/4K plates](biedronka-2027-priorities-4k.md) — FRUITS VEGGIES, DAIRY, CHARCUTERIE, GROCERY first; swaps at 2K/4K from camera plates (waiting)
+- [Brief 12-08 + 2K/4K plates](biedronka-2027-priorities-4k.md) — Artem 4 DAIRY shots; actors→send→product; graded plates now grading/20261208/*_4K (4096x3072, 1 s handles; 20261207_preCC was a wrong release); 2K/4K out, edit Wed 12-09
 - [Packs & labels: change only listed](feedback-packs-labels-change-only-listed.md) — watch pack/label text in swaps; change only what the breakdown/Artem names, rest stays as shot
-- [OneDrive mirror pipeline](onedrive-mirror-pipeline.md) — X: master, OneDrive 1:1 mirror; home edits overwrite X: on sync (backup first); odp.ps1 push/pull/sync/promote/cleanup + REPORT.cmd; home CLAUDE.md
+- [OneDrive mirror pipeline](onedrive-mirror-pipeline.md) — X: master, OneDrive 1:1 mirror; push AND pull only on Artem's command (since 12-08 afternoon, no auto-push)
+- [Push log + board status](feedback-push-log-and-board-status.md) — after every push a W-NNN entry in _pipeline\agents\WORK.md (read HOME.md first); keep production_shots.json states ("ae") current
+- [Tech terms in English](feedback-tech-terms-english.md) — keep VFX/post terms (plate, graded plate, take, comp, conform…) in English in Ukrainian chat
+- [AI take label colours](feedback-ae-take-label-colours.md) — AE label per pass kind: woman pink, her face crop fuchsia, man blue, product orange; every shot
+- [Tech renders in purple](feedback-tech-renders-colour.md) — renders not for output (Seedance sources, prep plates) go from a Purple TECH_ wrapper comp in folder TECH; I start them myself, full comp time span
+- [Flow paste right of all nodes](feedback-flow-paste-right.md) — board column mode: shot's category page, right-most node +600, top of the right band; Ctrl+S in Flow first
+- [Video edits: 480p draft first](feedback-video-draft-480.md) — Seedance edit snippets draft:true 480p, Artem finalizes the good one; check jobs before touching a snippet

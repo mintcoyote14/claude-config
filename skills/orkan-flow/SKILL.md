@@ -63,7 +63,9 @@ py -I "<tools>\claude_status.py" done "v4 nodes ready (Claude nodes)" --reply <j
 
 then start `wait_request.py` again. `claude_status.py keep --reply …` adds replies without touching status. Reply to every note you handle (`--reply <key>`, keys can be `job:i`, `snip:<snippet file>`, `gen:<snippet file>|<gen>`). On the video-edit board (`localhost:8766/edit`) comments are sent per snippet as one batch ("📨 Send to Claude" under the snippet; request field `snippets`) — answer each batch with ONE new version of that snippet; while you are working batches wait in the request's `queue` and the board server sends them after your `done` — so only ever change the request file through `claude_status.py` (it keeps `queue` / `held`). The watcher lives only as long as the session; in a new session start it when Artem says «запусти вотчер борду».
 
-## Nodes page (`localhost:8766/nodes`, since 2026-12-07): Artem's main page now
+## Nodes page (`localhost:8766/` = `/nodes`, since 2026-12-07): Artem's main page now
+
+Since 2026-12-08 the root `/` opens this page (Artem: the board kept opening without the shots panel); the old main board (takes, picks, notes) is at `/board`. Only one server may run: if the preview lands on another port (8768…), something else holds 8766 — find it (`Get-NetTCPConnection -LocalPort 8766`), check it is `flow_board.py`, stop it, start the preview again.
 
 Artem: «будемо працювати на ній, вона поки найзручніша». `_tools\flow_nodes.html` (route in `flow_board.py`) = the same shots panel as `/work` (left, live step chain) + per shot only the snippet nodes: refs, generator nodes (preset + params + prompt), «Copy nodes to clipboard». No takes, comments or Ask Claude (those stay on `/work` and the main board). Same data: `production_shots.json` + `"shot"` key in snippets. It is also the page handed over to colleagues (setup guide made in the handover session). When Artem asks where things are, point him to `/nodes` first.
 
