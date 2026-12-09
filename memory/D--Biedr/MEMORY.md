@@ -35,3 +35,4 @@
 - [Tech renders in purple](feedback-tech-renders-colour.md) — renders not for output (Seedance sources, prep plates) go from a Purple TECH_ wrapper comp in folder TECH; I start them myself, full comp time span
 - [Flow paste right of all nodes](feedback-flow-paste-right.md) — board column mode: shot's category page, right-most node +600, top of the right band; Ctrl+S in Flow first
 - [Video edits: 480p draft first](feedback-video-draft-480.md) — Seedance edit snippets draft:true 480p, Artem finalizes the good one; check jobs before touching a snippet
+- [Mannequin route for faces](mannequin-route-faces.md) — plate face sticks: pass 1 face -> blank white mannequin head, pass 2 -> actor from refs; works (Anna shot 10)

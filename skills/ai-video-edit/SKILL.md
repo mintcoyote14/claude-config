@@ -120,6 +120,13 @@ Seedance **edit keeps the silhouette of every object in the source video**. A sw
 
 **Seedance_fix (Bartek/Klaudiusz, `X:\3d_storage\AI_scripts\Seedance_fix\seedance_dopasuj.bat`)**: re-times an AI take to the original frame by frame (inserts/drops frames where the generation skipped) and, with «wyrównaj kadr», fixes scale/offset (SIFT) and redraws the black bars. Output H.264 CRF16 8-bit next to the take (`_dopasowany_<N>kl.mp4`). Our 24 fps N-frame pipeline is already 1:1: test on `B003C008_AI_serek_puszysty_v002.mov` → 0 duplicates, scale 1.0000, offset 0.07 px. Use it only when a take drifts in time or framing (e.g. Magnific/other models, or a source not cut to N = s×24+1); keep our HEVC take as the master. Its bar detection found a 42 px bottom bar on B003C008 — check that it doesn't black out real picture. To run it without the .bat: `uv run --with numpy --with opencv-python-headless python -I seedance_align.py <orig> <ai> --order orig-api --spatial --audio none --ffmpeg/--ffprobe <Flow's resources\media-tools\ff*.exe> -o <out>`.
 
+## 4C2. Face keeps the plate actor: mannequin route (works, Artem 2026-12-08)
+
+Sometimes a person swap keeps the face of the plate actor. "Replace the face completely" prompts and face-crop passes did not help: they changed hair and clothes but not the face. Break the identity in two edit passes on the whole take:
+1. **Mannequin pass:** the source is the current take (it already has the right hair and clothes). The prompt turns her face, ears and neck into a smooth matte white 3D mannequin head with no eyes, brows or skin texture, following the head's position, turns and timing. Everything else stays. Seedance also dropped the hair, and that is fine.
+2. **Actor pass:** the source is the mannequin take (a 480p draft is OK). The refs are 3 face photos (front smile, 3/4 smile, 3/4). The prompt gives the mannequin head the actor's face and hair from the refs, keeps the head motion, and puts in AVOID any white or plastic look and a bald head. Artem finalizes it. In AE it goes over the old take, and the old take is switched off.
+Example: WIECEJ DAIRY r057 A003C028 Anna, `WD_A003C028_anna_manekin_v1` → `WD_A003C028_anna_zmanekina_v1`. The same idea on a held product (a blank white model of the new pack, then the print) was being tried on `WD_B003C012_puszysty_manekin_v1`.
+
 ## 4D. Targeted fix of one zone: `scripts/ai_region.py`
 
 `uv run --quiet --script D:\Claude\skills\ai-video-edit\scripts\ai_region.py <cmd> …` (numpy + OpenCV; ffmpeg from env FFMPEG or Flow's media-tools). Never overwrites without `--force`.
