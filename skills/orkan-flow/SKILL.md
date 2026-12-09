@@ -87,6 +87,8 @@ Home edits made in the mirror go back to X: on sync and overwrite it (the old X:
 
 Write prompts for the chosen model in its own format (load `nano-banana-prompting`, `gpt-image-prompting`, `seedance-prompting` as needed). Refs are wired to the generator's `references` port in order — refer to them in the prompt as "image 1, image 2…" in that order. For packshots follow `references/packshot-rules-2027.md` (life situation, pack on the left out of the overlays, hand works on the food, no pouring, no steam, flat packs → top shot…).
 
+Product sheets (refs for a product swap in live-action shots): always include a frame of a hand holding the product on a plain white background (Artem 2026-12-09) — it gives the real scale. Match the hand to the shot (a child's hand if a child holds it). Seedance edit keeps the outline of the object in the source: when the new pack is smaller or another shape than the one held in the plate, say in the prompt how much smaller it is than the source object and that it must not take its outline.
+
 ## References
 
 - `references/snippet-and-presets.md` — snippet JSON format, presets and their parameters, clipboard/paste facts learned from Flow's code.

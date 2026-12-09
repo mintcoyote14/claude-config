@@ -34,5 +34,15 @@
 - [AI take label colours](feedback-ae-take-label-colours.md) — AE label per pass kind: woman pink, her face crop fuchsia, man blue, product orange; every shot
 - [Tech renders in purple](feedback-tech-renders-colour.md) — renders not for output (Seedance sources, prep plates) go from a Purple TECH_ wrapper comp in folder TECH; I start them myself, full comp time span
 - [Flow paste right of all nodes](feedback-flow-paste-right.md) — board column mode: shot's category page, right-most node +600, top of the right band; Ctrl+S in Flow first
-- [Video edits: 480p draft first](feedback-video-draft-480.md) — Seedance edit snippets draft:true 480p, Artem finalizes the good one; check jobs before touching a snippet
+- [Video edits: 480p draft first](feedback-video-draft-480.md) — drafts only to test the idea; anything full-frame in a comp or used as a chain source = 1080p directly (finalized drafts are soft)
 - [Mannequin route for faces](mannequin-route-faces.md) — plate face sticks: pass 1 face -> blank white mannequin head, pass 2 -> actor from refs; works (Anna shot 10)
+- [Seedance takes squeezed in X](seedance-take-x-squeeze.md) — some takes 1-3 % narrower; measure with take_xscale_fit.py, stretch X only in AE
+- [No 4K generation](feedback-no-4k-generation.md) — Seedance stays 1080p (producers: 4K too expensive); more detail = ×2 crop from the 4K plate at 1080p
+- [AE undo mismatch](feedback-ae-undo-mismatch.md) — no save/open/render inside eval.run; purge undo by default after my AE work, silently
+- [No reports of non-actions](feedback-no-report-of-non-actions.md) — report only what was done; no "didn't push / didn't touch" lines
+- [Generate edit range only](feedback-gen-edit-range-only.md) — Seedance source = edit range + small margin (min 97 fr), not whole grading file; trim chained takes too (Weronika 12-09)
+- [AE takes only on command](feedback-ae-takes-only-on-command.md) — new Flow takes into AE only when Artem says; he reviews in Flow first
+- [AE MCP Status panel](ae-mcp-status-panel.md) — docked agent-status panel + click/focus guard; files in D:\_SCRIPTS_\_system, hooks in ~/.claude/settings.json
+- [Sheets: hand on white](feedback-sheet-hand-panel.md) — every product sheet includes a hand holding the product on white (real scale)
+- [Seedance: no product colour notes](feedback-seedance-no-product-colour.md) — colour instructions recolour the whole frame; colour only via the real pack photo, fix in AE
+- [GROCERIES 19 edit range](project-groc19-edit-range.md) — only the drop-into-cart phase is in the edit, from TC 15:44:16:11 = plate frame 50 (Weronika 12-09)
