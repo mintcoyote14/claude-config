@@ -34,11 +34,11 @@
 - [Tech terms in English](feedback-tech-terms-english.md) — keep VFX/post terms (plate, graded plate, take, comp, conform…) in English in Ukrainian chat
 - [AI take label colours](feedback-ae-take-label-colours.md) — AE label per pass kind: woman pink, her face crop fuchsia, man blue, product orange; every shot
 - [Tech renders in purple](feedback-tech-renders-colour.md) — renders not for output (Seedance sources, prep plates) go from a Purple TECH_ wrapper comp in folder TECH; I start them myself, full comp time span
-- [Flow paste right of all nodes](feedback-flow-paste-right.md) — board column mode: shot's category page, right-most node +600, top of the right band; Ctrl+S in Flow first
+- [Flow paste right of all nodes](feedback-flow-paste-right.md) — board column mode: shot's category page, right-most node +200 (Artem 12-10: 600 too far, asked for 200), top of the right band; Ctrl+S in Flow first
 - [Video edits: 480p draft first](feedback-video-draft-480.md) — drafts only to test the idea; anything full-frame in a comp or used as a chain source = 1080p directly (finalized drafts are soft)
 - [Mannequin route for faces](mannequin-route-faces.md) — plate face sticks: pass 1 face -> blank white mannequin head, pass 2 -> actor from refs; works (Anna shot 10)
 - [Seedance takes squeezed in X](seedance-take-x-squeeze.md) — some takes 1-3 % narrower; measure with take_xscale_fit.py, stretch X only in AE
-- [No 4K generation](feedback-no-4k-generation.md) — Seedance stays 1080p (producers: 4K too expensive); more detail = ×2 crop from the 4K plate at 1080p
+- [4K only in FISH](feedback-no-4k-generation.md) — since 12-10 FISH: 4K plates + AE v002 in 4K, draft 480p first then a new 4K node with the same prompt (no finalize); other spots 1080p
 - [AE undo mismatch](feedback-ae-undo-mismatch.md) — no save/open/render inside eval.run; purge undo by default after my AE work, silently
 - [No reports of non-actions](feedback-no-report-of-non-actions.md) — report only what was done; no "didn't push / didn't touch" lines
 - [Generate edit range only](feedback-gen-edit-range-only.md) — Seedance source = edit range + small margin (min 97 fr), not whole grading file; trim chained takes too (Weronika 12-09)
@@ -48,3 +48,7 @@
 - [Seedance: no product colour notes](feedback-seedance-no-product-colour.md) — colour instructions recolour the whole frame; colour only via the real pack photo, fix in AE
 - [GROCERIES 19 edit range](project-groc19-edit-range.md) — only the drop-into-cart phase is in the edit, from TC 15:44:16:11 = plate frame 50 (Weronika 12-09)
 - [No masks/tracking for Seedance](feedback-no-masks-tracking-seedance.md) — Artem 12-09: no tracked paste-ins, marked sources or tracked AE masks; prompt + real refs only
+- [Delivery rules 2027 (12-09 chat)](delivery-rules-2027-shot-spot.md) — source in vfx\shots\PRODUCTION\<SPOT>\<shot>\source, ProRes in vfx\_out\SHOT_SPOT\<SPOT>, prev to output, good takes copied to the shot's genai; labels/prices/4K only after client OK; groc0110 = A006C010
+- [Shared spot project](feedback-shared-spot-project.md) — work in the spot's shared .aep; per-shot projects later in PRODUCTION\<SPOT>\<shot>\compo on command
+- [SUPER CENA price tags](price-tags-super-cena-2027.md) — Piotr 12-10: readable shelf prices in close-ups -> generic SUPER CENA tag (client\MOJA_MA\20261210\SUPER_CENA.jpg)
+- [FISH wizki = client folder](fish-wizki-client-folder.md) — shrimp ref from client\WIECEJ\WIZKI_FISH (18348872448747, print along the long side); salmon = MARINERO 65109905438963, not the client PSD; never delete a pasted ref
