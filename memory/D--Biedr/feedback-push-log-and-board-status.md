@@ -5,7 +5,7 @@ metadata:
   node_type: memory
   type: feedback
   originSessionId: ce8738f3-f744-4b56-a947-6488c983d1c3
-  modified: 2026-12-09T12:52:28.456Z
+  modified: 2026-12-09T17:50:18.944Z
 ---
 
 On 2026-12-08 Artem asked «ти пишеш інфо про пуш в якомусь логу для домашнього клода?». Answer then: no. Only odp's machine files (`state\log.csv` on the work PC, `_pipeline\state.json` / `STATUS_D326.html` in the mirror) existed, and `WORK.md` was still empty. Then he added «і оновлюй статуси на борді».
@@ -22,7 +22,7 @@ On 2026-12-08 Artem asked «ти пишеш інфо про пуш в якому
 - Whenever a take goes into AE, a new .aep version is made, or a step is paused, update `X:\BiedronkaMojaMaWiecej2027_233050\vfx\shots\PRODUCTION\GEN_AI\LOKACJA_SKLEP\TESTY\ARTEM\_tools\production_shots.json`. Back it up first and write it via a .py file. The fields to set:
   - step `"state": "ae"` (✓ in AE), `"wait"` or `"todo"`;
   - shot `status`;
-  - the `ae` path.
+  - the `ae` path. Shot-level `ae` is ALWAYS the path string `"<aep> · _MASTER\<comp>"`; the board JS calls `.split` on it. On 2026-12-09 I set `ae: true` and the whole board broke. The "in AE" flag goes only into the step's `state`. Write Windows paths in `r"..."` strings: a plain string turned `\v`, `\20` and `\14` into control characters.
 - Also after every new snippet / version for a shot (step `gen` = the newest gen node, status says what's wrong with the previous one). Artem reminded again 2026-12-09 «оновляй статуси на борді, не забудь» — do it in the same step as the snippet, without being asked.
 
 Related: [[onedrive-mirror-pipeline]], [[orka-katalog-naming]].

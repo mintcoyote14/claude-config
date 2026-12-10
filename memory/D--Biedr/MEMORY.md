@@ -15,6 +15,7 @@
 - [Video = 1 take first](feedback-video-batch-one.md) — Seedance nodes start with batchCount 1; stills stay at 3
 - [Queue new tasks](feedback-task-queue.md) — new task mid-work = queue it; "спочатку X" reorders, then deliver the queued ones without being asked
 - [Shoot 2026-11-29 reference catalog](shoot-20261129-reference-catalog.md) — USE for new shots: 995 sharp stills on X: (vfx/assets/PRODUKTY/STILL_SHOT_KAMEROWE), how to pick refs, rules
+- [On-set photo catalog 2026-12-09](on-set-refs-catalog-20261209.md) — USE for home/loft sets, dishes, produce, carts: 1464 categorised photos in vfx/assets/REFS/KATALOG_ON_SET_20261209 (+AGENTS.md), index columns, rules
 - [On-set photos 2027](on-set-photos-2027.md) — vfx\assets\_on_set: DAY_1 store (person-free dairy fridges), DAY_2 home, DAY_3 loft + AKTORZY actor photos; OK for refs and generation spaces
 - [AI edit AE project: only ours](feedback-ae-edit-project-only-ours.md) — no colleagues' tests; _MASTER\01_BAZOWE (BAZA_) + 02_DEMO_MP4 (DEMO_) / FOOTAGE\ORIGINAL + AI; green DONE, yellow IN PROGRESS
 - [Full paths from X:](feedback-full-paths.md) — every path in chat and in reports for colleagues written in full from the drive letter
@@ -46,3 +47,4 @@
 - [Sheets: hand on white](feedback-sheet-hand-panel.md) — every product sheet includes a hand holding the product on white (real scale)
 - [Seedance: no product colour notes](feedback-seedance-no-product-colour.md) — colour instructions recolour the whole frame; colour only via the real pack photo, fix in AE
 - [GROCERIES 19 edit range](project-groc19-edit-range.md) — only the drop-into-cart phase is in the edit, from TC 15:44:16:11 = plate frame 50 (Weronika 12-09)
+- [No masks/tracking for Seedance](feedback-no-masks-tracking-seedance.md) — Artem 12-09: no tracked paste-ins, marked sources or tracked AE masks; prompt + real refs only

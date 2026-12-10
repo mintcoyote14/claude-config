@@ -24,6 +24,7 @@
 - **Keep node names SHORT so Flow shows the version** (Artem, 2026-12-01; the node header cuts at ~20 chars): gen `<CAT>_<produkt>_vN` (e.g. `FV_pomidory_v5`, `FISH_dorsz_v9`, `DAIRY_skyr_v8`), no `Pnn`, no `_gen`; F&V = `FV` (alias of FRUITS_AND_VEGGIES, also `CHARC` = CHARCUTERIE, see `CAT_ALIASES` in flow_board.py); short ref prefixes (`P5_wizka`, `D9_grade`…); group `label` like `F&V pomidory v5`; short `title`; `note` = one short line (it becomes the group annotation, e.g. "closer, more blur, refs: wizka + grade"); ref names ≤ ~14 chars (`P5_wizka`, `P5_stand`, `P5_grade`, `P5_kolor`). Shorten everything that shows in Flow. The board strips the trailing `_vN` for the shot name, so the genai product is `POMIDORY`, `DORSZ`…
 - Gen names drive the genai pick name: `<KATEGORIA>_Pnn_<produkt>_gen[_vN]` (or `<KAMPANIA>_<KATEGORIA>_…`). `_gen` / `_gen_vN` is stripped for the shot; `Pnn` is dropped from the product.
 - `refs` order = image 1, 2, 3… in the prompt. Default port `references`; video presets also take `first-frame` / `last-frame` (`-image` mode), `source-video` (`-extend` / edit).
+- **Wiring to nodes already in Flow (`existing` / `reuse_nodes`) was tried 2026-12-09 and reverted** at Artem's request (the board was more stable before). Snippets always carry their own ref nodes; backup of that code: `_tools\_backup\flow_clip_2026-12-09_post-reuse.py`, `flow_board_2026-12-09_post-reuse.py`.
 - Write JSON with the Write tool (bash heredocs mangle backslashes).
 - Validate before telling Artem:
   ```
