@@ -127,6 +127,13 @@ Sometimes a person swap keeps the face of the plate actor. "Replace the face com
 2. **Actor pass:** the source is the mannequin take (a 480p draft is OK). The refs are 3 face photos (front smile, 3/4 smile, 3/4). The prompt gives the mannequin head the actor's face and hair from the refs, keeps the head motion, and puts in AVOID any white or plastic look and a bald head. Artem finalizes it. In AE it goes over the old take, and the old take is switched off.
 Example: WIECEJ DAIRY r057 A003C028 Anna, `WD_A003C028_anna_manekin_v1` → `WD_A003C028_anna_zmanekina_v1`. The same idea on a held product (a blank white model of the new pack, then the print) was being tried on `WD_B003C012_puszysty_manekin_v1`.
 
+**More results, 2026-12-10 (FISH fish0080, flat blue frozen pack -> clear Marinero salmon tray held by a girl, fast camera whip):** none of these changed the held pack:
+- edit with a product sheet, with the stack of the new packs in the freezer, or with an in-shot Nano Banana frame as a ref: right while the pack lies in the freezer, but it turns back into the plate pack once lifted;
+- edit on a static ×1.1 crop around the hands, where the pack fills much more of the frame: no help;
+- edit on only the part after the whip (pack already in her hands), with the official BytePlus pattern «Editing task: Replace the X in Video 1 with the Y from Image 1»: not replaced at all;
+- REFERENCE mode (`referenceTaskType: "reference"`, plate part as `references` video + Nano Banana first/last frames with the new pack + pack wizka + sheet): the take came back almost identical to the plate, the first frame was not even Image 1. With a live-action plate as the video ref, Seedance copies the plate.
+So with a plate in the inputs, Seedance will not change a held object's silhouette. What is left: i2v from approved first/last frames without the plate video (motion only from text, so it drifts), or another model (Kling O1 edit, Luma Ray3 Modify with low structure adherence) via Magnific.
+
 ## 4D. Targeted fix of one zone: `scripts/ai_region.py`
 
 `uv run --quiet --script D:\Claude\skills\ai-video-edit\scripts\ai_region.py <cmd> …` (numpy + OpenCV; ffmpeg from env FFMPEG or Flow's media-tools). Never overwrites without `--force`.
