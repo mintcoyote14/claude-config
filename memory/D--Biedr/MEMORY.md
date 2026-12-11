@@ -47,9 +47,15 @@
 - [Sheets: hand on white](feedback-sheet-hand-panel.md) — every product sheet includes a hand holding the product on white (real scale)
 - [Seedance: no product colour notes](feedback-seedance-no-product-colour.md) — colour instructions recolour the whole frame; colour only via the real pack photo, fix in AE
 - [GROCERIES 19 edit range](project-groc19-edit-range.md) — only the drop-into-cart phase is in the edit, from TC 15:44:16:11 = plate frame 50 (Weronika 12-09)
-- [No masks/tracking for Seedance](feedback-no-masks-tracking-seedance.md) — Artem 12-09: no tracked paste-ins, marked sources or tracked AE masks; prompt + real refs only
+- [Masks & marked sources: clean only](feedback-no-masks-tracking-seedance.md) — Artem 12-11: masks / colour roto in sources OK if precise; rough OpenCV-tracked quads and pasted photos (GROCERIES 14) not
 - [Delivery rules 2027 (12-09 chat)](delivery-rules-2027-shot-spot.md) — source in vfx\shots\PRODUCTION\<SPOT>\<shot>\source, ProRes in vfx\_out\SHOT_SPOT\<SPOT>, prev to output, good takes copied to the shot's genai; labels/prices/4K only after client OK; groc0110 = A006C010
 - [Shared spot project](feedback-shared-spot-project.md) — work in the spot's shared .aep; per-shot projects later in PRODUCTION\<SPOT>\<shot>\compo on command
 - [SUPER CENA price tags](price-tags-super-cena-2027.md) — Piotr 12-10: readable shelf prices in close-ups -> generic SUPER CENA tag (client\MOJA_MA\20261210\SUPER_CENA.jpg)
 - [FISH wizki = client folder](fish-wizki-client-folder.md) — shrimp ref from client\WIECEJ\WIZKI_FISH (18348872448747, print along the long side); salmon = MARINERO 65109905438963, not the client PSD; never delete a pasted ref
 - [No i2v for shot fixes](feedback-no-i2v-exact-frame.md) — exact plate frame is the director's; only edit passes / mannequin route / plate-keeping models
+- [Piotr review rules 12-11](review-rules-piotr-20261211.md) — 95 % vs grading source, same names, 100 % readable labels (no garbled text), alternatives OK; fish0080 freezer to be filled with salmon packs
+- [Colour roto source (Jędrzej 12-11)](colour-roto-source-jedrzej.md) — several people + product in one Seedance pass: colour-filled roto in the source + prompt colour -> what + mid-shot still; more cover = better likeness, less emotion; allowed since 12-11 (clean roto)
+- [Label fix = 1:1 crop spot edit](feedback-label-fix-1to1-crop.md) — garbled logos/labels after a generation: Castorama 1:1 crop method on that label only, not by default
+- [AE swap keeps masks](feedback-ae-swap-keep-masks.md) — new file in place of a masked layer (still → PSD, take → take) gets the old masks / matte; check a frame before TECH render
+- [Previews at 15 Mbps](feedback-preview-15mbps.md) — output mp4 previews use H.264 15 Mbps template; variant suffix _B
+- [Edit timecodes first](feedback-edit-timecodes.md) — mark EDIT IN/OUT from the latest edit; seams, transitions, tech frames (PSD) and layer starts go in the blind zones (handles), never inside EDIT IN-5 .. EDIT OUT+5 frames

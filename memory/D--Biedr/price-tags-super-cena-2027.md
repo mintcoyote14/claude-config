@@ -12,4 +12,4 @@ Piotr Kłosowicz, Teams 2026-12-10 14:35, to Everyone: in all shots with close-u
 Artwork: `X:\BiedronkaMojaMaWiecej2027_233050\client\MOJA_MA\20261210\SUPER_CENA.jpg` (877x760, ochre background, dark-grey "SUPER CENA!", rust-red open rounded frame).
 
 **Why:** the client doesn't want real prices readable in the spots.
-**How to apply:** when a shot (MOJA MA or WIECEJ) shows readable shelf price tags in close-up, plan the SUPER CENA swap for it; which shots and when is Artem's call (ask). Wide shots with unreadable tags are not in scope. Related: [[delivery-rules-2027-shot-spot]], [[feedback-packs-labels-change-only-listed]].
+**How to apply:** when a shot (MOJA MA or WIECEJ) shows readable shelf price tags in close-up, plan the SUPER CENA swap for it; which shots and when is Artem's call (ask). Wide shots with unreadable tags are not in scope. Piotr 12-11: SUPER CENA must show in every such close-up; if a take missed it, check the shot's phase and swap it in compo. Related: [[delivery-rules-2027-shot-spot]], [[feedback-packs-labels-change-only-listed]].

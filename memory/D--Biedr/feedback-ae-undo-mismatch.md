@@ -19,5 +19,6 @@ On 2026-12-09 Artem got "undo group mismatch" errors in AE after my work: «чо
 
 - Purge ONLY with the `project.purge` operation, never `app.purge(...)` inside eval.run (that purges the undo stack while the wrapper's undo group is open). 2026-12-10 the mismatch popup came back after exactly that, plus an eval that threw on its report line after moving a layer.
 - Keep report/readback code in a separate read-only eval.run, after the call that changes things; read values with `valueAtTime(t,true).toString()` (plain `.value` concatenation threw "divide by zero").
+- 2026-12-11 it came back again («в мене знов проблема з ундо»): I used `app.purge(PurgeTarget.UNDO_CACHES)` inside eval.run three times and one read-only eval threw. Fixed with the `project.purge {target:'undo'}` op. Never again: purge only through that op.
 
 Related: [[feedback-vypusty-render]].
