@@ -5,7 +5,7 @@ metadata:
   node_type: memory
   type: project
   originSessionId: 58d7c0ef-95c1-4f6f-9e6c-9880571643fe
-  modified: 2026-12-09T14:49:45.450Z
+  modified: 2026-12-14T14:45:25.415Z
 ---
 
 Built 2026-12-09 for Artem: dockable AE panel **MCP Status** (Window > MCP Status.jsx in AE 2027) shows whether a Claude agent is working in After Effects.
@@ -16,5 +16,7 @@ Built 2026-12-09 for Artem: dockable AE panel **MCP Status** (Window > MCP Statu
 
 - Files are path-independent (hook uses __dirname, guard $PSScriptRoot, loader sets $.global.__mcpStatusRoot). Pixel mascot frames in `_system\mcp_status_art` (make_frames.ps1).
 - Kit for colleagues: `_system\mcp_status_kit\` (install.ps1 / uninstall.ps1 / make_kit.ps1 -> MCP_Status.zip). Rebuild the zip after any panel change.
+
+- Since ~2026-12-11 the org policy (`~/.claude/remote-settings.json`) has `allowManagedHooksOnly: true`, so the personal hook does not run and the panel stays green. Artem asked the admin (Polish email, 12-14) to add it as a managed hook; never work around the policy. Policy changes are watched by task "Claude policy watch" -> `D:\_SCRIPTS_\_system\policy_watch\` (CHANGES.log, snapshots gitignored).
 
 **How to apply:** when Artem reports panel/guard problems, start from these files; any change to the hook affects all Claude Code sessions. Related: [[feedback-ae-undo-mismatch]].

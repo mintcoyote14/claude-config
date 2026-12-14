@@ -1,0 +1,14 @@
+---
+name: feedback-ae-take-import-checklist
+description: Every time a Seedance take goes into a plate comp in AE - measure/fix X width, copy the masks/matte of the layer it replaces, check a frame
+metadata:
+  type: feedback
+---
+
+Artem 2026-12-14: «ти забуваєш деякі речі, поправити по ширині, допасувати матте» — I imported WF80_pstrag_fill_move_v2_4k into fish0080 with only scale/position copied: no X-squeeze measure, no masks/matte from the layer it replaces.
+
+**Why:** takes come 1-3 % narrower in X ([[seedance-take-x-squeeze]]) and a take without the old masks/matte covers the whole plate ([[feedback-ae-swap-keep-masks]]); he then has to fix both by hand.
+**How to apply:** checklist for every take put into a comp over a plate (not for full-AI shots like fish_piekarnik):
+1. measure the X squeeze with take_xscale_fit.py against the plate/source, set X scale (only X) accordingly;
+2. copy masks and track matte from the layer it replaces / the previous take of the same zone;
+3. render 2-3 frames and compare edges with the plate before reporting.

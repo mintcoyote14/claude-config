@@ -59,3 +59,10 @@
 - [AE swap keeps masks](feedback-ae-swap-keep-masks.md) — new file in place of a masked layer (still → PSD, take → take) gets the old masks / matte; check a frame before TECH render
 - [Previews at 15 Mbps](feedback-preview-15mbps.md) — output mp4 previews use H.264 15 Mbps template; variant suffix _B
 - [Edit timecodes first](feedback-edit-timecodes.md) — mark EDIT IN/OUT from the latest edit; seams, transitions, tech frames (PSD) and layer starts go in the blind zones (handles), never inside EDIT IN-5 .. EDIT OUT+5 frames
+- [PSD handed to Artem = his](feedback-psd-artem-edits.md) — never rebuild/overwrite it; fixes go into his smart-object placeholder / his file, back up first
+- [Grading 12-14 after client OK](grading-20261214-po-akceptacji.md) — offline\20261214_PO_AKCEPCIE_KLIENTA for today's CC; render all except store shots; last conform Fri 12-18
+- [Stills = GPT Image, not Banana](feedback-gpt-image-default.md) — since 12-14 every still node uses gpt-image-2-5 Sunburst high, 3 takes; Nano Banana only on request
+- [Blocked deletes → his terminal](feedback-deletes-via-terminal.md) — denied rm/overwrite: give a ready PowerShell command, he runs it; stay in Auto
+- [Take import checklist](feedback-ae-take-import-checklist.md) — every take over a plate: X-squeeze fix, copy masks/matte, check frames; I forgot it 12-14
+- [Flow tools on D:](flow-tools-on-d.md) — board code, snippets, production_shots.json in D:\Biedr\_tools since 12-14; org policy denies my edits on X:
+- [X: blocked → D:](feedback-x-policy-fallback-d.md) — org policy blocks my X: edits: editable work on D:, new files still to X:, deletes on X: via his terminal

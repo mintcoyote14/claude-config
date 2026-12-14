@@ -22,3 +22,4 @@ On 2026-12-09 Artem got "undo group mismatch" errors in AE after my work: «чо
 - 2026-12-11 it came back again («в мене знов проблема з ундо»): I used `app.purge(PurgeTarget.UNDO_CACHES)` inside eval.run three times and one read-only eval threw. Fixed with the `project.purge {target:'undo'}` op. Never again: purge only through that op.
 
 Related: [[feedback-vypusty-render]].
+- 2026-12-14: «поправ ін і аут в 80, бо ундо мені збив» — my purge wiped Artem's own undo history while he was working in the same comp (he lost a work-area change and had to set it again himself). When he is actively editing the same project in parallel, skip the purge or do it only at the very end of a longer session; never right after a tiny change he may want to undo past.

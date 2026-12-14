@@ -26,3 +26,4 @@ On 2026-12-08 Artem asked «ти пишеш інфо про пуш в якому
 - Also after every new snippet / version for a shot (step `gen` = the newest gen node, status says what's wrong with the previous one). Artem reminded again 2026-12-09 «оновляй статуси на борді, не забудь» — do it in the same step as the snippet, without being asked.
 
 Related: [[onedrive-mirror-pipeline]], [[orka-katalog-naming]].
+- 2026-12-14 «на борді прибирай неактуальні сніпети, теж це пропустив мабуть після компакту»: every new snippet gets a step (gen, state todo) and every superseded / failed one gets state done (in AE = ae) in production_shots.json, the same turn — the board folds by these states. Writing that file on X: is blocked for me: write a small python updater (backup + MD5 inside) to D:\Biedr\_tmp and give Artem the one-line `uv run --quiet python -X utf8 -I <script>`.

@@ -13,11 +13,11 @@ Division of work (Artem's rule): **he gives the request, Claude writes the promp
 
 | What | Path |
 |---|---|
-| Tools folder | `X:\BiedronkaMojaMaWiecej2027_233050\vfx\shots\PRODUCTION\GEN_AI\LOKACJA_SKLEP\TESTY\ARTEM\_tools` |
+| Tools folder | **`D:\Biedr\_tools`** (Artem's working copy since 2026-12-14: org policy denies Claude any edit/overwrite on X:, so code, `snippets\` and `production_shots.json` live on D:; board started with `uv run --quiet --script D:\Biedr\_tools\flow_board.py`; `%LOCALAPPDATA%\orkan-flow-board\settings.json` has `snippets_dir` / `shots_file` on D:). The shared original stays at `X:\BiedronkaMojaMaWiecej2027_233050\vfx\shots\PRODUCTION\GEN_AI\LOKACJA_SKLEP\TESTY\ARTEM\_tools` (colleagues' boards run from it, old backups in its `_backup`); D: fixes do not reach it unless Artem copies them |
 | Snippets (Claude's nodes) | `_tools\snippets\*.json` — one file per round, e.g. `WIECEJ_DAIRY_packshots_v3.json` |
 | Board state (picks, notes, targets) | `X:\BiedronkaMojaMaWiecej2027_233050\production\PROJEKT_ORKAN\GRUDZIEN\ARTEM\_flow_board.json` |
 | Ask-Claude request | same folder, `_claude_request.json` |
-| Flow document we paste into | `...\PROJEKT_ORKAN\GRUDZIEN\AP_001.ofl` (gzip JSON, format orkan-flow v10 since the Flow 0.1.19 build of 2026-12-07 — v10 is only a version bump over v9, Flow opens v8/v9 as is; v9 (0.1.18) added a "trash" page) |
+| Flow document we paste into | **`X:\BiedronkaMojaMaWiecej2027_233050\production\PROJEKT_ORKAN\GRUDZIEN\AP_002.ofl` since 2026-12-14 evening** (Artem's new doc; `AP_001.ofl` = everything before). It is the `"doc"` in `%LOCALAPPDATA%\orkan-flow-board\settings.json`; new snippet scripts take it from there (`board_config.load()["doc"]`), never copy it from an old snippet (gzip JSON, format orkan-flow v10 since the Flow 0.1.19 build of 2026-12-07 — v10 is only a version bump over v9, Flow opens v8/v9 as is; v9 (0.1.18) added a "trash" page) |
 | Flow job records | `%APPDATA%\orkan-flow\jobs\<id>\job.json` + `output-N.*` (read-only) |
 | Flow app | `%LOCALAPPDATA%\Programs\orkan-x-flow` (`resources\app.asar` = source, for lookup only) |
 | Workflow doc (UA) | `TESTY\ARTEM\ORKAN_FLOW_robota_z_Claude.md`; packshot plan `TESTY\ARTEM\PACKSHOTY_WIECEJ_plan.md` |

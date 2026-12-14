@@ -30,7 +30,7 @@ Use Magnific only when Artem asks for it or Flow is not available.
 | Finished tests | when Artem says so, **copy** the cut + take to `X:\BiedronkaMojaMaWiecej2027_233050\output\<YYYYMMDD>\zmiana_ujec_testy\<TASK>_DO_AI\` (`src\`, `ai\`, MD5) and comparison mp4s there; if a file moves, relink the AE footage and snippet paths and save first; delete only on his word, file by file with literal paths, `rmdir` empty folders. A busy file: `app.purge(PurgeTarget.ALL_CACHES)` in AE releases it |
 | Working files (refs, extra cuts, tests) | the shot's/project's `source` folder, e.g. `X:\BiedronkaAITest_231450\vfx\shots\ai_video_edit\source\<TASK>_<clip>\` (`ref\` inside) |
 | Downloads (takes, web refs) | into the shot's or project's `genai` folder, or the work folder in `source` (MD5 check) |
-| Flow (route A) | snippets in `X:\BiedronkaMojaMaWiecej2027_233050\vfx\shots\PRODUCTION\GEN_AI\LOKACJA_SKLEP\TESTY\ARTEM\_tools\snippets\`, board `localhost:8766`, Flow doc `...\PROJEKT_ORKAN\GRUDZIEN\AP_001.ofl` (read only). Details: skill `orkan-flow` |
+| Flow (route A) | snippets in `D:\Biedr\_tools\snippets\` (since 2026-12-14; the X: `_tools` copy is read-only for Claude), board `localhost:8766`, Flow doc `X:\BiedronkaMojaMaWiecej2027_233050\production\PROJEKT_ORKAN\GRUDZIEN\AP_002.ofl` since 2026-12-14 (AP_001 before; read only). Details: skill `orkan-flow` |
 | Magnific board (route B) | **Ask Artem which board (Space) to work on** (e.g. the 2026-12-01 tests used **ai edit video** `a359be2a-b448-4351-94b2-6424b5db0c1f`, project folder `cad5c083-c861-4526-b572-b01c01897597`); upload into that board's project folder |
 | ffmpeg / ffprobe | `C:\Program Files\FFmpeg\bin\` (not on PATH; in bash `"/c/Program Files/FFmpeg/bin/ffmpeg.exe"`) |
 
