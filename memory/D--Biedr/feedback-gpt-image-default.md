@@ -9,3 +9,5 @@ Artem 2026-12-14: «переходимо на майбутнє на генера
 
 **Why:** Nano Banana 2.1 drifted magenta on the FISH fish stills (12-11/12-14); GPT Image 2.5 Sunburst kept colour and did the baked fish, the freezer fill and the label fixes well.
 **How to apply:** default for all stills from now on; video stays Seedance. Related: [[feedback-colour-in-ae-artem]], [[feedback-label-fix-1to1-crop]].
+
+**2026-12-14 evening — reversed for FISH piekarnik:** Artem: «що це за слоп херня в гпт ... давай вернемося на банану, він реалістичніше робить». GPT Image looked fake on the kitchen/oven/food stills; use Nano Banana for realistic live-action stills (people, food, interiors) unless he asks for GPT. Don't run GPT + Banana pairs by default any more.
