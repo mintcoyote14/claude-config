@@ -1,0 +1,15 @@
+---
+name: magnific-boards-ap-numbering
+description: "New Magnific boards (Spaces) are named \"AP 01\", \"AP 02\"… — first one created 2026-12-15 for WIECEJ FISH"
+metadata:
+  node_type: memory
+  type: feedback
+  originSessionId: ce8738f3-f744-4b56-a947-6488c983d1c3
+  modified: 2026-12-15T13:00:13.644Z
+---
+
+New Magnific Spaces boards get the name `AP NN` (AP 01, AP 02, …), not a descriptive name. AP 01 = created 2026-12-15 on the orkafilm.pl account (AP, Business, shared credit pool), project BiedronkaMojaMaWiecej2027_233050, for WIECEJ FISH (fish_piekarnik side vid v17 4K).
+
+**Why:** Artem said «борд позначай АР 01» right after I named it "WIECEJ FISH AP".
+
+**How to apply:** when asked for a new Magnific board, check `spaces_list` for the highest `AP NN` and take the next number; put it in the project of the job. Related: [[magnific-board-layout-preference]].

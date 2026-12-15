@@ -66,3 +66,9 @@
 - [Take import checklist](feedback-ae-take-import-checklist.md) — every take over a plate: X-squeeze fix, copy masks/matte, check frames; I forgot it 12-14
 - [Flow tools on D:](flow-tools-on-d.md) — board code, snippets, production_shots.json in D:\Biedr\_tools since 12-14; org policy denies my edits on X:
 - [X: blocked → D:](feedback-x-policy-fallback-d.md) — org policy blocks my X: edits: editable work on D:, new files still to X:, deletes on X: via his terminal
+- [No food styling ref](feedback-no-foodstyling-ref.md) — never add FOODSTYLING_TROUT to piekarnik stills; describe the baked fish in words
+- [Magnific boards AP NN](magnific-boards-ap-numbering.md) — new Magnific boards named "AP 01", "AP 02"…; AP 01 = WIECEJ FISH (12-15), orkafilm.pl account
+- [Previews to X: output](feedback-previews-to-x-output.md) — every preview (also edit-piece) to output\_WIECEJ\<SPOT>\<today> on X:, not D:\Biedr\_tmp; missing date folder → his terminal
+- [Magnific: run on command](feedback-magnific-run-on-command.md) — build nodes freely, spaces_run only on his explicit command per node; never chain passes myself
+- [1080 under 4K in AE](feedback-ae-1080-under-4k.md) — 4K layer above the 1080p (same masks/fx), old 1080p → Sandstone label + off; check coverage vs latest offline XML
+- [FISH piekarnik handed over](fish-piekarnik-handed-over.md) — 12-15 Weronika gave the full-AI oven shot to someone else; not ours, not in reports
