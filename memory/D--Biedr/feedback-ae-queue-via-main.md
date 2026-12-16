@@ -1,0 +1,16 @@
+---
+name: feedback-ae-queue-via-main
+description: "Only one AE 2027 runs; all Biedronka sessions use it strictly in turn — ask the main session \"2027\" for the slot before any AE call, report \"AE free\" after"
+metadata:
+  node_type: memory
+  type: feedback
+  originSessionId: 42b53de8-a2fd-4d28-aa9c-db27b55b0d6e
+  modified: 2026-12-16T11:37:55.522Z
+---
+
+Artem 2026-12-16: «всі по черзі мають робити в ае». The main session "2027" (local_8a8e084c-…) runs the AE queue for FISH / DAIRY / GROCERIES sessions.
+
+**Why:** a single After Effects 2027 instance; sessions opening their projects over each other's unsaved work broke things during the per-shot split.
+**How to apply:** before any AE MCP call (open, edit, render, even a frame check) send the main session a slot request and wait for its OK; when done: save, close (project.new save=false is fine), and message it "AE free". AE's dirty flag turns true after any MCP call even on an empty project — not a real unsaved change. Related: [[feedback-ae-undo-mismatch]].
+
+**Hook since 2026-12-16 (safety net, asking still required):** `D:\_SCRIPTS_\_system\mcp_status_hook.js` denies `mcp__aftereffects__*` with a reason starting «AE QUEUE» while another session holds AE (held from first AE call until that turn ends, or 10 min idle; a running call like a render holds up to 90 min). On «AE QUEUE»: no retry loop, don't touch the other project — tell the main session I'm waiting or end the turn and ask later. Before ending a turn that used AE: save and leave AE clean.

@@ -8,6 +8,8 @@ Before making tech frames (PSD, stills, screenshots), Seedance sources or render
 
 **Check on every frame request:** when Artem says "make a still on frame X" (then fixed in Photoshop etc.), first check X against the edit: it must lie in a blind zone (before EDIT IN - 5 fr or after EDIT OUT + 5 fr). Check silently: do not report the check when the frame is fine. Only if it falls inside the clean range, warn before doing anything and propose the nearest blind-zone frame.
 
+**Also when I pick the frame myself:** breakdown stills (Nano Banana stills from a plate frame) are tech frames too: take the plate frame from a blind zone where the action still shows (Artem 2026-12-16, HOME CARE: I had taken stills inside the edit, moved to fr 42/42/104). Then Artem: make BOTH — one still from a blind-zone frame and one from inside the edit where everything shows (2 gens per snippet); a close blind-zone frame gets wide frames of the same take as extra refs so the shelf is changed correctly.
+
 **Why:** Artem 2026-12-11 after fish0080: the freezer PSD tech frame was at 1.16 s while the work area started at 1.0 s; he said «на майбутнє - треба відмічати і враховувати таймкоди монтажу і робити технічні файли, як у нас псд і скріни, на сліпих зонах».
 
 **How to apply:** same marker style as fish_piekarnik A/B (EDIT IN at handle end, EDIT OUT on the last frame, work area = edit range). See [[feedback-gen-edit-range-only]], [[feedback-ae-swap-keep-masks]].

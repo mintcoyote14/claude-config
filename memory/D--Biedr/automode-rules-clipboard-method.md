@@ -1,0 +1,18 @@
+---
+name: automode-rules-clipboard-method
+description: "How Artem adds projects/rules to autoMode.allow in ~/.claude/settings.json — I prepare the whole file, he pastes it (Ctrl+A, Ctrl+V)"
+metadata:
+  node_type: memory
+  type: feedback
+  originSessionId: 42b53de8-a2fd-4d28-aa9c-db27b55b0d6e
+  modified: 2026-12-16T09:14:12.650Z
+---
+
+Method agreed 2026-12-16 for changing `autoMode.allow` in `C:\Users\a.popyk\.claude\settings.json` (e.g. adding another X: project to the delete/rename-own-files rule):
+1. Read the live file (utf-8-sig), change only the needed text in Python, `json.loads` it to validate, write the full result to the scratchpad.
+2. Put the WHOLE file on the clipboard: `Get-Content -Raw -Encoding UTF8 <scratch file> | Set-Clipboard`.
+3. He opens `notepad "$env:USERPROFILE\.claude\settings.json"`, Ctrl+A, Ctrl+V, Ctrl+S. If he asks «ще раз в буфер», re-copy the same file.
+4. After «є», check: file parses, same JSON content as prepared (Notepad changes line endings only), hooks/permissions still there.
+
+**Why:** I must not edit my own permission settings, even on his request; 12-16 I gave a fragment with `...` and his paste broke the JSON (the file was ignored, renames stayed blocked).
+**How to apply:** never give partial snippets or `...` for settings.json — always the full validated file via clipboard. Current rule (12-16): delete/rename only files Claude created itself, via Bash rm / mv -n, on X:\BiedronkaMojaMaWiecej2027_233050\, X:\BiedronkaPricesOnGoing2026_231510\, X:\BiedronkaAITest_231450\, X:\BiedronkaSwiezaki2026_231584\ and all of D:\. To add a project, insert it into that list. Related: [[feedback-deletes-via-terminal]].

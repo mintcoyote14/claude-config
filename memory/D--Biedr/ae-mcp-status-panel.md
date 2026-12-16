@@ -19,4 +19,6 @@ Built 2026-12-09 for Artem: dockable AE panel **MCP Status** (Window > MCP Statu
 
 - 2026-12-11..12-15 the org policy (`~/.claude/remote-settings.json`) had `allowManagedHooksOnly: true` and the hook did not run (panel stuck green). Admin set it to false on 2026-12-15 19:35; hook verified working again. If it breaks again, check that flag first; never work around the policy. Policy changes are watched by task "Claude policy watch" -> `D:\_SCRIPTS_\_system\policy_watch\` (CHANGES.log, snapshots gitignored).
 
+- 2026-12-16: the hook also runs the AE queue lock (denies AE calls while another session holds AE), see [[feedback-ae-one-at-a-time]]. Kit zip not rebuilt for it yet.
+
 **How to apply:** when Artem reports panel/guard problems, start from these files; any change to the hook affects all Claude Code sessions. Related: [[feedback-ae-undo-mismatch]].

@@ -5,7 +5,7 @@ metadata:
   node_type: memory
   type: project
   originSessionId: b224114b-0cbd-4f27-af39-c2cf24cf7759
-  modified: 2026-12-08T14:06:50.544Z
+  modified: 2026-12-16T14:57:12.688Z
 ---
 
 Since 2026-12-07 Artem works at the office PC over Splashtop (poor quality). He reviews and edits at home in After Effects 2027, using OneDrive on his home PC (business account a.popyk@orkafilm.pl, tenant OTO FAMILY, 1 TB, Files On-Demand on). The home PC has its own Claude Code with the AE MCP.
@@ -31,7 +31,7 @@ Since 2026-12-07 Artem works at the office PC over Splashtop (poor quality). He 
   - `status`: STATUS.txt + state.json + HTML.
 - **Visual status:** `_pipeline\REPORT.cmd` builds `STATUS_<PC>.html` (In sync / Newer on X: / Only on X: / Edited at home / New on OneDrive / Approved / Conflict).
   - It also runs at home (PS 5.1); the X: side comes from `state.json`.
-- **Sync board** (Artem asked for colours per project + a Sync button): `_pipeline\SYNC_BOARD.cmd` → `sync_board.ps1` (HttpListener, `http://localhost:8767`) + `sync_board.html`; sources in `D:\Biedr\_tmp\onedrive_pipeline`, copied by odp like the other own files.
+- **Sync board** (Artem asked for colours per project + a Sync button): `_pipeline\SYNC_BOARD.cmd` → `sync_board.ps1` (HttpListener, `http://localhost:8768`) + `sync_board.html`; sources in `D:\Biedr\_tmp\onedrive_pipeline`, copied by odp like the other own files.
   - One card per category coloured by the worst state; .aep rows on top; buttons Sync / Sync all / Refresh, Keep home / Keep X: on conflicts. Data from `report.ps1 -Json`.
   - Work PC: buttons run odp.ps1 as a hidden pwsh job (log `state\board_job.log`); a click on the board counts as Artem asking.
   - Home PC: buttons append to `_pipeline\sync_request.json`; the work board polls it every 10 s, runs the requests and writes `_pipeline\sync_result.json`.
@@ -80,4 +80,8 @@ Since 2026-12-07 Artem works at the office PC over Splashtop (poor quality). He 
 - Then open the file in AE from X: and check the footage and his change.
 - Before a pull, make sure the .aep is not open in AE here. Close it without saving.
 
+**Who syncs (Artem, 2026-12-16, overrides the 12-08 paragraph below):** «лише по запитах, все на синхро відправляється тобі в гілку». Every push / pull goes through the "OneDrive sync" session (OneDrive mirror pipeline sync session, local_2ba9962e…): other sessions (main 2027, spot branches) send their sync requests there via SendMessage and don't run odp push/pull themselves. Only on request: no background watching or unasked pushes. The sync board may stay on (presence indicator, Artem's own clicks).
+
 **How to apply (changed 2026-12-08):** Artem to the main Biedronka session: «пушни дейрі до ван драйв далі файли кидай до синхронізації туди, після обробки і перегляду на дом компі, скинемо назад на Х». So **the main session now pushes itself**: after new takes / sources / renders land in a category, run `pwsh -NoProfile -File D:\Biedr\_tmp\onedrive_pipeline\odp.ps1 push -Category WIECEJ\<CAT>` (in the background) and say what went to OneDrive. **Pull back to X:** only when Artem says he finished at home. **Add any other folder/file to the mirror** (since 2026-12-08, Synchro added it): `pwsh -NoProfile -File D:\Biedr\_tmp\onedrive_pipeline\odp.ps1 push -Path <path relative to X:\BiedronkaMojaMaWiecej2027_233050>`, e.g. `-Path grading\20261207_preCC\WIECEJ_DAIRY_vs1` (graded plates DAIRY, ~10.8 GB); tracked in the manifest, MD5-verified, never overwrites a copy edited at home. The "OneDrive sync" session still owns the scripts themselves (fixes, new features). See [[feedback-full-paths]], [[feedback-one-version-per-spot]], [[ai-video-edit-pipeline]].
+
+**Since 2026-12-16 (Artem: «лише по запитах, все на синхро відправляється тобі в гілку»):** every push/pull goes only through the Synchro session (local_2ba9962e…), on request: send it the full X: path, direction, whether the .aep is open in AE; nobody else runs odp.ps1 push/pull. Sync board on http://localhost:8768 (8767 taken by a 2nd Flow board instance).

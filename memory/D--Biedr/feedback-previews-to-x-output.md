@@ -12,4 +12,4 @@ Previews Artem asks for («випусти превку», incl. a shot's piece o
 
 **Why:** 2026-12-15 I rendered the fish_piekarnik edit preview to D: (copying the v11/v12 queue items) and Artem asked «чому не на Х? … в сьогоднішній».
 
-**How to apply:** if today's date folder is missing, my mkdir on X: is denied — give him the `New-Item -ItemType Directory` command, then render. Same name as the earlier release (WIECEJ_FISH_vs1_piekarnik_B.mp4) in the new date folder. Related: [[output-folders-2027]], [[feedback-preview-15mbps]], [[feedback-deletes-via-terminal]].
+**How to apply:** Artem 2026-12-16: I MAY create folders in output (date/spot folders by the existing scheme; written into the global rules). If my mkdir is still blocked by the permission layer, give him the `New-Item -ItemType Directory` command, then render. MOJA MA HOME CARE output folder = `output\_MOJA_MA\HOMECARE\` (no underscore). Same name as the earlier release (WIECEJ_FISH_vs1_piekarnik_B.mp4) in the new date folder. Related: [[output-folders-2027]], [[feedback-preview-15mbps]], [[feedback-deletes-via-terminal]].

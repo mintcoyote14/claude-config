@@ -20,3 +20,5 @@ Artem's core point: «щоб не створювати лишніх папок �
 - Not tied to one shot (pipeline backups, shared tools, spot/campaign-level backup or test folders) → D: (`D:\Biedr\...`). odp.ps1 pull backups → `D:\Biedr\_backup_onedrive`; FISH `_out` backups → `D:\Biedr\_backup\WIECEJ_FISH`.
 
 Related: [[feedback-temp-files-on-d]], [[feedback-x-policy-fallback-d]], [[onedrive-mirror-pipeline]].
+
+Exception (Artem 2026-12-16): folders inside `output\` (date/spot folders for previews and renders, existing scheme) are allowed.

@@ -29,7 +29,7 @@
 - [Chained pass = whole take](feedback-chain-whole-take.md) — next swap on an AI take uses the whole take as source-video; AE take layers full length, no trim
 - [Brief 12-08 + 2K/4K plates](biedronka-2027-priorities-4k.md) — Artem 4 DAIRY shots; actors→send→product; graded plates now grading/20261208/*_4K (4096x3072, 1 s handles; 20261207_preCC was a wrong release); 2K/4K out, edit Wed 12-09
 - [Packs & labels: change only listed](feedback-packs-labels-change-only-listed.md) — watch pack/label text in swaps; change only what the breakdown/Artem names, rest stays as shot
-- [OneDrive mirror pipeline](onedrive-mirror-pipeline.md) — X: master, OneDrive 1:1 mirror; push AND pull only on Artem's command (since 12-08 afternoon, no auto-push)
+- [OneDrive mirror pipeline](onedrive-mirror-pipeline.md) — X: master, OneDrive 1:1 mirror; push AND pull only on request; since 12-16 all sync requests go to the OneDrive sync session, others don't run odp
 - [Push log + board status](feedback-push-log-and-board-status.md) — after every push a W-NNN entry in _pipeline\agents\WORK.md (read HOME.md first); keep production_shots.json states ("ae") current
 - [Tech terms in English](feedback-tech-terms-english.md) — keep VFX/post terms (plate, graded plate, take, comp, conform…) in English in Ukrainian chat
 - [AI take label colours](feedback-ae-take-label-colours.md) — AE label per pass kind: woman pink, her face crop fuchsia, man blue, product orange; every shot
@@ -71,7 +71,17 @@
 - [Previews to X: output](feedback-previews-to-x-output.md) — every preview (also edit-piece) to output\_WIECEJ\<SPOT>\<today> on X:, not D:\Biedr\_tmp; missing date folder → his terminal
 - [Magnific: run on command](feedback-magnific-run-on-command.md) — build nodes freely, spaces_run only on his explicit command per node; never chain passes myself
 - [1080 under 4K in AE](feedback-ae-1080-under-4k.md) — 4K layer above the 1080p (same masks/fx), old 1080p → Sandstone label + off; check coverage vs latest offline XML
-- [FISH piekarnik handed over](fish-piekarnik-handed-over.md) — 12-15 Weronika gave the full-AI oven shot to someone else; not ours, not in reports
+- [FISH piekarnik back](fish-piekarnik-handed-over.md) — handed over 12-15, back with us 12-16: v18 shot with last frame FISH_Image_Generator_06 (genai WF_pk_bok_last_ig06.png)
 - [Orkan Flow 0.1.21](orkan-flow-0121.md) — 12-15: 4K queues at BytePlus with priority (no timeout), 24 h download window (keep Flow open), sticky notes, autosave; Flow MCP promised by Bartek for 12-16
 - [Check Flow jobs first](feedback-check-flow-jobs-first.md) — Artem runs/re-runs/deletes nodes himself; read the jobs folder after each snippet, report new takes unasked
 - [No extra folders on X:](feedback-no-extra-folders-on-x.md) — new folders on X: only as shot folders (shot code); inside them anything for that shot (backups, temp); the rest on D:
+- [autoMode rules via clipboard](automode-rules-clipboard-method.md) — to add a project to the delete/rename-own-files rule: I build the whole validated settings.json, clipboard, he pastes Ctrl+A/Ctrl+V; never fragments
+- [Watch offline edits](feedback-watch-offline-edits.md) — check newest edits in X:\...\offline (new dated folders / XML); shot in/out or range changes → message the spot branch
+- [AE one branch at a time](feedback-ae-one-at-a-time.md) — single AE 2027; branches ask the main session for the AE slot, save+close+report "AE free"; never close another branch's dirty project
+- [AE queue via main session](feedback-ae-queue-via-main.md) — one AE for all sessions: ask main session 2027 for the slot before any AE call, save+close+"AE free" after
+- [DAIRY per-shot AE projects](dairy-per-shot-projects.md) — since 12-16 work in PRODUCTION\WIECEJ_DAIRY\<shot>\compo\<shot>_AP_v001.aep; shared v003 untouched; AE one session at a time
+- [Store photos = loose guide](feedback-store-photos-loose-guide.md) — Artem's shelf photos give approximate look/filling only; shelves, light, grade from the plate, never 1:1
+- [Branch opens the board](feedback-branch-opens-board.md) — every branch making a new snippet opens/reloads localhost:8766/work in its own Browser pane; put it in every brief
+- [No name address](feedback-no-name-address.md) — don't open replies with «Артеме,»; just «ти»
+- [_out timecodes](feedback-out-timecodes.md) — shot/OUT comp start TC = plate TC (as in _out); ffprobe-check TC + frame count after every _out render (helps the edit)
+- [Board write queue](feedback-board-write-queue.md) — board files (production_shots.json, snippets, _flow_board.json) only via board_lock.py; one flow_board.py, open by URL
