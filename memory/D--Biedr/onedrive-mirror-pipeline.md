@@ -15,7 +15,7 @@ Since 2026-12-07 Artem works at the office PC over Splashtop (poor quality). He 
   - New takes, frames and renders land on X: first.
 - **Home edits overwrite X:** (Artem's rule, 2026-12-07): «можна перезаписувати, якщо дома я зроблю зміни, просто синхронізувати пайплайн. створив на роботі - глянув і змінив вдома - перенеси зміни на Х».
   - A file made at work and edited at home goes back to X: on sync, with no extra approval.
-  - Safety: the X: version is first backed up to `X:\BiedronkaMojaMaWiecej2027_233050\_backup_onedrive\<yyyyMMdd_HHmmss>\<same rel path>`, with MD5 checks on both copies.
+  - Safety: the X: version is first backed up to `D:\Biedr\_backup_onedrive\<yyyyMMdd_HHmmss>\<same rel path>` (on X: until 2026-12-15, moved: no extra folders on X:), with MD5 checks on both copies.
   - If X: also changed since the last push, it is a conflict: it is skipped and Artem decides.
   - New files made at home still need `_pipeline\_approved.txt` + promote, which never overwrites X:.
 - **Scripts:** `D:\Biedr\_tmp\onedrive_pipeline\odp.ps1` (pwsh 7). State is in `state\manifest.json` and `log.csv`.

@@ -6,7 +6,7 @@
 - [KROPKA: write on command](feedback-kropka-write-on-command.md) — tasks/status/paths in KROPKA only when Artem says so; never the csv; Artem = "Artem" in breakdowns
 - [KROPKA = ORKA Katalog](orka-katalog-naming.md) — codename for Artur's program; KATALOG data files I read (csv, _zadania json), naming scheme, shots\2027 tree, never write its csv
 - [Merge pending Flow nodes](feedback-flow-nodes-merge.md) — not-yet-generated vN gets new fixes added, no separate snippet per note
-- [«випусти» = render](feedback-vypusty-render.md) — «випусти» means queue AND start the AE render myself
+- [«випусти» = render](feedback-vypusty-render.md) — «випусти» = queue AND render myself; _out always overwrites the existing version, other outputs: «випусти» = new file, «надпиши» = overwrite
 - [One version per spot](feedback-one-version-per-spot.md) — fixes overwrite the same .aep/render; new version only on Artem's command
 - [Spot names untranslated](feedback-spot-names.md) — write WIECEJ / MOJA MA / DAIRY etc. as-is in chat, never translate
 - [AI video edit pipeline](ai-video-edit-pipeline.md) — ask which AE project → section → 24 fps cut → Seedance edit: Orkan Flow (preferred; since Flow 0.1.16 no assets needed) or Magnific → AE at 25 fps; skill `ai-video-edit`
@@ -37,7 +37,7 @@
 - [Flow paste under the latest snippet](feedback-flow-paste-right.md) — since 12-10: stack right under the right-most generator's column on the shot's page (+200 gap); right-of-all only as fallback; Ctrl+S in Flow first
 - [Video edits: 480p draft first](feedback-video-draft-480.md) — drafts only to test the idea; anything full-frame in a comp or used as a chain source = 1080p directly (finalized drafts are soft)
 - [Mannequin route for faces](mannequin-route-faces.md) — plate face sticks: pass 1 face -> blank white mannequin head, pass 2 -> actor from refs; works (Anna shot 10)
-- [Seedance takes squeezed in X](seedance-take-x-squeeze.md) — some takes 1-3 % narrower; measure with take_xscale_fit.py, stretch X only in AE
+- [Seedance takes squeezed in X](seedance-take-x-squeeze.md) — some takes 1-3 % narrower; measure with our take_xscale_fit(_4k).py (Seedance_fix v4 off since 12-15 evening), stretch X only in AE
 - [4K only in FISH](feedback-no-4k-generation.md) — since 12-10 FISH: 4K plates + AE v002 in 4K, draft 480p first then a new 4K node with the same prompt (no finalize); other spots 1080p
 - [AE undo mismatch](feedback-ae-undo-mismatch.md) — no save/open/render inside eval.run; purge undo by default after my AE work, silently
 - [No reports of non-actions](feedback-no-report-of-non-actions.md) — report only what was done; no "didn't push / didn't touch" lines
@@ -64,7 +64,7 @@
 - [Stills model](feedback-gpt-image-default.md) — 12-14 morning GPT Image default; 12-14 evening Artem: back to Nano Banana (GPT looks like slop on realistic stills)
 - [Blocked deletes → his terminal](feedback-deletes-via-terminal.md) — denied rm/overwrite: give a ready PowerShell command, he runs it; stay in Auto
 - [Take import checklist](feedback-ae-take-import-checklist.md) — every take over a plate: X-squeeze fix, copy masks/matte, check frames; I forgot it 12-14
-- [Flow tools on D:](flow-tools-on-d.md) — board code, snippets, production_shots.json in D:\Biedr\_tools since 12-14; org policy denies my edits on X:
+- [Flow tools on D:](flow-tools-on-d.md) — board code, snippets, production_shots.json ONLY in D:\Biedr\_tools (X: copy retired 12-15); launch.json flow-board -> D:
 - [X: blocked → D:](feedback-x-policy-fallback-d.md) — org policy blocks my X: edits: editable work on D:, new files still to X:, deletes on X: via his terminal
 - [No food styling ref](feedback-no-foodstyling-ref.md) — never add FOODSTYLING_TROUT to piekarnik stills; describe the baked fish in words
 - [Magnific boards AP NN](magnific-boards-ap-numbering.md) — new Magnific boards named "AP 01", "AP 02"…; AP 01 = WIECEJ FISH (12-15), orkafilm.pl account
@@ -72,3 +72,6 @@
 - [Magnific: run on command](feedback-magnific-run-on-command.md) — build nodes freely, spaces_run only on his explicit command per node; never chain passes myself
 - [1080 under 4K in AE](feedback-ae-1080-under-4k.md) — 4K layer above the 1080p (same masks/fx), old 1080p → Sandstone label + off; check coverage vs latest offline XML
 - [FISH piekarnik handed over](fish-piekarnik-handed-over.md) — 12-15 Weronika gave the full-AI oven shot to someone else; not ours, not in reports
+- [Orkan Flow 0.1.21](orkan-flow-0121.md) — 12-15: 4K queues at BytePlus with priority (no timeout), 24 h download window (keep Flow open), sticky notes, autosave; Flow MCP promised by Bartek for 12-16
+- [Check Flow jobs first](feedback-check-flow-jobs-first.md) — Artem runs/re-runs/deletes nodes himself; read the jobs folder after each snippet, report new takes unasked
+- [No extra folders on X:](feedback-no-extra-folders-on-x.md) — new folders on X: only as shot folders (shot code); inside them anything for that shot (backups, temp); the rest on D:

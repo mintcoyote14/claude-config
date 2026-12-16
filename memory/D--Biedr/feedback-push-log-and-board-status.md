@@ -19,7 +19,7 @@ On 2026-12-08 Artem asked «ти пишеш інфо про пуш в якому
   - what was removed;
   - what is expected from home.
 - Before pushing, read `HOME.md` and reply there with «Re: H-NNN».
-- Whenever a take goes into AE, a new .aep version is made, or a step is paused, update `X:\BiedronkaMojaMaWiecej2027_233050\vfx\shots\PRODUCTION\GEN_AI\LOKACJA_SKLEP\TESTY\ARTEM\_tools\production_shots.json`. Back it up first and write it via a .py file. The fields to set:
+- Whenever a take goes into AE, a new .aep version is made, or a step is paused, update `D:\Biedr\_tools\production_shots.json`. Back it up first and write it via a .py file. The fields to set:
   - step `"state": "ae"` (✓ in AE), `"wait"` or `"todo"`;
   - shot `status`;
   - the `ae` path. Shot-level `ae` is ALWAYS the path string `"<aep> · _MASTER\<comp>"`; the board JS calls `.split` on it. On 2026-12-09 I set `ae: true` and the whole board broke. The "in AE" flag goes only into the step's `state`. Write Windows paths in `r"..."` strings: a plain string turned `\v`, `\20` and `\14` into control characters.
