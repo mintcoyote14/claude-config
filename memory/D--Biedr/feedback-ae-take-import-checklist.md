@@ -12,3 +12,4 @@ Artem 2026-12-14: «ти забуваєш деякі речі, поправит�
 1. measure the X squeeze with take_xscale_fit.py against the plate/source, set X scale (only X) accordingly;
 2. copy masks and track matte from the layer it replaces / the previous take of the same zone;
 3. render 2-3 frames and compare edges with the plate before reporting.
+4. (since 2026-12-17, Artem «локально теж пригодиться») run the local stutter check on the take before reporting it: `uv run --quiet --script D:\Biedr\_tools\take_stutter_check.py <take> --ref <24 fps Seedance source> --out D:\Biedr\_tmp\stutter` (edit passes; `--ref` keeps plate motion from being flagged) or without `--ref` for full-AI shots. Report DUP / STUTTER / PERIODIC findings with frame numbers; exit 1 = something to look at. See [[seedance-stutter-byteplus-smoothness]].

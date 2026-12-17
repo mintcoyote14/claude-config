@@ -70,18 +70,28 @@
 - [Magnific boards AP NN](magnific-boards-ap-numbering.md) — new Magnific boards named "AP 01", "AP 02"…; AP 01 = WIECEJ FISH (12-15), orkafilm.pl account
 - [Previews to X: output](feedback-previews-to-x-output.md) — every preview (also edit-piece) to output\_WIECEJ\<SPOT>\<today> on X:, not D:\Biedr\_tmp; missing date folder → his terminal
 - [Magnific: run on command](feedback-magnific-run-on-command.md) — build nodes freely, spaces_run only on his explicit command per node; never chain passes myself
-- [1080 under 4K in AE](feedback-ae-1080-under-4k.md) — 4K layer above the 1080p (same masks/fx), old 1080p → Sandstone label + off; check coverage vs latest offline XML
+- [1080 under 4K in AE](feedback-ae-1080-under-4k.md) — 4K layer above the 1080p (same masks/fx), old 1080p → Brown label (Sandstone = precomps only since 12-17) + off; check coverage vs latest offline XML
 - [FISH piekarnik back](fish-piekarnik-handed-over.md) — handed over 12-15, back with us 12-16: v18 shot with last frame FISH_Image_Generator_06 (genai WF_pk_bok_last_ig06.png)
-- [Orkan Flow 0.1.21](orkan-flow-0121.md) — 12-15: 4K queues at BytePlus with priority (no timeout), 24 h download window (keep Flow open), sticky notes, autosave; Flow MCP promised by Bartek for 12-16
+- [Orkan Flow 0.1.21](orkan-flow-0121.md) — 0.1.22 installed 12-17 (New/Open in same editor, pitch projects); 12-15: 4K queues at BytePlus with priority (no timeout), 24 h download window (keep Flow open), sticky notes, autosave; Flow MCP promised by Bartek for 12-16
 - [Check Flow jobs first](feedback-check-flow-jobs-first.md) — Artem runs/re-runs/deletes nodes himself; read the jobs folder after each snippet, report new takes unasked
 - [No extra folders on X:](feedback-no-extra-folders-on-x.md) — new folders on X: only as shot folders (shot code); inside them anything for that shot (backups, temp); the rest on D:
 - [autoMode rules via clipboard](automode-rules-clipboard-method.md) — to add a project to the delete/rename-own-files rule: I build the whole validated settings.json, clipboard, he pastes Ctrl+A/Ctrl+V; never fragments
 - [Watch offline edits](feedback-watch-offline-edits.md) — check newest edits in X:\...\offline (new dated folders / XML); shot in/out or range changes → message the spot branch
 - [AE one branch at a time](feedback-ae-one-at-a-time.md) — single AE 2027; branches ask the main session for the AE slot, save+close+report "AE free"; never close another branch's dirty project
+- [Spot branch never gives AE go](feedback-spot-branch-no-ae-go.md) — only 2027 grants the AE slot; no "you hold it, go" / "tell the next one" from coordinators
 - [AE queue via main session](feedback-ae-queue-via-main.md) — one AE for all sessions: ask main session 2027 for the slot before any AE call, save+close+"AE free" after
-- [DAIRY per-shot AE projects](dairy-per-shot-projects.md) — since 12-16 work in PRODUCTION\WIECEJ_DAIRY\<shot>\compo\<shot>_AP_v001.aep; shared v003 untouched; AE one session at a time
+- [Per-shot AE projects (DAIRY, HOME CARE)](dairy-per-shot-projects.md) — PRODUCTION\<SPOT>\<shot>\compo\<shot>_AP_v001.aep; shared spot .aep untouched; split by deleting other shots (keeps all takes)
 - [Store photos = loose guide](feedback-store-photos-loose-guide.md) — Artem's shelf photos give approximate look/filling only; shelves, light, grade from the plate, never 1:1
-- [Branch opens the board](feedback-branch-opens-board.md) — every branch making a new snippet opens/reloads localhost:8766/work in its own Browser pane; put it in every brief
+- [Branch opens the board](feedback-branch-opens-board.md) — since 12-17 Artem uses the desktop "Flow Board" window (open_board.ps1); branches just name the snippet, no need to open the board for him
 - [No name address](feedback-no-name-address.md) — don't open replies with «Артеме,»; just «ти»
 - [_out timecodes](feedback-out-timecodes.md) — shot/OUT comp start TC = plate TC (as in _out); ffprobe-check TC + frame count after every _out render (helps the edit)
 - [Board write queue](feedback-board-write-queue.md) — board files (production_shots.json, snippets, _flow_board.json) only via board_lock.py; one flow_board.py, open by URL
+- [home0210 per-shot project](home0210-per-shot-project.md) — since 12-17 home0210 AE work only in PRODUCTION\MOJA_MA_HOME_CARE\home0210\compo\home0210_AP_v001.aep, not the shared STYCZEN project
+- [AE open on dirty Untitled](feedback-ae-open-dirty-untitled.md) — project.open pops a Save As modal; save the empty project to D:\Biedr\_tmp first
+- [Seedance stutter / BytePlus smoothness](seedance-stutter-byteplus-smoothness.md) — Piotr+Alan: no stutter; BytePlus repair tool facts (35 s, 4K, retimes frames); edit pipeline unchanged, tool only for full-AI shots
+- [Broadcast to active branches only](feedback-broadcast-active-branches-only.md) — news/rules only to branches in work (12-17: 3_A016C019 + CHARCUTERIE); others sleep to save limits
+- [D: drive free](feedback-d-drive-free.md) — on D:\ everything is allowed (Artem 12-17); caution only for X:
+- [Claude org policy](claude-org-policy.md) — 12-17 state, our settings vs admin asks (email D:\Biedr\_tmp\admin_claude_exceptions_PL.md); check policy_watch CHANGES.log every morning
+- [Sandstone = precomps only](feedback-ae-sandstone-precomps-only.md) — never Sandstone on footage/takes; old/off takes get Brown (label 12); existing ones stay
+- [Keep the board in sync](feedback-board-sync-shots.md) — every shot a branch works on gets a board record; I add/update missing ones (12-17 CHARCUTERIE)
+- [Names with a capital](feedback-names-capitalized.md) — in drafted messages people/product names always capitalised (Bartek, Flow, Seedance), even in his lowercase style

@@ -26,3 +26,9 @@ Bartek's answers to our feedback (2026-12-15):
 - Output fps (24) comes straight from BytePlus; Flow never touches result files, only conforms inputs (input conforming can be switched off in Flow settings). No re-conform to source fps for now (stability first).
 - X squeeze of takes comes from generation, not Flow; his suggested fix = Bartosz Dz.'s align script (Seedance_fix, `X:\3d_storage\AI_scripts\Seedance_fix`, «wyrównaj kadr») to be built into Flow later.
 - Paste position fix is on his list. Changelog: not now (he prefers fixing).
+
+**Flow update 2026-12-17 12:08 (Bartek):**
+- Pitch projects are recognised (`X:\____PRZETARGI\AI_przetargi\<Name>`, any .ofl name; accounting tags them _PITCH). Recognised roots: `X:\<Name>_<id>`, `X:\_REKLAMA\…`, `X:\_FABULA\…`, `X:\____PRZETARGI\AI_przetargi\…`.
+- More detailed app logging.
+- New/Open now asks to save and opens the doc in the CURRENT editor. The arrow next to New/Open opens it in a new editor. Before this, New/Open always opened a new editor window and the old .ofl kept hanging in the background.
+- That background window is the likely cause of the 12-17 AP_002.ofl "Save failed / EBUSY rename" lock; Artem moved to AP_003.ofl at 11:22.

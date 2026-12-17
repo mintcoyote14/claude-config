@@ -139,6 +139,14 @@ Example: WIECEJ DAIRY r057 A003C028 Anna, `WD_A003C028_anna_manekin_v1` → `WD_
 - REFERENCE mode (`referenceTaskType: "reference"`, plate part as `references` video + Nano Banana first/last frames with the new pack + pack wizka + sheet): the take came back almost identical to the plate, the first frame was not even Image 1. With a live-action plate as the video ref, Seedance copies the plate.
 So with a plate in the inputs, Seedance will not change a held object's silhouette. What is left: i2v from approved first/last frames without the plate video (motion only from text, so it drifts), or another model (Kling O1 edit, Luma Ray3 Modify with low structure adherence) via Magnific.
 
+**Stutter / duplicate-frame check (2026-12-17; Piotr and the director Alan: no visible frame stutter).** Run on every take before reporting it: `uv run --quiet --script D:\Biedr\_tools\take_stutter_check.py <take> [--ref <24 fps source>] --out D:\Biedr\_tmp\stutter` (default out = %TEMP%\take_stutter, the script is colleague-safe).
+- It flags DUP (repeated frame), FREEZE, JUMP (skipped motion phase), STUTTER (hold + catch-up) and PERIODIC (even spacing). It writes csv + png of the motion curve. Frame numbers are 0-based; exit 1 = something to look at.
+- Edit passes: use `--ref` so motion already in the plate isn't flagged.
+- Full-AI i2v shots: without `--ref`.
+- First runs: piekarnik i2v takes jump exactly every 24 frames (each second); the home0210 edit take was clean.
+- Report the findings with frame numbers, and never retime the take.
+- BytePlus AI MediaKit Video Smoothness Enhancement (detect 0.03 USD/min, repair 0.30 USD/min, up to 35 s and 4K) only for full-AI shots and through Bartek. It inserts or drops frames, so it breaks the 1:1 mapping onto the plate: never for edit passes.
+
 ## 4D. Targeted fix of one zone: `scripts/ai_region.py`
 
 `uv run --quiet --script D:\Claude\skills\ai-video-edit\scripts\ai_region.py <cmd> …` (numpy + OpenCV; ffmpeg from env FFMPEG or Flow's media-tools). Never overwrites without `--force`.

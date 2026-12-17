@@ -13,3 +13,5 @@ New Magnific Spaces boards get the name `AP NN` (AP 01, AP 02, …), not a descr
 **Why:** Artem said «борд позначай АР 01» right after I named it "WIECEJ FISH AP".
 
 **How to apply:** when asked for a new Magnific board, check `spaces_list` for the highest `AP NN` and take the next number; put it in the project of the job. Related: [[magnific-board-layout-preference]].
+
+AP 02 = created 2026-12-17 in the same project for MOJA MA GROCERIES groc0140 (Artem moved groc0140 from Flow to Magnific MCP; pass 2 Bernard's head on the mannequin take). Older boards named AP 02 in other projects are not ours to count.

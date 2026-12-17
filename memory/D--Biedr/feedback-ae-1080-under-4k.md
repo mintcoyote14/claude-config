@@ -13,3 +13,5 @@ metadata:
 **Why:** Artem 2026-12-15: «позначай 1080 окремим кольором і над ним став 4к, 1080 тоді вимикай».
 
 **How to apply:** every 4K replacement; check coverage against the LATEST edit in offline (XML in offline\<newest>\AAF_VIDEO), not the comp's old EDIT markers. Related: [[feedback-ae-take-import-checklist]], [[feedback-ae-swap-keep-masks]], [[feedback-edit-timecodes]].
+
+**2026-12-17:** Sandstone is reserved for precomps ([[feedback-ae-sandstone-precomps-only]]). The old 1080p or disabled take no longer gets Sandstone; it gets Brown (label 12).
