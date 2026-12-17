@@ -19,3 +19,5 @@ On 2026-12-15 (DAIRY dair0080 Gouda v2) I wrote a snippet and said "run the draf
 - Do not assume a node is un-run because I never started it. His message is the source of truth, then the jobs folder.
 
 Related: [[feedback-ae-takes-only-on-command]], [[feedback-flow-nodes-merge]].
+
+**Artem 2026-12-16:** «сесії питають чи я запущу генерації сам. звичайно сам, поки нема мср до флоу… такі питання неактуальні, краще відслідковувати генерації через борд». Never ask whether he will run a node; after a snippet is on the board, watch its state on the board (`/api/snippets?status=1`, or the jobs folder) and report new takes / failures unasked.
