@@ -21,3 +21,14 @@ Artwork: `X:\BiedronkaMojaMaWiecej2027_233050\client\MOJA_MA\20261210\SUPER_CENA
 **Marked guide frame (Marcin, 2026-12-16):** outline every tag to swap on a source frame (boxes = plaques, arrows = small shelf labels, lettered captions A/B), pass it as an image ref: replace exactly the marked ones, marks never appear; mark 2-3 frames for a moving camera. Example D:\Biedr\refs\supercena_marked_guide_example_Marcin_20261216.webp. Our tracked tag quads (D:\Biedr\_tmp\home_care\matte\track_tags.py) can draw these marks automatically.
 **Scope update (Weronika + Artem 2026-12-16, overrides ALL):** swap only the most readable tags (close-ups); wide shots -> blur tags in compo; varied unreadable tags may stay. Run what we have through Seedance once; what it swaps is OK, what it misses is not chased - list it and hand to the producers.
 **Blurred tags (Artem 2026-12-16):** if a tag is blurred, just paint its face in compo in the SUPER CENA card colour (flat fill under the shot light/blur), no lettering - it cannot be read anyway.
+
+**2026-12-17, the working method (groc0090, released):**
+- skill ai-video-edit section 4E; full steps in `D:\Claude\skills\ai-video-edit\references\supercena-price-tags.md`; scripts in `scripts\supercena\`, copy in `D:\Biedr\_tools\supercena_pipeline\`.
+- Steps:
+  1. A Seedance 480p draft is used only as a tag detector.
+  2. Tag mask = draft vs source, per frame, scaled to 4K.
+  3. 4K source with every tag prefilled flat muted ochre, digits gone. This is already a compo fallback.
+  4. Seedance only prints a soft "SUPER CENA" on the cards.
+  5. In AE: the take under a luma matte from the same mask; wrong cards are dropped via homography tracking.
+- Prompting the colour or lettering alone was unstable (v2–v6).
+- Use it for groc0140, groc0150 and the HOME CARE tags.

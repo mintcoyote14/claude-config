@@ -157,6 +157,10 @@ So with a plate in the inputs, Seedance will not change a held object's silhouet
 v5 (Seedance reference) also morphed back after the lift. **Kling 4.0 (Magnific Modify video, board «ai edit video», crop + packshot reference) worked**: the held cup stays tall, label text a bit soft/warped. In AE: crop take conformed 25 fps, startTime = AI IN, anchor 960 540, scale 47.917 %, position 660 485, rectangle mask inset 40 px with feather 80, over the AI take the crop was cut from (v001). No visible seam.
 Crops go to `source\<TASK>_<clip>\crop\<clip>_crop_<zone>_v001.mp4`. Crop the take whose surroundings you keep (usually the best AI take), so the regenerated zone matches it at the seam.
 
+## 4E. Readable shelf prices -> SUPER CENA tags (works, groc0090 2026-12-17)
+
+Use it when every price label on the shelf rails must become the same SUPER CENA tag. Plain prompting is unstable: the tags come out bright yellow, white, or unchanged. What works is a detector draft, a label mask from it, a prefilled source and a luma matte in AE. Full steps, scripts (`scripts/supercena/`) and the rules are in `references/supercena-price-tags.md`.
+
 ## 5. Check in AE
 
 1. Import the take from the work folder into `<TASK>/footage`, **Interpret Footage → Conform to 25 fps** (`mainSource.conformFrameRate = 25`), add as the top layer `AI <what> v001 (25fps)` with `startTime` = AI IN time; its in/out must equal the AI IN/OUT markers. One version per take name; never overwrite.
