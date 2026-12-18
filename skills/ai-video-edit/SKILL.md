@@ -161,6 +161,18 @@ Crops go to `source\<TASK>_<clip>\crop\<clip>_crop_<zone>_v001.mp4`. Crop the ta
 
 Use it when every price label on the shelf rails must become the same SUPER CENA tag. Plain prompting is unstable: the tags come out bright yellow, white, or unchanged. What works is a detector draft, a label mask from it, a prefilled source and a luma matte in AE. Full steps, scripts (`scripts/supercena/`) and the rules are in `references/supercena-price-tags.md`.
 
+## 4F. Several people in one pass: colour roto variant (option, char0150 2026-12-18)
+
+An option for selected multi-person shots with clean roto (Jędrzej's setup); not the default. The mannequin route (4C2) stays the default for faces that stick.
+- **Source:** the plate with one flat colour per person (and per area whose content changes, e.g. a fridge wall). Everything not filled stays as the plate. Fill each person fully, hair included: more cover gives a better likeness and fewer of the plate actor's emotions.
+- **Prompt:** say the colours are **labels only, never clothes colours**, and that no mask tint may remain. Repeat both in AVOID. Refs: `image 1..N` = the order of the refs, colour roto = `Video 1`. Tie each person to their image and list the outfit item by item.
+- **Watch:**
+  - A negative in a person's line is not enough: «NO bag» still produced a bag. Phrase it positively («both hands free, hip bare») or run a short edit pass on the take.
+  - For colours of small things, say «exactly as in image N» rather than naming a colour (glasses).
+  - The AI fills the plate's pillarbox bars, so the take needs an X-scale against the plate.
+  - Takes can come out brighter; grade in AE.
+- Colour table, the full char0150 v1 prompt and a generic template: `references/colour-roto-multi-person.md`.
+
 ## 5. Check in AE
 
 1. Import the take from the work folder into `<TASK>/footage`, **Interpret Footage → Conform to 25 fps** (`mainSource.conformFrameRate = 25`), add as the top layer `AI <what> v001 (25fps)` with `startTime` = AI IN time; its in/out must equal the AI IN/OUT markers. One version per take name; never overwrite.
