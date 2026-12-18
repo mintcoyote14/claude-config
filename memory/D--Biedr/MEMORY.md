@@ -72,7 +72,7 @@
 - [Magnific: run on command](feedback-magnific-run-on-command.md) — build nodes freely, spaces_run only on his explicit command per node; never chain passes myself
 - [1080 under 4K in AE](feedback-ae-1080-under-4k.md) — 4K layer above the 1080p (same masks/fx), old 1080p → Brown label (Sandstone = precomps only since 12-17) + off; check coverage vs latest offline XML
 - [FISH piekarnik back](fish-piekarnik-handed-over.md) — handed over 12-15, back with us 12-16: v18 shot with last frame FISH_Image_Generator_06 (genai WF_pk_bok_last_ig06.png)
-- [Orkan Flow 0.1.21](orkan-flow-0121.md) — 0.1.22 installed 12-17 (New/Open in same editor, pitch projects); 12-15: 4K queues at BytePlus with priority (no timeout), 24 h download window (keep Flow open), sticky notes, autosave; Flow MCP promised by Bartek for 12-16
+- [Orkan Flow 0.1.21](orkan-flow-0121.md) — 0.1.23 installed 12-18 (per-type conform switches, draft fix); 0.1.22 12-17 (New/Open in same editor, pitch projects); 12-15: 4K queues at BytePlus with priority (no timeout), 24 h download window (keep Flow open), sticky notes, autosave; Flow MCP promised by Bartek for 12-16
 - [Check Flow jobs first](feedback-check-flow-jobs-first.md) — Artem runs/re-runs/deletes nodes himself; read the jobs folder after each snippet, report new takes unasked
 - [No extra folders on X:](feedback-no-extra-folders-on-x.md) — new folders on X: only as shot folders (shot code); inside them anything for that shot (backups, temp); the rest on D:
 - [autoMode rules via clipboard](automode-rules-clipboard-method.md) — to add a project to the delete/rename-own-files rule: I build the whole validated settings.json, clipboard, he pastes Ctrl+A/Ctrl+V; never fragments
@@ -97,3 +97,8 @@
 - [Names with a capital](feedback-names-capitalized.md) — in drafted messages people/product names always capitalised (Bartek, Flow, Seedance), even in his lowercase style
 - [AE new shot project rules](ae-new-shot-project-rules.md) — branch instruction file D:\Biedr\_tools\ae_new_shot_project_rules.md (structure, TC, latest edit markers); keep current
 - [Wake-up digest for sleeping branches](branch-wakeup-digest.md) — since 12-18 only HOME CARE active; rules for sleepers go to D:\Biedr\_tools\branch_wakeup_digest.md, read on wake
+- [Framing lock in every edit](feedback-framing-lock-always.md) — every Seedance edit prompt has a FRAMING block (no zoom/crop/reframe, bars stay); we fix frames, never new framing (Artem 12-18)
+- [AE MCP fork: dirty fix](ae-mcp-fork-dirty-patch.md) — AE MCP runs from patched D:\_SCRIPTS_\_system\mcp-aftereffects-fork (version_info probe comp + render_frame OCIO made projects dirty; fixed and verified 12-18); re-patch on upgrade
+- [Branch hierarchy](feedback-branch-hierarchy.md) — 2027 → spot branch → shot branch; new shot branches only via the spot branch, never started by 2027
+- [Branch comm rules](branch-comm-rules.md) — D:\Biedr\_tools\branch_comm_rules.md (12-18): shot branch reports only to Artem; 2027 only for AE/sync; spot one line at milestones; no acks
+- [Branch comm rules](feedback-branch-comm-rules.md) — 12-18: shots report only to Artem; spot never repeats shot milestones, forwards all-shot commands; no acks; D:\Biedr\_tools\branch_comm_rules.md

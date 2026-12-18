@@ -13,3 +13,5 @@ Artem 2026-12-18: «зараз працюємо лише з хоум кейр, �
 - Every new rule, command or edit change that concerns other branches gets appended to `D:\Biedr\_tools\branch_wakeup_digest.md`: a dated entry with an ID (G/A/E/L/N + number) and a "Live:" line saying who already got it.
 - When Artem wakes a branch, my first message tells it to read the digest, apply everything newer than its notes, and note «digest read up to …».
 Related: [[feedback-broadcast-active-branches-only]], [[ae-new-shot-project-rules]].
+
+**12-18 ~16:30, Artem «хоум кейр в сплячку»:** HOME CARE and its shots are asleep. Active now: WIECEJ FISH + fish0060 only. HOME CARE got everything up to N2 live; later entries reach it via the digest on wake.

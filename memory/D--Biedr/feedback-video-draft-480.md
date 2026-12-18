@@ -75,3 +75,24 @@ Flow's «Big file warning threshold» (default 20 MB, Settings) is only a warnin
   - The old groc0140 numbers were: finalize 21/35, direct 4K 33/47. The finalize is no longer soft, so Bartek's auto-conform fix works.
   - There is no direct 4K of the same pass to compare against. It's Artem's call whether branches switch back to draft → finalize.
 - **DECIDED 12-18 evening, Artem «Так, повертаємо».** Draft → finalize is the normal route again for all branches. Snippets get a 480p Draft node, Artem finalizes the chosen draft to 4K, and a direct 4K node only on request. Sources: ProRes plate cut, MP4 only as fallback. HOME CARE was told live. Sleeping branches get it via digest G3.
+- home0200 pass 2 (12-18 evening) is the 2nd generation of the chain: its source is the pass-1 finalized 4K. Measured against the plate:
+
+  | Take | Full | Centre |
+  |---|---|---|
+  | pass-2 draft | 14 % | 27 % |
+  | pass-2 finalized | 36 % | 51 % |
+  | pass 1 finalized | 46 % | 58 % |
+
+  Each chain step costs about 10 points of full-frame sharpness. The finalized pass 2 is still above the old direct 4K (33/47).
+- **Sharpness check of all 12-18 takes, against the ProRes plate cuts** (frames 10-90, full frame / centre):
+  - home0170 MH170_aktorka_manekin:
+
+    | Take | Full | Centre |
+    |---|---|---|
+    | direct 4K v1 (13:21, before the rule) | 21 % | 15 % |
+    | draft v2 | 11 % | 12 % |
+    | **finalize of draft v2 (job 2c0c62cd)** | **53 %** | **56 %** |
+
+    This is the best result so far; direct 4K was clearly softer than finalize.
+  - home0200 direct draft: 15 % / 31 %.
+  - Flow's own input-0 (the H.264 it sends to BytePlus) measures 162 % of our ProRes, so the encode adds grain and edges. Always measure against our ProRes cut, never against input-0.

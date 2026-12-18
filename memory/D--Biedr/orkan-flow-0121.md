@@ -32,3 +32,19 @@ Bartek's answers to our feedback (2026-12-15):
 - More detailed app logging.
 - New/Open now asks to save and opens the doc in the CURRENT editor. The arrow next to New/Open opens it in a new editor. Before this, New/Open always opened a new editor window and the old .ofl kept hanging in the background.
 - That background window is the likely cause of the 12-17 AP_002.ofl "Save failed / EBUSY rename" lock; Artem moved to AP_003.ofl at 11:22.
+
+**0.1.23 installed 12-18 ~15:20.** Bartek's changelog:
+- Conforming fix: a Draft is no longer treated as the target resolution.
+- New Settings switches for what gets auto-conformed:
+  - Oversize: media over the model limits is scaled down.
+  - Timing: frames are interpreted as 24 fps and held to a full second.
+  - Aspect ratio: letterbox to the nearest full aspect ratio.
+  - Reference conform: reference size only, not edit video.
+- Fix for an unfinished Draft finalize crashing an old .ofl (Marcin K.).
+- jobs folder on C: is growing; Bartek says not to delete it by hand yet.
+
+preferences.json still had only `autoConformReferences:false` right after the install. The new keys appear once the Settings are opened.
+- **12-18 Artem turned OFF every conform switch in 0.1.23 Settings:** Seedance 2.5 Edit «Conforming» (Oversize, Timing, Aspect ratio), «Automatically conform references», «Copy to TEMP on load».
+  - With Conforming off, Flow keeps the original size, timing and framing, and only REPORTS when an input exceeds the limits.
+  - Our sources must therefore be valid as delivered: 24 fps, N = s×24+1, 16:9.
+  - If Flow reports "exceeds limits" on a ProRes 4K source, use the H.264 fallback (crf 14, under ~190 MB).
