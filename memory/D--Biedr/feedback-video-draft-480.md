@@ -42,4 +42,36 @@ Flow's «Big file warning threshold» (default 20 MB, Settings) is only a warnin
 | Flow finalized draft | 21 % |
 | Flow draft | 10 % |
 - **CORRECTION 12-18 12:23 (Bartek):** the soft finalize is Orkan Flow's autoconform. It scaled the 4K input plate to the draft's 480p instead of keeping it, so the finalize had no detail. A Flow update is coming. After it, repeat the draft→finalize test before trusting drafts again. Direct 4K was never affected.
+- **12-18: Artem turned OFF Flow «auto-conform references»** (`%APPDATA%\orkan-flow\preferences.json` `autoConformReferences: false`). Without it Flow no longer transcodes or scales sources, so our sources must be **H.264 MP4** (24 fps, N = s×24+1, yuv420p bt709, `libx264 -preset slow -crf 12..16`, well under ~200 MB: Flow's own inputs to BytePlus topped out at ~195 MB).
+- State: **testing, not a rule yet.** Artem: «треба спробувати чи не відхилить і почекати на апдейт».
+- Test snippet: `MOJA_MA_GROCERIES_groc0140_maka_v3_h264test` (node `MG140_maka_v3_h264_draft`, source `groc0140\source\MG140_bernard_4k_v1_h264_24fps_97fr.mp4`, 19 MB).
+- Branches get the H.264 rule only after the test passes and Bartek's Flow update is in.
+- 12-18 Artem: «потім будемо тестувати, спочатку апдейт». The H.264 test snippet waits; run it only after Bartek's Flow update.
+- 12-18 Artem: after the update, first send a **ProRes** source with auto-conform off. Only if BytePlus rejects it, make H.264 MP4 sources. Bartek is not asked.
+- **Plan (Artem 12-18):** after the Flow update, the FIRST generation is the draft test.
+  - groc0140 maka v3, ProRes source first (H.264 test snippet as fallback): draft → finalize to 4K.
+  - Measure with `lapl_compare.py` against the camera plate `source\groc0140.mov` (old: draft 10 %, finalize 21 %, direct 4K 33 %).
+  - If the finalized draft is about as sharp as direct 4K, tell ALL branches that they may work through drafts again (draft to pick, then finalize). Otherwise keep separate 4K nodes.
+- **Test material ready (12-18, Artem: «робити тест одразу з плейту»).**
+  - The test runs on the CAMERA PLATE itself, not the Bernard take, so the result compares directly with the plate.
+  - Sources: `groc0140\source\groc0140_plate_prores_24fps_f010_97fr.mov` (ProRes, 339 MB) and `..._plate_h264_24fps_f010_97fr.mp4` (H.264 CRF14, 21 MB).
+  - Snippets: `MOJA_MA_GROCERIES_groc0140_platetest_prores` (ProRes, run first) and `..._platetest_h264` (fallback).
+  - Each snippet has two nodes: `MG140_platetest_*_draft` (then Finalize Draft) and `MG140_platetest_*_4k`. Measure both against the plate.
+  - The old `maka_v3_h264test` snippet was removed.
 
+- **12-18 afternoon, Artem: the test runs on a real shot, home0200** (MOJA MA HOME CARE, man → Mikołaj Mongiało). The groc0140 platetest snippets are not the first test any more.
+  - Source: ProRes cut from the camera plate. Generate the draft first, then finalize it to 4K.
+  - If BytePlus rejects the ProRes, use the MP4 H.264 cut instead.
+  - The home0200 branch reports the take path; 2027 measures the finalized take against the plate.
+  - Only home0200 does this test. The other shots keep the current rules until the result is in. Artem: «затестуємо на хоум 200».
+- **Draft test result, home0200 (12-18 evening).** Mannequin pass, plate source ProRes HQ 24 fps f015 97 fr, auto-conform OFF.
+  - Flow still sent the source to BytePlus as H.264 4K (195 MB).
+  - Draft MH200_aktor_manekin_draft_v1: 480p, job 2bdffab8. Finalized to 4K as job dcc011fd → `home0200\genai\MH200_aktor_manekin_final4k_v1.mov`.
+  - lapl_compare against the source, frames 10-90:
+    | take | full frame | centre |
+    |---|---|---|
+    | draft | 15 % | 29 % |
+    | finalized | 46 % | 58 % |
+  - The old groc0140 numbers were: finalize 21/35, direct 4K 33/47. The finalize is no longer soft, so Bartek's auto-conform fix works.
+  - There is no direct 4K of the same pass to compare against. It's Artem's call whether branches switch back to draft → finalize.
+- **DECIDED 12-18 evening, Artem «Так, повертаємо».** Draft → finalize is the normal route again for all branches. Snippets get a 480p Draft node, Artem finalizes the chosen draft to 4K, and a direct 4K node only on request. Sources: ProRes plate cut, MP4 only as fallback. HOME CARE was told live. Sleeping branches get it via digest G3.

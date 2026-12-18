@@ -19,3 +19,5 @@ Artem 2026-12-17: «передавай інфу лише на актуальні
 - When Artem names other active branches, update this list.
 - 2026-12-17 13:0x: GROCERIES (`local_1ed1ca94…`) woken again for groc0090 price tags (Artur), so it is active too.
 - 2026-12-17 13:4x: GROCERIES split into shot branches groc0090 (`local_b03f171d…`, active: SUPER CENA), groc0110 (`local_bec8eee7…`), groc0150 (`local_0ce57c9b…`), groc0160 (`local_fbfa64fb…`). The last three are paused; message them only when Artem works on them.
+
+12-18 Artem asked «а дейрі і фіш ти не передаєш?». Production rules (AE structure, AE queue, generation rules, new edits) always go to DAIRY and FISH too, even when they are idle. Only small, one-off news stays with the active branches.

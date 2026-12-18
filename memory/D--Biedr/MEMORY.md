@@ -79,7 +79,7 @@
 - [Watch offline edits](feedback-watch-offline-edits.md) — check newest edits in X:\...\offline (new dated folders / XML); shot in/out or range changes → message the spot branch
 - [AE one branch at a time](feedback-ae-one-at-a-time.md) — single AE 2027; branches ask the main session for the AE slot, save+close+report "AE free"; never close another branch's dirty project
 - [Spot branch never gives AE go](feedback-spot-branch-no-ae-go.md) — only 2027 grants the AE slot; no "you hold it, go" / "tell the next one" from coordinators
-- [AE queue via main session](feedback-ae-queue-via-main.md) — one AE for all sessions: ask main session 2027 for the slot before any AE call, save+close+"AE free" after
+- [AE queue via main session](feedback-ae-queue-via-main.md) — one AE for all sessions: ask main session 2027 for the slot before any AE call; after: save, leave the project open unless someone is queued (12-18), "AE free"
 - [Per-shot AE projects (DAIRY, HOME CARE)](dairy-per-shot-projects.md) — PRODUCTION\<SPOT>\<shot>\compo\<shot>_AP_v001.aep; shared spot .aep untouched; split by deleting other shots (keeps all takes)
 - [Store photos = loose guide](feedback-store-photos-loose-guide.md) — Artem's shelf photos give approximate look/filling only; shelves, light, grade from the plate, never 1:1
 - [Branch opens the board](feedback-branch-opens-board.md) — since 12-17 Artem uses the desktop "Flow Board" window (open_board.ps1); branches just name the snippet, no need to open the board for him
@@ -95,3 +95,5 @@
 - [Sandstone = precomps only](feedback-ae-sandstone-precomps-only.md) — never Sandstone on footage/takes; old/off takes get Brown (label 12); existing ones stay
 - [Keep the board in sync](feedback-board-sync-shots.md) — every shot a branch works on gets a board record; I add/update missing ones (12-17 CHARCUTERIE)
 - [Names with a capital](feedback-names-capitalized.md) — in drafted messages people/product names always capitalised (Bartek, Flow, Seedance), even in his lowercase style
+- [AE new shot project rules](ae-new-shot-project-rules.md) — branch instruction file D:\Biedr\_tools\ae_new_shot_project_rules.md (structure, TC, latest edit markers); keep current
+- [Wake-up digest for sleeping branches](branch-wakeup-digest.md) — since 12-18 only HOME CARE active; rules for sleepers go to D:\Biedr\_tools\branch_wakeup_digest.md, read on wake

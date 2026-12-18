@@ -66,8 +66,20 @@ Verify with `ffprobe -count_frames` (24/1, nb_read_frames = N) and a contact she
 - Artem switched off Flow's «auto-conform references». It scaled a 4K source down to 480p for drafts, so finalized drafts came out soft (Bartek: Flow bug, update coming). Flow now sends our file as is.
 - Sources must be ready as made: 24 fps, N = s×24+1 frames, plate resolution (4K stays 3840x2160).
 - Keep ProRes. If BytePlus rejects it, remake as H.264 MP4: `libx264 -preset slow -crf 14 -pix_fmt yuv420p`, bt709, under ~190 MB.
-- Until the update: no draft → finalize for compo; use a separate node at the target resolution.
-- After the update the FIRST generation is the draft test: groc0140 maka v3 prompt on the CAMERA PLATE: draft → finalize and direct 4K (snippet `MOJA_MA_GROCERIES_groc0140_platetest_prores` first, `..._platetest_h264` as the H.264 fallback), measured with `lapl_compare.py` against the camera plate. If the finalized draft is about as sharp as direct 4K, the main session tells all branches to work through drafts again.
+- Flow still converts a ProRes source to H.264 for BytePlus by itself (home0200: 195 MB). Keep handing it ProRes anyway.
+- **Draft → finalize is the normal route again (Artem, 2026-12-18 evening).**
+  - Snippets get a 480p Draft node, batchCount 1. Artem picks a draft and finalizes it to 4K in Flow.
+  - Add a direct 4K node only when he asks for one.
+  - Test on home0200 (mannequin pass, ProRes plate source), measured with `lapl_compare.py` against the plate cut:
+
+    | Take | Full frame | Centre |
+    |---|---|---|
+    | Finalized 4K | 46 % | 58 % |
+    | Draft | 15 % | 29 % |
+    | Old finalize (pre-fix) | 21 % | 35 % |
+    | Old direct 4K | 33 % | 47 % |
+
+  - The groc0140 platetest snippets were not needed.
 
 ## 3. Refs
 
