@@ -41,3 +41,5 @@ Flow's «Big file warning threshold» (default 20 MB, Settings) is only a warnin
 | Magnific 4K | 27 % |
 | Flow finalized draft | 21 % |
 | Flow draft | 10 % |
+- **CORRECTION 12-18 12:23 (Bartek):** the soft finalize is Orkan Flow's autoconform. It scaled the 4K input plate to the draft's 480p instead of keeping it, so the finalize had no detail. A Flow update is coming. After it, repeat the draft→finalize test before trusting drafts again. Direct 4K was never affected.
+

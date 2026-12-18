@@ -92,3 +92,14 @@ Test reports from the main session "2027". Scripts are in `scripts/` next to thi
 **Earlier data point (2026-12-09, DAIRY 1080p):** plate 100 %, direct 1080p pass 73 %, chained 1080p 66 %, finalized draft 42 %.
 
 **Pitfall:** use the camera plate as the reference. An AE render or `*_src4K_*` source with effects measures above the plate and skews every percentage.
+
+## 3. CORRECTION 2026-12-18 12:23: the soft finalize IS Orkan Flow (Bartek)
+
+Bartek found the cause in Flow's **autoconform**.
+- The input plate is scaled to the edit's target resolution: an edit at 720p gets a 720p input, 1080p gets 1080p.
+- A draft is a special case: it generates at 480p but its final resolution is 4K, so the plate must NOT be scaled.
+- Flow scaled the 4K plate down to 480p anyway. The model only ever saw 480p, and the finalize to 4K had no detail to work from (21 % vs 33 % for direct 4K).
+- This matches the 12-09 observation: draft job `ca4db764` sent its 1080p source as 854x480.
+- Bartek is shipping a Flow update.
+- So the conclusion in section 2 holds only for direct 4K (Orkan = fine, 33 % vs Magnific 27 %). The finalize path was broken by Orkan's autoconform, not by BytePlus.
+- **To do:** after the update, repeat the same test (same input, refs, prompt, `lapl_compare.py` vs the camera plate) and check whether the finalized draft gets close to direct 4K.
