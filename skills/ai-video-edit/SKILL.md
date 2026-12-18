@@ -67,7 +67,7 @@ Verify with `ffprobe -count_frames` (24/1, nb_read_frames = N) and a contact she
 - Sources must be ready as made: 24 fps, N = s×24+1 frames, plate resolution (4K stays 3840x2160).
 - Keep ProRes. If BytePlus rejects it, remake as H.264 MP4: `libx264 -preset slow -crf 14 -pix_fmt yuv420p`, bt709, under ~190 MB.
 - Until the update: no draft → finalize for compo; use a separate node at the target resolution.
-- After the update, rerun the test snippet `MOJA_MA_GROCERIES_groc0140_maka_v3_h264test` / ProRes, and measure with `lapl_compare.py` against the camera plate.
+- After the update the FIRST generation is the draft test: groc0140 maka v3 draft → finalize (ProRes source first, test snippet `MOJA_MA_GROCERIES_groc0140_maka_v3_h264test` as the H.264 fallback), measured with `lapl_compare.py` against the camera plate. If the finalized draft is about as sharp as direct 4K, the main session tells all branches to work through drafts again.
 
 ## 3. Refs
 
