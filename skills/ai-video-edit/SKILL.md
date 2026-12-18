@@ -62,6 +62,13 @@ FF="/c/Program Files/FFmpeg/bin/ffmpeg.exe"
 
 Verify with `ffprobe -count_frames` (24/1, nb_read_frames = N) and a contact sheet of the cut.
 
+**Flow auto-conform OFF (since 2026-12-18).**
+- Artem switched off Flow's «auto-conform references». It scaled a 4K source down to 480p for drafts, so finalized drafts came out soft (Bartek: Flow bug, update coming). Flow now sends our file as is.
+- Sources must be ready as made: 24 fps, N = s×24+1 frames, plate resolution (4K stays 3840x2160).
+- Keep ProRes. If BytePlus rejects it, remake as H.264 MP4: `libx264 -preset slow -crf 14 -pix_fmt yuv420p`, bt709, under ~190 MB.
+- Until the update: no draft → finalize for compo; use a separate node at the target resolution.
+- After the update, rerun the test snippet `MOJA_MA_GROCERIES_groc0140_maka_v3_h264test` / ProRes, and measure with `lapl_compare.py` against the camera plate.
+
 ## 3. Refs
 
 Pick the **most accurate, highest-quality** refs, chosen **for the shot**:
