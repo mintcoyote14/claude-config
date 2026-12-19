@@ -1,28 +1,23 @@
 ---
 name: feedback-branch-hierarchy
-description: Hierarchy main 2027 → spot branch → shot branch; new shot branches are started only by the spot branch, never by 2027
+description: "Since 2026-12-19: 2027 starts one shot session per task (model per task), detaches it, files it by spot; shots report to Artem in their window; rules in branch_comm_rules.md"
 metadata:
+  node_type: memory
   type: feedback
+  originSessionId: a6695d38-256b-4440-8f80-a3755bf9150c
+  modified: 2026-12-19T14:22:33.625Z
 ---
 
-Artem 2026-12-18: «наступні шоти створюй в гілках спотів. ти - гілка споту - гілка шоту».
+Structure since 2026-12-19 (Artem «прибираємо»): main session 2027 → shot sessions. There are no spot sessions; spot knowledge lives in `D:\Biedr\_tools\spots\<SPOT>.md`. Full rules: `D:\Biedr\_tools\branch_comm_rules.md`.
 
-The hierarchy is: main session 2027 → spot branch (e.g. WIECEJ FISH, MOJA MA HOME CARE) → shot branch (e.g. fish0060 · WIECEJ FISH).
-- When Artem wants a new shot, 2027 does not start the session itself. It messages the spot branch, and the spot branch starts the shot branch under itself.
-- Shot branches are named like `<shot> · <SPOT>`.
-- A sleeping spot branch is woken first and reads the digest.
-- Since 12-18, autoMode rule 13 allows spot branches to start shot branches.
+- 2027 starts every shot session itself (start_session, fresh, brief = task + files to read), detaches it right away (detach_session) and files it into the spot's sidebar section (move_sessions). Name: `<shot> · <SPOT>`.
+- One shot session per task. On DONE it writes its notes, runs `release.py done`, sends 2027 one DONE line and goes silent; 2027 archives it without asking again (Artem 12-19). A new task on the shot gets a fresh session.
+- Model by task (Artem 12-19): Sonnet for technical work without new generation; Opus for prompts, refs, actors and planning, and for 2027.
+- Shots report results to Artem in their own window only. They message 2027 only for DONE, spot-level changes, being blocked outside the shot, stale locks, sync conflicts and rule questions.
+- "All shots" commands go to 2027, which forwards them word for word to running shots; shots not running get them from the spot file / digest when they start.
+- No acknowledgement messages, no status copies, no relaying of turn-end notes. Between sessions English and short; to Artem Ukrainian.
+- 2027 restarts daily from `D:\Biedr\_tools\2027_handover.md` (update it before a restart); its current id is in `D:\Biedr\_tools\2027_id.txt`.
 
-**Why:** 12-18 I started fish0060 from 2027 at the top level. Artem wanted it under FISH like in the other spots and deleted mine.
-**How to apply:** for every new shot, message the spot branch with Artem's words and the facts I have. Never call start_session for a shot myself. Related: [[branch-wakeup-digest]], [[feedback-broadcast-active-branches-only]].
+**Why:** Artem works directly in each shot window («я конкретно в шоті працюю», 12-18). Long sessions, relays and cross-session wake-ups were the main cost (12-19), and the spot sessions mostly relayed things.
 
-**Communication (Artem 12-18: «я конкретно в шоті працюю, якщо треба дати команду на всі шоти, то пишу в спот»):** the rules are in `D:\Biedr\_tools\branch_comm_rules.md`.
-- Shots report only in their own window and message 2027 directly about AE. They send the spot one line at milestones.
-- The spot forwards all-shots commands at once.
-- No acknowledgement messages.
-- 2027 does not repeat a shot's result to Artem. Pass it on only if it needs his decision or affects the whole project.
-- **12-18, Artem «ти теж не читай все від гілок, тільки коли вони звернуться до тебе».**
-  - The app's turn-end notes about other sessions ("finished a turn…") are not for me. I don't read them, relay them or comment on them; at most I note a waiting branch silently.
-  - I act only on cross-session messages addressed to 2027: AE slot, SYNC LOCK/UNLOCK, rule questions.
-  - Then I reply to that branch and give Artem one line, and only if it needs him.
-- **12-18, Artem «якщо гілка має статус готово (done) то переходить в сплячку, поки не розбудимо».** A DONE branch gets no messages or broadcasts; it reads the digest on wake. As of 12-18 evening fish0060 and all HOME CARE shots are DONE and asleep.
+**How to apply:** follow `branch_comm_rules.md`; don't restate its content here. Related: [[feedback-ae-slot-lock]], [[feedback-watch-process-optimize]], [[pipeline-scripts]].

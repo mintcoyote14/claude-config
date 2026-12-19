@@ -12,7 +12,7 @@ Artem approved (2026-12-01) the pipeline for changing things in live-action foot
 
 Two routes, **Flow preferred**: (A) Orkan Flow — Claude writes a snippet, Artem pastes it via the board's clipboard copy and generates; (B) Magnific Modify video on a board he names (ask which).
 
-**Assets: since Flow 0.1.16 (2026-12-03) not needed** — Flow handles BytePlus's real-person rejection itself (built-in Seedance cache). Snippets carry local files; don't ask Artem to convert. **Flow 0.1.19 (2026-12-07) removed asset nodes entirely** (Artem: "Бартек це обійшов"); flow_clip ignores `"asset"` keys. 0.1.19 also auto-conforms video edit inputs (<4 s frame hold, padding, transcode, lossless 24 fps). Before 0.1.16 every file with a person had to be converted by hand.
+**Assets: since Flow 0.1.16 (2026-12-03) not needed** — Flow handles BytePlus's real-person rejection itself (built-in Seedance cache). Snippets carry local files; don't ask Artem to convert. **Flow 0.1.19 (2026-12-07) removed asset nodes entirely** (Artem: "Бартек це обійшов"); flow_clip ignores `"asset"` keys. Source and resolution rules: [[feedback-seedance-gen-route]] (Flow conforming is OFF since 12-18). Before 0.1.16 every file with a person had to be converted by hand.
 
 Folders: put NOTHING into `offline\` for now (Artem 2026-12-01); 24 fps cuts, refs, takes → `X:\BiedronkaAITest_231450\vfx\shots\ai_video_edit\source\<TASK>_<clip>\`; finished tests and comparison mp4s → `output\<YYYYMMDD>\zmiana_ujec_testy\` when he says.
 
@@ -22,4 +22,4 @@ Refs: few (2–3), the most accurate, best-quality images, matched to what the s
 
 **Why:** the 24→25 trick keeps the take 1:1 with the plate; Flow is the studio's tool with accounting.
 
-**How to apply:** load skill `ai-video-edit` (source `D:\Claude\skills\ai-video-edit`, junction in `~/.claude/skills`). Related: [[orkan-mcp]], [[feedback-one-version-per-spot]], [[feedback-ae-edit-project-only-ours]].
+**How to apply:** load skill `ai-video-edit` (source `D:\Claude\skills\ai-video-edit`, junction in `~/.claude/skills`). Related: [[orkan-flow-app]], [[feedback-one-version-per-spot]], [[feedback-ae-edit-project-only-ours]].

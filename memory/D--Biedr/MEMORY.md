@@ -1,105 +1,78 @@
-- [Biedronka LAB stillomatic](biedronka-lab-stillomatic.md) — files on X:\BiedronkaAITest_231450\...\Biedronka_Lab\source, Magnific board id, panel structure
-- [Magnific board layout preference](magnific-board-layout-preference.md) — refs panels on top, generator column per spot, List right, 3 gens, no cost talk
-- [Orkan / Orkan-x Flow](orkan-mcp.md) — Orkan = Electron node app with .ofl docs; old orkan-x.app Replicate API; test/doc folders on X:. Full workflow now in user skill `orkan-flow` (source D:\Claude\skills\orkan-flow, git-synced; ~/.claude/skills/orkan-flow is a junction) — keep it updated when the board/rules change
-- [Packshot rules 2027](packshot-rules-2027.md) — since 12-08 Darya designs packshots (BENCHMARK\DOM|SKLEP), we only animate; previews use only hers; older rules: everyday scene, wide lens, 62 fr
-- [Biedronka 2027 production](biedronka-2027-production.md) — since 2026-12-07 real work on 10 spots; plan every task from Weronika's breakdown xlsx (WIECEJ / MOJA MA), Artem's shots only
-- [KROPKA: write on command](feedback-kropka-write-on-command.md) — tasks/status/paths in KROPKA only when Artem says so; never the csv; Artem = "Artem" in breakdowns
-- [KROPKA = ORKA Katalog](orka-katalog-naming.md) — codename for Artur's program; KATALOG data files I read (csv, _zadania json), naming scheme, shots\2027 tree, never write its csv
-- [Merge pending Flow nodes](feedback-flow-nodes-merge.md) — not-yet-generated vN gets new fixes added, no separate snippet per note
-- [«випусти» = render](feedback-vypusty-render.md) — «випусти» = queue AND render myself; _out always overwrites the existing version, other outputs: «випусти» = new file, «надпиши» = overwrite
-- [One version per spot](feedback-one-version-per-spot.md) — fixes overwrite the same .aep/render; new version only on Artem's command
-- [Spot names untranslated](feedback-spot-names.md) — write WIECEJ / MOJA MA / DAIRY etc. as-is in chat, never translate
-- [AI video edit pipeline](ai-video-edit-pipeline.md) — ask which AE project → section → 24 fps cut → Seedance edit: Orkan Flow (preferred; since Flow 0.1.16 no assets needed) or Magnific → AE at 25 fps; skill `ai-video-edit`
-- [AE variants = layers in one comp](feedback-ae-variants-one-comp.md) — new stills/takes go as VAR layers into the product's comp, no TEST_ comps
-- [Colour: Artem grades in AE](feedback-colour-in-ae-artem.md) — Nano Banana drifts magenta; no colour effects in his comps, prevent it in prompts
-- [Video = 1 take first](feedback-video-batch-one.md) — Seedance nodes start with batchCount 1; stills stay at 3
-- [Queue new tasks](feedback-task-queue.md) — new task mid-work = queue it; "спочатку X" reorders, then deliver the queued ones without being asked
-- [Shoot 2026-11-29 reference catalog](shoot-20261129-reference-catalog.md) — USE for new shots: 995 sharp stills on X: (vfx/assets/PRODUKTY/STILL_SHOT_KAMEROWE), how to pick refs, rules
-- [On-set photo catalog 2026-12-09](on-set-refs-catalog-20261209.md) — USE for home/loft sets, dishes, produce, carts: 1464 categorised photos in vfx/assets/REFS/KATALOG_ON_SET_20261209 (+AGENTS.md), index columns, rules
-- [On-set photos 2027](on-set-photos-2027.md) — vfx\assets\_on_set: DAY_1 store (person-free dairy fridges), DAY_2 home, DAY_3 loft + AKTORZY actor photos; OK for refs and generation spaces
-- [AI edit AE project: only ours](feedback-ae-edit-project-only-ours.md) — no colleagues' tests; _MASTER\01_BAZOWE (BAZA_) + 02_DEMO_MP4 (DEMO_) / FOOTAGE\ORIGINAL + AI; green DONE, yellow IN PROGRESS
-- [Full paths from X:](feedback-full-paths.md) — every path in chat and in reports for colleagues written in full from the drive letter
-- [Temp files on D:](feedback-temp-files-on-d.md) — temp per project on D: (Biedronka → D:\Biedr\_tmp, Orly → D:\Orly\_tmp), never clutter C:
-- [AE names = Flow node names](feedback-ae-names-from-flow.md) — take file, AE footage item and layer named like the Flow gen node (WD_A003C028_pawel_v4)
-- [No assets talk](feedback-no-assets-talk.md) — Flow assets / real-person filter solved by Bartek; never mention as cause or step
-- [Keep the render queue](feedback-keep-render-queue.md) — never render.clear_queue after rendering; no backup of old MP4 when told to overwrite
-- [Output folders 2027](output-folders-2027.md) — renders go to output\<WIECEJ|MOJA_MA>\<SPOT>\<YYYYMMDD>; existing spot folder names
-- [One shot at a time](feedback-one-shot-at-a-time.md) — person-by-person swaps: finish one shot before the next; a 2nd shot in parallel only on his command
-- [Frames first, video after client OK](workflow-frames-first-2027.md) — since 2026-12-07 (Piotr): shot changes = stills for the breakdown first; video only after the client accepts
-- [Chained pass = whole take](feedback-chain-whole-take.md) — next swap on an AI take uses the whole take as source-video; AE take layers full length, no trim
-- [Brief 12-08 + 2K/4K plates](biedronka-2027-priorities-4k.md) — Artem 4 DAIRY shots; actors→send→product; graded plates now grading/20261208/*_4K (4096x3072, 1 s handles; 20261207_preCC was a wrong release); 2K/4K out, edit Wed 12-09
-- [Packs & labels: change only listed](feedback-packs-labels-change-only-listed.md) — watch pack/label text in swaps; change only what the breakdown/Artem names, rest stays as shot
-- [OneDrive mirror pipeline](onedrive-mirror-pipeline.md) — X: master, OneDrive 1:1 mirror; push AND pull only on request; since 12-16 all sync requests go to the OneDrive sync session, others don't run odp
-- [Push log + board status](feedback-push-log-and-board-status.md) — after every push a W-NNN entry in _pipeline\agents\WORK.md (read HOME.md first); keep production_shots.json states ("ae") current
-- [Tech terms in English](feedback-tech-terms-english.md) — keep VFX/post terms (plate, graded plate, take, comp, conform…) in English in Ukrainian chat
-- [AI take label colours](feedback-ae-take-label-colours.md) — AE label per pass kind: woman pink, her face crop fuchsia, man blue, product orange; every shot
-- [Tech renders in purple](feedback-tech-renders-colour.md) — renders not for output (Seedance sources, prep plates) go from a Purple TECH_ wrapper comp in folder TECH; I start them myself, full comp time span
-- [Flow paste under the latest snippet](feedback-flow-paste-right.md) — since 12-10: stack right under the right-most generator's column on the shot's page (+200 gap); right-of-all only as fallback; Ctrl+S in Flow first
-- [Video edits: 480p draft first](feedback-video-draft-480.md) — drafts only to test the idea; anything full-frame in a comp or used as a chain source = 1080p directly (finalized drafts are soft)
-- [Mannequin route for faces](mannequin-route-faces.md) — plate face sticks: pass 1 face -> blank white mannequin head, pass 2 -> actor from refs; works (Anna shot 10)
-- [Seedance takes squeezed in X](seedance-take-x-squeeze.md) — some takes 1-3 % narrower; measure with our take_xscale_fit(_4k).py (Seedance_fix v4 off since 12-15 evening), stretch X only in AE
-- [4K only in FISH](feedback-no-4k-generation.md) — since 12-10 FISH: 4K plates + AE v002 in 4K, draft 480p first then a new 4K node with the same prompt (no finalize); other spots 1080p
-- [AE undo mismatch](feedback-ae-undo-mismatch.md) — no save/open/render inside eval.run; purge undo by default after my AE work, silently
-- [No reports of non-actions](feedback-no-report-of-non-actions.md) — report only what was done; no "didn't push / didn't touch" lines
-- [Generate edit range only](feedback-gen-edit-range-only.md) — Seedance source = edit range + small margin (min 97 fr), not whole grading file; trim chained takes too (Weronika 12-09)
-- [AE takes only on command](feedback-ae-takes-only-on-command.md) — new Flow takes into AE only when Artem says; he reviews in Flow first
-- [AE MCP Status panel](ae-mcp-status-panel.md) — docked agent-status panel + click/focus guard; files in D:\_SCRIPTS_\_system, hooks in ~/.claude/settings.json
-- [Sheets: hand on white](feedback-sheet-hand-panel.md) — every product sheet includes a hand holding the product on white (real scale)
-- [Seedance: no product colour notes](feedback-seedance-no-product-colour.md) — colour instructions recolour the whole frame; colour only via the real pack photo, fix in AE
-- [GROCERIES 19 edit range](project-groc19-edit-range.md) — only the drop-into-cart phase is in the edit, from TC 15:44:16:11 = plate frame 50 (Weronika 12-09)
-- [Masks & marked sources: clean only](feedback-no-masks-tracking-seedance.md) — Artem 12-11: masks / colour roto in sources OK if precise; rough OpenCV-tracked quads and pasted photos (GROCERIES 14) not
-- [Delivery rules 2027 (12-09 chat)](delivery-rules-2027-shot-spot.md) — source in vfx\shots\PRODUCTION\<SPOT>\<shot>\source, ProRes in vfx\_out\SHOT_SPOT\<SPOT>, prev to output, good takes copied to the shot's genai; labels/prices/4K only after client OK; groc0110 = A006C010
-- [Shared spot project](feedback-shared-spot-project.md) — work in the spot's shared .aep; per-shot projects later in PRODUCTION\<SPOT>\<shot>\compo on command
-- [SUPER CENA price tags](price-tags-super-cena-2027.md) — Piotr 12-10: readable shelf prices in close-ups -> generic SUPER CENA tag (client\MOJA_MA\20261210\SUPER_CENA.jpg)
-- [FISH wizki = client folder](fish-wizki-client-folder.md) — shrimp ref from client\WIECEJ\WIZKI_FISH (18348872448747, print along the long side); salmon = MARINERO 65109905438963, not the client PSD; never delete a pasted ref
-- [No i2v for shot fixes](feedback-no-i2v-exact-frame.md) — exact plate frame is the director's; only edit passes / mannequin route / plate-keeping models
-- [Piotr review rules 12-11](review-rules-piotr-20261211.md) — 95 % vs grading source, same names, 100 % readable labels (no garbled text), alternatives OK; fish0080 freezer to be filled with salmon packs
-- [Colour roto source (Jędrzej 12-11)](colour-roto-source-jedrzej.md) — several people + product in one Seedance pass: colour-filled roto in the source + prompt colour -> what + mid-shot still; more cover = better likeness, less emotion; allowed since 12-11 (clean roto)
-- [Label fix = 1:1 crop spot edit](feedback-label-fix-1to1-crop.md) — garbled logos/labels after a generation: Castorama 1:1 crop method on that label only, not by default
-- [AE swap keeps masks](feedback-ae-swap-keep-masks.md) — new file in place of a masked layer (still → PSD, take → take) gets the old masks / matte; check a frame before TECH render
-- [Previews at 15 Mbps](feedback-preview-15mbps.md) — output mp4 previews use H.264 15 Mbps template; variant suffix _B
-- [Edit timecodes first](feedback-edit-timecodes.md) — mark EDIT IN/OUT from the latest edit; seams, transitions, tech frames (PSD) and layer starts go in the blind zones (handles), never inside EDIT IN-5 .. EDIT OUT+5 frames
-- [PSD handed to Artem = his](feedback-psd-artem-edits.md) — never rebuild/overwrite it; fixes go into his smart-object placeholder / his file, back up first
-- [Grading 12-14 after client OK](grading-20261214-po-akceptacji.md) — offline\20261214_PO_AKCEPCIE_KLIENTA for today's CC; render all except store shots; last conform Fri 12-18
-- [Stills model](feedback-gpt-image-default.md) — 12-14 morning GPT Image default; 12-14 evening Artem: back to Nano Banana (GPT looks like slop on realistic stills)
-- [Blocked deletes → his terminal](feedback-deletes-via-terminal.md) — denied rm/overwrite: give a ready PowerShell command, he runs it; stay in Auto
-- [Take import checklist](feedback-ae-take-import-checklist.md) — every take over a plate: X-squeeze fix, copy masks/matte, check frames; I forgot it 12-14
-- [Flow tools on D:](flow-tools-on-d.md) — board code, snippets, production_shots.json ONLY in D:\Biedr\_tools (X: copy retired 12-15); launch.json flow-board -> D:
-- [X: blocked → D:](feedback-x-policy-fallback-d.md) — org policy blocks my X: edits: editable work on D:, new files still to X:, deletes on X: via his terminal
-- [No food styling ref](feedback-no-foodstyling-ref.md) — never add FOODSTYLING_TROUT to piekarnik stills; describe the baked fish in words
-- [Magnific boards AP NN](magnific-boards-ap-numbering.md) — new Magnific boards named "AP 01", "AP 02"…; AP 01 = WIECEJ FISH (12-15), orkafilm.pl account
-- [Previews to X: output](feedback-previews-to-x-output.md) — every preview (also edit-piece) to output\_WIECEJ\<SPOT>\<today> on X:, not D:\Biedr\_tmp; missing date folder → his terminal
-- [Magnific: run on command](feedback-magnific-run-on-command.md) — build nodes freely, spaces_run only on his explicit command per node; never chain passes myself
-- [1080 under 4K in AE](feedback-ae-1080-under-4k.md) — 4K layer above the 1080p (same masks/fx), old 1080p → Brown label (Sandstone = precomps only since 12-17) + off; check coverage vs latest offline XML
-- [FISH piekarnik back](fish-piekarnik-handed-over.md) — handed over 12-15, back with us 12-16: v18 shot with last frame FISH_Image_Generator_06 (genai WF_pk_bok_last_ig06.png)
-- [Orkan Flow 0.1.21](orkan-flow-0121.md) — 0.1.23 installed 12-18 (per-type conform switches, draft fix); 0.1.22 12-17 (New/Open in same editor, pitch projects); 12-15: 4K queues at BytePlus with priority (no timeout), 24 h download window (keep Flow open), sticky notes, autosave; Flow MCP promised by Bartek for 12-16
-- [Check Flow jobs first](feedback-check-flow-jobs-first.md) — Artem runs/re-runs/deletes nodes himself; read the jobs folder after each snippet, report new takes unasked
-- [No extra folders on X:](feedback-no-extra-folders-on-x.md) — new folders on X: only as shot folders (shot code); inside them anything for that shot (backups, temp); the rest on D:
-- [autoMode rules via clipboard](automode-rules-clipboard-method.md) — to add a project to the delete/rename-own-files rule: I build the whole validated settings.json, clipboard, he pastes Ctrl+A/Ctrl+V; never fragments
-- [Watch offline edits](feedback-watch-offline-edits.md) — check newest edits in X:\...\offline (new dated folders / XML); shot in/out or range changes → message the spot branch
-- [AE one branch at a time](feedback-ae-one-at-a-time.md) — single AE 2027; branches ask the main session for the AE slot, save+close+report "AE free"; never close another branch's dirty project
-- [Spot branch never gives AE go](feedback-spot-branch-no-ae-go.md) — only 2027 grants the AE slot; no "you hold it, go" / "tell the next one" from coordinators
-- [AE queue via main session](feedback-ae-queue-via-main.md) — one AE for all sessions: ask main session 2027 for the slot before any AE call; after: save, leave the project open unless someone is queued (12-18), "AE free"
-- [Per-shot AE projects (DAIRY, HOME CARE)](dairy-per-shot-projects.md) — PRODUCTION\<SPOT>\<shot>\compo\<shot>_AP_v001.aep; shared spot .aep untouched; split by deleting other shots (keeps all takes)
-- [Store photos = loose guide](feedback-store-photos-loose-guide.md) — Artem's shelf photos give approximate look/filling only; shelves, light, grade from the plate, never 1:1
-- [Branch opens the board](feedback-branch-opens-board.md) — since 12-17 Artem uses the desktop "Flow Board" window (open_board.ps1); branches just name the snippet, no need to open the board for him
-- [No name address](feedback-no-name-address.md) — don't open replies with «Артеме,»; just «ти»
-- [_out timecodes](feedback-out-timecodes.md) — shot/OUT comp start TC = plate TC (as in _out); ffprobe-check TC + frame count after every _out render (helps the edit)
-- [Board write queue](feedback-board-write-queue.md) — board files (production_shots.json, snippets, _flow_board.json) only via board_lock.py; one flow_board.py, open by URL
-- [home0210 per-shot project](home0210-per-shot-project.md) — since 12-17 home0210 AE work only in PRODUCTION\MOJA_MA_HOME_CARE\home0210\compo\home0210_AP_v001.aep, not the shared STYCZEN project
-- [AE open on dirty Untitled](feedback-ae-open-dirty-untitled.md) — project.open pops a Save As modal; save the empty project to D:\Biedr\_tmp first
-- [Seedance stutter / BytePlus smoothness](seedance-stutter-byteplus-smoothness.md) — Piotr+Alan: no stutter; BytePlus repair tool facts (35 s, 4K, retimes frames); edit pipeline unchanged, tool only for full-AI shots
-- [Broadcast to active branches only](feedback-broadcast-active-branches-only.md) — news/rules only to branches in work (12-17: 3_A016C019 + CHARCUTERIE); others sleep to save limits
-- [D: drive free](feedback-d-drive-free.md) — on D:\ everything is allowed (Artem 12-17); caution only for X:
-- [Claude org policy](claude-org-policy.md) — 12-17 state, our settings vs admin asks (email D:\Biedr\_tmp\admin_claude_exceptions_PL.md); check policy_watch CHANGES.log every morning
-- [Sandstone = precomps only](feedback-ae-sandstone-precomps-only.md) — never Sandstone on footage/takes; old/off takes get Brown (label 12); existing ones stay
-- [Keep the board in sync](feedback-board-sync-shots.md) — every shot a branch works on gets a board record; I add/update missing ones (12-17 CHARCUTERIE)
-- [Names with a capital](feedback-names-capitalized.md) — in drafted messages people/product names always capitalised (Bartek, Flow, Seedance), even in his lowercase style
-- [AE new shot project rules](ae-new-shot-project-rules.md) — branch instruction file D:\Biedr\_tools\ae_new_shot_project_rules.md (structure, TC, latest edit markers); keep current
-- [Wake-up digest for sleeping branches](branch-wakeup-digest.md) — since 12-18 only HOME CARE active; rules for sleepers go to D:\Biedr\_tools\branch_wakeup_digest.md, read on wake
-- [Framing lock in every edit](feedback-framing-lock-always.md) — every Seedance edit prompt has a FRAMING block (no zoom/crop/reframe, bars stay); we fix frames, never new framing (Artem 12-18)
-- [AE MCP fork: dirty fix](ae-mcp-fork-dirty-patch.md) — AE MCP runs from patched D:\_SCRIPTS_\_system\mcp-aftereffects-fork (version_info probe comp + render_frame OCIO made projects dirty; fixed and verified 12-18); re-patch on upgrade
-- [Branch hierarchy](feedback-branch-hierarchy.md) — 2027 → spot branch → shot branch; new shot branches only via the spot branch, never started by 2027
-- [Branch comm rules](branch-comm-rules.md) — D:\Biedr\_tools\branch_comm_rules.md (12-18): shot branch reports only to Artem; 2027 only for AE/sync; spot one line at milestones; no acks
-- [Branch comm rules](feedback-branch-comm-rules.md) — 12-18: shots report only to Artem; spot never repeats shot milestones, forwards all-shot commands; no acks; D:\Biedr\_tools\branch_comm_rules.md
-- [fish0060 vs fish0070 names](fish0060-breakdown-vs-out-name.md) — krewetki shot A009C007: breakdown fish0060, _out file fish0070.mov (never overwrite _out fish0060.mov, other plate)
+- [Biedronka LAB stillomatic](biedronka-lab-stillomatic.md) — LAB/granola stillomatic (Nov 2026) paths
+- [Magnific board layout](magnific-board-layout-preference.md) — column per spot, List right, 3 gens, no cost talk
+- [Magnific boards AP NN](magnific-boards-ap-numbering.md) — new Magnific boards named AP 01, AP 02…
+- [Magnific: run on command](feedback-magnific-run-on-command.md) — build nodes freely; spaces_run only on his command per node
+- [Orkan-x Flow app](orkan-flow-app.md) — 0.1.23, conforming OFF, doc AP_003.ofl
+- [Flow tools on D:](flow-tools-on-d.md) — board, snippets, shot records only in D:\Biedr\_tools
+- [Flow board](feedback-flow-board.md) — writes via board_lock.py; a record per shot; he opens it
+- [Merge pending Flow nodes](feedback-flow-nodes-merge.md) — un-generated vN takes new fixes
+- [Flow paste position](feedback-flow-paste-right.md) — stacks under the right-most generator
+- [Check Flow jobs first](feedback-check-flow-jobs-first.md) — he runs nodes himself; read jobs, report new takes unasked
+- [Push log + board status](feedback-push-log-and-board-status.md) — W-NNN after push/pull; snippet steps, ae path current
+- [Seedance gen route](feedback-seedance-gen-route.md) — plate ProRes, edit range, 480p draft → 4K, FRAMING
+- [Mannequin route](mannequin-route-faces.md) — plate face/pack sticks: pass 1 blank mannequin, pass 2 actor or product
+- [Colour roto source](colour-roto-source-jedrzej.md) — many people in one pass via colour roto
+- [Masks: clean only](feedback-no-masks-tracking-seedance.md) — precise roto OK, rough tracking not
+- [No i2v for shot fixes](feedback-no-i2v-exact-frame.md) — exact plate frame is the director's; edit passes only
+- [No product colour in Seedance](feedback-seedance-no-product-colour.md) — recolours the whole frame
+- [Seedance stutter](seedance-stutter-byteplus-smoothness.md) — no stutter allowed; local check; BytePlus repair only full-AI
+- [Stills: Nano Banana](feedback-stills-model-nano-banana.md) — Nano Banana default; GPT Image only on his request
+- [Colour: Artem grades in AE](feedback-colour-in-ae-artem.md) — no colour fx in his comps; stop magenta in prompts
+- [Packshot rules 2027](packshot-rules-2027.md) — Darya designs packshots, we animate; older packshot rules
+- [Sheets: hand on white](feedback-sheet-hand-panel.md) — every product sheet has a hand holding the product on white
+- [No food styling ref](feedback-no-foodstyling-ref.md) — no FOODSTYLING_TROUT ref in piekarnik stills
+- [Label fix = 1:1 crop](feedback-label-fix-1to1-crop.md) — garbled label: Castorama 1:1 crop fix on that label only
+- [Packs: change only listed](feedback-packs-labels-change-only-listed.md) — change only what the breakdown names
+- [Store photos = loose guide](feedback-store-photos-loose-guide.md) — look/filling only; shelves, light, grade from the plate
+- [SUPER CENA tags](price-tags-super-cena-2027.md) — readable close-up prices → SUPER CENA; scope and method
+- [Piotr review rules](review-rules-piotr-20261211.md) — 95 % vs grading source, readable labels, alternatives OK
+- [Actor refs: long sleeves](feedback-actor-refs-long-sleeves.md) — AKTORZY refs with covered arms or tight face crops
+- [Wizki base](wizki-base-by-company.md) — PRODUKTY\WIZKI_PNG_PSD by company: first source for pack refs
+- [FISH wizki](fish-wizki-client-folder.md) — shrimp client\WIECEJ\WIZKI_FISH, salmon MARINERO; never delete a pasted ref
+- [Shoot catalog 11-29](shoot-20261129-reference-catalog.md) — 995 camera stills + CC examples
+- [On-set catalog 12-09](on-set-refs-catalog-20261209.md) — 1464 categorised on-set photos
+- [On-set photos](on-set-photos-2027.md) — vfx\assets\_on_set days + AKTORZY actor photos
+- [Biedronka 2027 production](biedronka-2027-production.md) — plan from Weronika's breakdown, Artem's shots only
+- [Frames first](workflow-frames-first-2027.md) — product/aisle approved on stills; actors straight to video
+- [Delivery rules](delivery-rules-2027-shot-spot.md) — source in PRODUCTION, ProRes to _out\SHOT_SPOT, labels/4K after OK
+- [fish0060 = _out fish0070](fish0060-breakdown-vs-out-name.md) — render krewetki _out as fish0070.mov
+- [Output folders](output-folders-2027.md) — previews to output\_WIECEJ|_MOJA_MA\<SPOT>\<today>, 15 Mbps
+- [Render words](feedback-vypusty-render.md) — «випусти» = render to a new file, «надпиши» = overwrite; _out always overwritten
+- [One version per spot](feedback-one-version-per-spot.md) — fixes overwrite the same .aep/render
+- [Keep the render queue](feedback-keep-render-queue.md) — never clear the queue; no backup when told to overwrite
+- [_out timecodes](feedback-out-timecodes.md) — comp start TC = plate TC; ffprobe TC + frames after every _out
+- [Edit timecodes](feedback-edit-timecodes.md) — seams and tech frames only outside EDIT IN-5..OUT+5
+- [Watch offline edits](feedback-watch-offline-edits.md) — edit_watch.py every morning and before every _out
+- [Pipeline scripts](pipeline-scripts.md) — take_in, import_take.jsx, release, shot_index, edit_watch
+- [Per-shot AE projects](feedback-per-shot-ae-projects.md) — <shot>_AP_v001.aep in the shot's compo; files per shot
+- [AE slot = lock file](feedback-ae-slot-lock.md) — self-service ae_slot.txt; leave the project open
+- [AE takes on command](feedback-ae-takes-only-on-command.md) — takes into AE only when he says
+- [Take import checklist](feedback-ae-take-import-checklist.md) — X squeeze, masks/matte, stutter, check frames
+- [AE swap keeps masks](feedback-ae-swap-keep-masks.md) — a replacing layer gets the old masks / matte
+- [AE labels](feedback-ae-labels.md) — pass colours; old takes Brown; Sandstone only precomps; 4K over 1080p
+- [Tech renders purple](feedback-tech-renders-colour.md) — non-output renders from TECH_ comps; I start them
+- [AE names = Flow names](feedback-ae-names-from-flow.md) — take file, item, layer named like the gen node
+- [AE variants in one comp](feedback-ae-variants-one-comp.md) — new takes as VAR layers, no TEST_ comps
+- [AI edit project: only ours](feedback-ae-edit-project-only-ours.md) — no colleagues' tests; status colours
+- [AI video edit pipeline](ai-video-edit-pipeline.md) — AE section → Seedance edit in Flow → AE; skill ai-video-edit
+- [AE undo mismatch](feedback-ae-undo-mismatch.md) — no save/open/render in eval.run; purge undo silently
+- [AE open on dirty Untitled](feedback-ae-open-dirty-untitled.md) — save the empty project to D: before opening
+- [PSD handed to Artem](feedback-psd-artem-edits.md) — never overwrite it; fixes into his placeholder
+- [AE MCP fork](ae-mcp-fork-dirty-patch.md) — patched AE MCP fork; re-patch on upgrade
+- [AE MCP Status panel](ae-mcp-status-panel.md) — status panel, guard, AE queue hook
+- [Session structure](feedback-branch-hierarchy.md) — 2027 starts one shot session per task; branch_comm_rules.md
+- [Propose optimizations](feedback-watch-process-optimize.md) — log frictions in optimization_log.md
+- [One shot at a time](feedback-one-shot-at-a-time.md) — finish a shot's passes before the next one
+- [Queue new tasks](feedback-task-queue.md) — new task mid-work goes in the queue; deliver it unasked
+- [KROPKA = ORKA Katalog](orka-katalog-naming.md) — Artur's Katalog v07, katalog_read.py; never write its csv
+- [KROPKA writes on command](feedback-kropka-write-on-command.md) — preview, discuss, write only after his OK
+- [OneDrive mirror](onedrive-mirror-pipeline.md) — push/pull only on his words; sync_protocol.md
+- [Drives X: / D:](feedback-drives-x-d.md) — D: free; X: edits on D:, deletes via his terminal; no extra X: folders
+- [autoMode via clipboard](automode-rules-clipboard-method.md) — whole validated settings.json, he pastes it
+- [Claude org policy](claude-org-policy.md) — managed policy; check CHANGES.log mornings
+- [Chat style](feedback-chat-style.md) — «ти», English VFX terms, full paths, only what was done
+- [No assets talk](feedback-no-assets-talk.md) — don't raise Flow assets / real-person filter
+- [Shot folder = camera clip name](feedback-shot-folder-camera-name.md) — A032C004_261217PU, not groc codes
+- [Shot names = camera clip](feedback-shot-names-camera-clip.md) — new shot folders/records named by the camera clip, never ask Artem for a code; folder = _shotcode copy
+- [Seedance: one still ref](feedback-seedance-one-still-ref.md) — one approved still per edit; two stills of different frames look different and Seedance distorts
+- [Role cards](role-cards-2027.md) — since 12-19 shot briefs from D:\Biedr\_tools\cards\shot_brief.md; Artem's 8 decisions (4K finalize everywhere, previews 1920x1080, wait+ask on others' AE projects, notes in _tools\notes)

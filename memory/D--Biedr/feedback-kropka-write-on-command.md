@@ -15,3 +15,11 @@ In the breakdowns Artem is listed as **"Artem"** (column OSOBA ODPOWIEDZIALNA).
 **Why:** Artem, 2026-12-07: wants me to take over the technical part of his work in the program, on his command.
 
 **How to apply:** after delivering a shot, offer the KROPKA update (status + paths) as the next step and do it on his yes. Related: [[orka-katalog-naming]], [[biedronka-2027-production]].
+
+**12-19 tightened (Artem: «тільки зміни в каталог вписуєш лише коли я підтверджу і ми їх обговоримо»):** every Katalog write goes the same way:
+1. Prepare a preview on D: (e.g. `D:\Biedr\_tools\katalog_tasks_preview.json` + a table in chat).
+2. Discuss it with Artem.
+3. Write only after his explicit confirmation of that exact set.
+No standing permission; the same rule applies to shot branches.
+
+Trial (Artur 12-19): Piotr's corrections as Katalog tasks. The format is in `_zadania\<YYYYMMDD_HHMMSS_xxxxxx>.json`, with `artysta` "Wszyscy" or a login, `zlecil` = login, status Do zrobienia/W trakcie/Gotowe. `PROGRAM\v07\zapis_dozwolony.txt` lists where the program itself may write.

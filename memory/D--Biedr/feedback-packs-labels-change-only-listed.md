@@ -17,4 +17,4 @@ Pay special attention to packaging and lettering (pack labels, logos, price tags
 - Name only the listed changes in WHAT CHANGES.
 - When checking a take, look at labels and packs first (zoomed frames, or `ai_region.py diff` on the cart/shelf zone) and report any drift before it goes to AE/output.
 
-Related: [[biedronka-2027-priorities-4k]] (2K/4K plates for readable labels), [[ai-video-edit-pipeline]].
+Related: [[delivery-rules-2027-shot-spot]] (labels after client OK), [[ai-video-edit-pipeline]].

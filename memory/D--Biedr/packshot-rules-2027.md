@@ -40,4 +40,4 @@ Split (2026-11-30): **Artem does all 5 WIĘCEJ films** (DAIRY, FISH, FRUITS_AND_
 Also from Piotr's brief (2026-11-30): each of Artem/Pavel prepares 5 packshots per film, full current offer with correct descriptions; packshots go to the edit; one shared colour system; avoid the "AI look". Client hero packshots: `X:\BiedronkaMojaMaWiecej2027_233050\client\20261125_PACKSHOTY\`.
 
 **Why:** these are the agreed production assumptions for the campaign; client approval depends on them.
-**How to apply:** build every packshot prompt around a person's action in an everyday scene, hero product, wide lens, spot-consistent location; in-store ones on a store background. Generation runs in Orkan-x Flow, see [[orkan-mcp]]; general shot rules in [[biedronka-lab-stillomatic]].
+**How to apply:** build every packshot prompt around a person's action in an everyday scene, hero product, wide lens, spot-consistent location; in-store ones on a store background. Generation runs in Orkan-x Flow, see [[orkan-flow-app]]; general shot rules in [[biedronka-lab-stillomatic]].

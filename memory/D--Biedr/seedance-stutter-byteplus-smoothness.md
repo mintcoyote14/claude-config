@@ -8,7 +8,7 @@ metadata:
   modified: 2026-12-17T10:10:06.699Z
 ---
 
-2026-12-17: Marcin passed on Bartosz Dz.'s link to BytePlus **AI MediaKit Video Smoothness Enhancement** (https://docs.byteplus.com/en/docs/byteplus-vod/ai-mediakit-video-smoothness-enhancement). Piotr and the director Alan demand no frame stutter in Seedance takes, because it is very visible. Artem: «так як ми робимо відео поправки - нормально, пайплайн не міняємо». The known case was FISH piekarnik: full AI i2v, and the 4K regeneration came out «рваний» (see [[feedback-no-4k-generation]]).
+2026-12-17: Marcin passed on Bartosz Dz.'s link to BytePlus **AI MediaKit Video Smoothness Enhancement** (https://docs.byteplus.com/en/docs/byteplus-vod/ai-mediakit-video-smoothness-enhancement). Piotr and the director Alan demand no frame stutter in Seedance takes, because it is very visible. Artem: «так як ми робимо відео поправки - нормально, пайплайн не міняємо». The known case was FISH piekarnik: full AI i2v, and the 4K regeneration came out «рваний» (see [[feedback-seedance-gen-route]]).
 
 What the tool does, from the docs:
 - Async API: `POST https://mediakit.ap-southeast-1.bytepluses.com/api/v1/tools/enhance-video-smoothness`, then poll `GET /api/v1/tasks/{id}`. Needs a MediaKit API key. Input is a public URL, mediakit:// upload, vod:// or tos://.

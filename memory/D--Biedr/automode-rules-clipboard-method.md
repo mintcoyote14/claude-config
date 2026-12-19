@@ -15,7 +15,7 @@ Method agreed 2026-12-16 for changing `autoMode.allow` in `C:\Users\a.popyk\.cla
 4. After «є», check: file parses, same JSON content as prepared (Notepad changes line endings only), hooks/permissions still there.
 
 **Why:** I must not edit my own permission settings, even on his request; 12-16 I gave a fragment with `...` and his paste broke the JSON (the file was ignored, renames stayed blocked).
-**How to apply:** never give partial snippets or `...` for settings.json — always the full validated file via clipboard. Current rule (12-16): delete/rename only files Claude created itself, via Bash rm / mv -n, on X:\BiedronkaMojaMaWiecej2027_233050\, X:\BiedronkaPricesOnGoing2026_231510\, X:\BiedronkaAITest_231450\, X:\BiedronkaSwiezaki2026_231584\ and all of D:\. To add a project, insert it into that list. Related: [[feedback-deletes-via-terminal]].
+**How to apply:** never give partial snippets or `...` for settings.json — always the full validated file via clipboard. Current rule (12-16): delete/rename only files Claude created itself, via Bash rm / mv -n, on X:\BiedronkaMojaMaWiecej2027_233050\, X:\BiedronkaPricesOnGoing2026_231510\, X:\BiedronkaAITest_231450\, X:\BiedronkaSwiezaki2026_231584\ and all of D:\. To add a project, insert it into that list. Related: [[feedback-drives-x-d]].
 
 12-18: a 10th rule was added (Artem: «я хочу щоб гілки могли зберігати будь які проекти»). Agents may save any open AE project in place and then close it, including other jobs' projects (e.g. BiedronkaBiek cta_v001.aep), to free the AE slot. Save As over a different file is not allowed, and a project is closed without saving only on Artem's word. Pasted and checked: the file parses and its content matches what was prepared.
 

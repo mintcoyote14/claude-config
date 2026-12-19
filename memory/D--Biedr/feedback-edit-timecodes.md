@@ -12,4 +12,4 @@ Before making tech frames (PSD, stills, screenshots), Seedance sources or render
 
 **Why:** Artem 2026-12-11 after fish0080: the freezer PSD tech frame was at 1.16 s while the work area started at 1.0 s; he said «на майбутнє - треба відмічати і враховувати таймкоди монтажу і робити технічні файли, як у нас псд і скріни, на сліпих зонах».
 
-**How to apply:** same marker style as fish_piekarnik A/B (EDIT IN at handle end, EDIT OUT on the last frame, work area = edit range). See [[feedback-gen-edit-range-only]], [[feedback-ae-swap-keep-masks]].
+**How to apply:** same marker style as fish_piekarnik A/B (EDIT IN at handle end, EDIT OUT on the last frame, work area = edit range). See [[feedback-seedance-gen-route]], [[feedback-ae-swap-keep-masks]].

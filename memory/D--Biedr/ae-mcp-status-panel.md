@@ -19,7 +19,6 @@ Built 2026-12-09 for Artem: dockable AE panel **MCP Status** (Window > MCP Statu
 
 - 2026-12-11..12-15 the org policy (`~/.claude/remote-settings.json`) had `allowManagedHooksOnly: true` and the hook did not run (panel stuck green). Admin set it to false on 2026-12-15 19:35; hook verified working again. If it breaks again, check that flag first; never work around the policy. Policy changes are watched by task "Claude policy watch" -> `D:\_SCRIPTS_\_system\policy_watch\` (CHANGES.log, snapshots gitignored).
 
-- 2026-12-16: the hook also runs the AE queue lock (denies AE calls while another session holds AE), see [[feedback-ae-one-at-a-time]]. Kit zip not rebuilt for it yet.
+- Since 2026-12-16 the hook also denies AE calls while another session holds AE (safety net under the lock file, [[feedback-ae-slot-lock]]); idle hold 3 min (IDLE_STALE_MS, 12-17). Kit zip not rebuilt for it yet.
 
 **How to apply:** when Artem reports panel/guard problems, start from these files; any change to the hook affects all Claude Code sessions. Related: [[feedback-ae-undo-mismatch]].
-- 2026-12-17: the AE queue idle hold was shortened from 10 to 3 min (IDLE_STALE_MS in mcp_status_hook.js). Branches send "AE free" mid-turn, but the hook releases on Stop/SessionEnd or after the idle window, so for up to 10 min others were blocked. Backup: D:\Biedr\_tools\_backup\mcp_status_hook_20261217.js.

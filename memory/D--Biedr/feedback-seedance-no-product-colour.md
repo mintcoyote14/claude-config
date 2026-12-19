@@ -12,4 +12,4 @@ In Seedance edit prompts, no colour instructions for a product (e.g. "the cream 
 
 **Why:** the model applies the colour note to the whole frame grade instead of the one object.
 
-**How to apply:** give the product colour only through the reference photo (real pack photo as Image 1) and describe shape/label/size in text; if the pack colour is still off, it gets fixed in AE (Artem grades, see [[feedback-colour-in-ae-artem]]). Related: [[seedance-take-x-squeeze]].
+**How to apply:** give the product colour only through the reference photo (real pack photo as Image 1) and describe shape/label/size in text; if the pack colour is still off, it gets fixed in AE (Artem grades, see [[feedback-colour-in-ae-artem]]). Related: [[feedback-seedance-gen-route]].

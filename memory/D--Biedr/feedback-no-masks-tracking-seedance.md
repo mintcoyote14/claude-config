@@ -22,6 +22,6 @@ Not allowed (what failed on 12-09, GROCERIES 14 A006C010 oil/flour shelves):
 - AE masks keyed automatically from the tracked quads.
 Then Artem said «з цими масками і трекінгами більше не граємося. воно не працює»: the masks looked wrong and Seedance did not integrate the pasted photos.
 
-**How to apply:** a marked source or mask is fine when it is precise. If I can't make it clean myself (fine roto of people), say so and leave the roto to Artem in AE instead of shipping a rough one. Content still comes from prompt + real reference photos; plain chained passes on a take stay fine ([[feedback-chain-whole-take]]).
+**How to apply:** a marked source or mask is fine when it is precise. If I can't make it clean myself (fine roto of people), say so and leave the roto to Artem in AE instead of shipping a rough one. Content still comes from prompt + real reference photos; plain chained passes on a take stay fine ([[feedback-seedance-gen-route]]).
 
-Related: [[ai-video-edit-pipeline]], [[feedback-video-draft-480]], [[mannequin-route-faces]].
+Related: [[ai-video-edit-pipeline]], [[feedback-seedance-gen-route]], [[mannequin-route-faces]].

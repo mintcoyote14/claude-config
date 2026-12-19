@@ -1,15 +1,12 @@
 ---
 name: feedback-no-assets-talk
-description: "Flow assets / BytePlus real-person filter are solved (Bartek) — don't mention them in reports or as a cause"
+description: "Don't raise Flow assets / the BytePlus real-person filter as a cause or a step; Bartek solved it (Artem 2026-12-07)"
 metadata:
-  node_type: memory
   type: feedback
-  originSessionId: ce8738f3-f744-4b56-a947-6488c983d1c3
-  modified: 2026-12-07T10:29:40.232Z
 ---
 
-Don't bring up Flow assets, asset conversion or the BytePlus "real person" privacy rejection/recovery in reports, diagnoses or comparisons. Bartek worked around the ban; it is a closed topic.
+Don't bring up Flow assets, asset conversion or the BytePlus "real person" rejection in reports, diagnoses or comparisons. Mention it only if a job actually fails with that error.
 
-**Why:** Artem, 2026-12-07 («ассети вже порішали, Бартек обійшов заборону, можеш про це не згадувати») after I listed "refs went as assets then vs recovery now" as a possible difference in the A003C028 actor swap.
+**Why:** Artem 2026-12-07: «ассети вже порішали, Бартек обійшов заборону, можеш про це не згадувати».
 
-**How to apply:** treat inputs as plain local files that just work; look for causes elsewhere (prompt, refs, number of people per pass). Only mention it if a job actually fails with an error. Related: [[ai-video-edit-pipeline]].
+**How to apply:** inputs are plain local files; look for causes elsewhere (prompt, refs, number of people per pass).

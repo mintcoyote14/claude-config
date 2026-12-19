@@ -22,7 +22,7 @@ On 2026-12-18 Artem asked «виправ ту проблему з незбере
 **How to apply:**
 - After a restart, verify: open a project, read, save, read → dirty must stay false.
 - To upgrade the MCP, copy the new npx cache dir into the fork, run `patch_ae_mcp.py <fork pkg dir>`, and node --check the patched files.
-- Mutating calls still mark the project dirty, which is correct. Related: [[ae-mcp-status-panel]], [[feedback-ae-queue-via-main]].
+- Mutating calls still mark the project dirty, which is correct. Related: [[ae-mcp-status-panel]], [[feedback-ae-slot-lock]].
 
 **Tested after the restart, 12-18 ~15:00.** The first theory was wrong: undo groups do NOT dirty the project. A grouped eval read leaves it clean, and save + project_info leaves it clean too. There are two real culprits:
 - **ae_version_info** adds and removes a `__probe__` comp on every call. It is patched (patch 4 in patch_ae_mcp.py), and the patch takes effect after the NEXT Claude app restart. Until then, avoid ae_version_info on an open project that should stay clean.

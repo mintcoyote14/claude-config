@@ -12,4 +12,4 @@ Build Magnific nodes freely, but `spaces_run` only when Artem says to run that s
 
 **Why:** 2026-12-15 I started WD60_pawel_4k_v1 right after the Anna 4K take landed, on my own; Artem: «генерацію на магніфіку починай за командою». 4K on Magnific costs a lot (Piotr/Weronika decide; Orkan preferred, Magnific only when Orkan fails).
 
-**How to apply:** after a take lands: download, put into AE if asked, report, then ask before the next run. Related: [[magnific-boards-ap-numbering]], [[feedback-video-batch-one]].
+**How to apply:** after a take lands: download, put into AE if asked, report, then ask before the next run. Related: [[magnific-boards-ap-numbering]], [[feedback-seedance-gen-route]].
