@@ -5,7 +5,7 @@ metadata:
   node_type: memory
   type: project
   originSessionId: 281e2937-24c9-4d95-b814-02ef663630db
-  modified: 2026-12-07T08:59:30.321Z
+  modified: 2026-12-19T11:44:29.079Z
 ---
 
 **Фриланс Артема (Coyote Media), до Orka Film не відноситься:** не застосовувати правила Biedronka/Orka, X:, скіли й борди Orka; рахунки йдуть від Артема особисто.
@@ -45,3 +45,7 @@ metadata:
 **18.12 KV:** фігма KV (копія в акаунті Coyote, Starter-план: ліміт MCP-викликів малий; кадри збережено в `E:\EVENT\gfx\KV\figma_frames`). Стиль: GraphikLC-Bold, #FDD835, текст #1D1D1D, білі «пігулки». Актуальні: `event_v011.prproj`, `event_ae_v005.aep`, `event_ae_messages_v003.aep`; качки з лісом `gfx\GEN\GEN_duck_forest_*` (оригінали дизайнера в `designer_20261218`). Літери HR CAMP лишаємо квадратними (наші), не «надувні» дизайнерські.
 
 **18.12 пізно, v012 (`event_v012.prproj` + `event_ae_v006.aep`; v011/ae_v005 лишились, копія `proj\_backup\event_v011_final_20261218.prproj`):** паузи-діри (без розтягування футажів): після качки +2 с від 4,48; після Вершини +1,52 (відео від 48,12 ориг., звук від 46,60); перед лісом +3 с від 64,40 (дудка); після «sunset» +1,52. Таймлайн 2:08. Музика: на качці лише вода, входить на MESSAGES (12,2), стишується в паузу перед лісом. AE v006: `STRIKES_POLY` (поліекран 2,48 с, V5 84,04), `FLYOUT_DJI0061` (виліт із зали з блюром), ARCHIVE_GRID ретро (Film Look+Vignette увімкнено, `ADJ Old TV`, `SCANLINES`). SFX дудки/сирени/вибухів/вогню згенеровані в ElevenLabs (`audio\SFX\gen_20261218`): Artlist без SFX-підписки, Epidemic API-ключ (developer portal) дав 401, MCP Epidemic потребує окремий ключ з Account → API keys.
+
+**19.12:** footage moved to `D:\EVENT\footage` (E: copy deleted except 15 files locked by AE); all prproj v001–v013 and aep v001–v006 point to D:, originals of the project files in `proj\_backup\before_relinkD_20261219`. Pauses rolled back in `event_v013` (2:01, duck SH01 trimmed to 0–4.48, ES flute disabled); `event_v012` keeps the version with pauses.
+
+**Colour, AE vs Premiere:** drone DJI = Rec.2100 HLG, Sony C7xxx = S-Log3/S-Gamut3.Cine (Premiere auto-detects both). The sequence is Rec.709 with Auto Tone Map ON (highlights roll off to about 207). AE (Adobe CM, Rec.709 G2.4) does no such tone mapping, so highlights clip. Toggling compensateForSceneReferredProfiles makes no difference, and per-footage colour interpretation is not scriptable. Workaround in ae_v006: `LEVELS match PR` effect on the hook layers and FLYOUT_DJI0061 (drone 20/255/1.18/9/205, Sony 18/255/1.16/23/210), calibrated against Premiere frames.
