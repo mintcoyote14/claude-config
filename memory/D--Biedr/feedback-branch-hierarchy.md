@@ -21,3 +21,8 @@ The hierarchy is: main session 2027 → spot branch (e.g. WIECEJ FISH, MOJA MA H
 - The spot forwards all-shots commands at once.
 - No acknowledgement messages.
 - 2027 does not repeat a shot's result to Artem. Pass it on only if it needs his decision or affects the whole project.
+- **12-18, Artem «ти теж не читай все від гілок, тільки коли вони звернуться до тебе».**
+  - The app's turn-end notes about other sessions ("finished a turn…") are not for me. I don't read them, relay them or comment on them; at most I note a waiting branch silently.
+  - I act only on cross-session messages addressed to 2027: AE slot, SYNC LOCK/UNLOCK, rule questions.
+  - Then I reply to that branch and give Artem one line, and only if it needs him.
+- **12-18, Artem «якщо гілка має статус готово (done) то переходить в сплячку, поки не розбудимо».** A DONE branch gets no messages or broadcasts; it reads the digest on wake. As of 12-18 evening fish0060 and all HOME CARE shots are DONE and asleep.

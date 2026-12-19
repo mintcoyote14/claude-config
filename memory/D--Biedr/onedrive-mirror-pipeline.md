@@ -98,3 +98,5 @@ Since 2026-12-07 Artem works at the office PC over Splashtop (poor quality). He 
   - Before a push or pull, Synchro writes the project's .aep path into `D:\Biedr\_tools\ae_sync_lock.txt` and sends 2027 "SYNC LOCK <path>". After the MD5 check it removes the line and sends "SYNC UNLOCK".
   - Branches check the file before opening or saving any X: project (rules file §0).
   - 2027 gives no AE slot for a locked project.
+
+Push scope (Artem 12-18, fish0060): push only what is current in the shot's master (the current .aep + footage it really uses), not the whole neighbouring shot folder; when unsure, ask that shot's branch first. odp push -Path <folder> copies the whole folder and does NOT follow .aep footage refs, so pick the files (-Path per file) when the project sits in another shot's folder (fish0060 .aep lives in fish0070\compo). The 12-18 fish0070 full push stayed (he said OK).

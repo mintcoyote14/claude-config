@@ -102,3 +102,4 @@
 - [Branch hierarchy](feedback-branch-hierarchy.md) — 2027 → spot branch → shot branch; new shot branches only via the spot branch, never started by 2027
 - [Branch comm rules](branch-comm-rules.md) — D:\Biedr\_tools\branch_comm_rules.md (12-18): shot branch reports only to Artem; 2027 only for AE/sync; spot one line at milestones; no acks
 - [Branch comm rules](feedback-branch-comm-rules.md) — 12-18: shots report only to Artem; spot never repeats shot milestones, forwards all-shot commands; no acks; D:\Biedr\_tools\branch_comm_rules.md
+- [fish0060 vs fish0070 names](fish0060-breakdown-vs-out-name.md) — krewetki shot A009C007: breakdown fish0060, _out file fish0070.mov (never overwrite _out fish0060.mov, other plate)

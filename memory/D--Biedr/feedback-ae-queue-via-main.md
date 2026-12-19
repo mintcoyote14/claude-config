@@ -18,3 +18,6 @@ Artem 2026-12-16: «всі по черзі мають робити в ае». Th
 **Update 2026-12-18 (Artem, home0200): «не закривай проект, якщо нема на нього черги».** After AE work: save; if no other session is queued for AE, leave the project OPEN and report "AE free (project left open: <path>)"; close it (project.new save=false) only when someone is waiting for the slot.
 
 **12-18 (Artem, relayed by home0200): «не закривай проект, якщо нема на нього черги».** After AE work, save, purge undo and LEAVE the project open. Report "AE free (project left open: <path>)". Close it only when another session is waiting; then 2027 tells the holder to close, or the next session saves it in place and closes it before opening its own. This is in D:\Biedr\_tools\ae_new_shot_project_rules.md §0.
+- **12-18 evening, Artem: «щоб гілки не писали про те що просять у тебе слоти, а виконуйте мовчки цю чергу».**
+  - The AE queue is silent. I don't tell Artem about slot grants or "AE free", and branches don't mention slot requests.
+  - Artem hears about the queue only if it is stuck: a real dirty project, or a wait over ~15 min.
