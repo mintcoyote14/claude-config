@@ -58,7 +58,7 @@
 - [AE undo mismatch](feedback-ae-undo-mismatch.md) — no save/open/render in eval.run; purge undo silently
 - [AE open on dirty Untitled](feedback-ae-open-dirty-untitled.md) — save the empty project to D: before opening
 - [PSD handed to Artem](feedback-psd-artem-edits.md) — never overwrite it; fixes into his placeholder
-- [AE MCP fork](ae-mcp-fork-dirty-patch.md) — patched fork; resident agent = no focus steal; re-patch / re-install on upgrade
+- [AE MCP fork](ae-mcp-fork-dirty-patch.md) — patched fork; resident agent, hook restarts it, push launch switched off (12-20); re-patch / re-install on upgrade
 - [AE MCP Status panel](ae-mcp-status-panel.md) — status panel, guard, AE queue hook
 - [Session structure](feedback-branch-hierarchy.md) — 2027 starts one shot session per task; branch_comm_rules.md
 - [Propose optimizations](feedback-watch-process-optimize.md) — Fable pipeline-review session watches + optimizes all his work; one morning check a day (cron, re-create if lost); PCs never sleep
@@ -86,3 +86,9 @@
 - [Flow batch](feedback-snippet-batch-one.md) — stills batchCount 3, video drafts 1; never raise video on my own
 - [New pipeline pieces → Fable](feedback-pipeline-pieces-to-fable.md) — when we form a new workflow/tool/rule set, tell Fable (local_1abb35f2…) with source paths
 - [Weekly offers 2027 = new pipeline](weekly-offers-2027-new-pipeline.md) — new project on Artur's Katalog: generated shots with price cards, not the live-action shot pipeline; 2026 skill = technique only
+- [PSD = Retain Layer Sizes](feedback-psd-import-retain-layer-sizes.md) — every PSD into AE as Composition - Retain Layer Sizes (COMP_CROPPED_LAYERS)
+- [Price-card legal readable](feedback-price-card-legal-readable.md) — check legal before export; blurred dark shape 50 % under it on light bg
+- [Price cards: static camera](feedback-price-card-static-camera.md) — every plansza video locked-off; motion only from people/hands, pack front to camera
+- [Price cards: fit still first](feedback-price-card-fit-still-first.md) — still under the card in AE + frame check before any video
+- [Branches: hand over at the end](feedback-branch-collect-handover-at-end.md) — collect rules/findings in the branch note, one handover to 2027 at the end
+- [Price cards: AI legal](feedback-price-card-ai-legal.md) — AI_LEGAL.png as the next line under the card legal, in every price-card comp

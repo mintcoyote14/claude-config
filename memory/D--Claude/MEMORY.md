@@ -79,9 +79,7 @@
 - [Premiere Pro MCP](reference_premiere_mcp.md) — premiere-pro-mcp 1.32.0 через CEP-панель, сервер premiere-pro; перший виклик verify_premiere_connection
 - [Biedronka вдома: дзеркало OneDrive](reference_biedronka_onedrive_mirror.md) — без X:, спершу CLAUDE.md і _pipeline\STATUS.txt у дзеркалі
 - [Кеш і темп на D:](feedback_cache_temp_on_d.md) — усе тимчасове й службові папки інструментів на D:, не на C:; захищені — окремою папкою в корені D:
-<<<<<<< Updated upstream
 - [Premiere: найнижча вільна доріжка](feedback_premiere_lowest_free_track.md) — нові кліпи й варіанти одразу над футажем, не на Video 7–9
-=======
 - [JTI 03 Talent Marketplace](jti03-project.md) — E:\JTI_03, збірка скриптами з _build; JTI 02 читається лише через _noFX-копію (перенесено з D---SCRIPTS- 2026-12-20)
 - [Рецепти моушену JTI (з JTI 02)](jti-motion-recipes.md) — elastic-попи, пульс, орбіти, лінії що розсипаються, gooey; хелпери в _build\lib.jsx
 - [JTI03: папка фіналів і правила рендеру](jti03-final-folder-and-render-rules.md) — `_out\final`, версія з субтитрами як у тизері, один шматок на папку
@@ -93,4 +91,3 @@
 - [MCP: працюємо лише на _wip](mcp-work-on-wip-copy.md) — процес vNN + _wip (Syrenka credits); не для Biedronka
 - [AP у назвах файлів Артема](feedback_ap_in_artem_file_names.md) — свої робочі файли (Flow .ofl, борди) з префіксом AP_; офери: окремий AP_OFERTY_W<NN>.ofl на тиждень (остаточно 20.12)
 - [Сесія пайплайну (Fable): роль і нотатки](reference_pipeline_session_role.md) — постійна роль оптимізації процесів; її нотатки лежать у пам'яті D--Biedr
->>>>>>> Stashed changes

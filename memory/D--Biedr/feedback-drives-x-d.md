@@ -2,7 +2,10 @@
 name: feedback-drives-x-d
 description: "D: everything allowed; X: blocked by org policy → editable work on D:, new files to X:, deletes/overwrites via his terminal; new X: folders only shot/output-date folders"
 metadata:
+  node_type: memory
   type: feedback
+  originSessionId: 40b6b5d4-31db-4663-99f1-adb64b6a7a39
+  modified: 2026-12-20T16:14:02.897Z
 ---
 
 - **D: is free** (Artem 2026-12-17: «на диску Д все можна робити»): create, overwrite, move, delete, bulk cleanup without asking. Only in `D:\_SCRIPTS_` re-read a file before changing it and keep others' changes.
@@ -10,6 +13,7 @@ metadata:
 - **X: is limited by the org policy** (managed, not a classifier whim; [[claude-org-policy]]): no overwrite, delete, rename or move on X:. Artem 12-14: «якщо на Х впираємося в корпо етику, робимо це на Д. файли пробуємо зберігати на Х, якщо треба видалити, робимо це через термінал».
   - Files I keep editing (tools, configs, status json) live on D: ([[flow-tools-on-d]]).
   - Deliverables and new files (takes, refs, sources, renders) go to X: first.
+  - **AE projects: work straight on X:** (Artem 2026-12-20, Cafe d'Or price card: «працюємо одразу на Х, не на Д»): AE saves the .aep directly into its X: `compo\` folder and footage is imported from X: from the start; no D: copy + relink detour. Takes are copied to X: `source\` before import (his block if Claude can't write the file there).
   - Deleting or overwriting an existing X: file: one ready `powershell` block per action with literal full paths for his terminal, then verify read-only. He stays in Auto mode (12-14: «як треба щось вручну, то зроблю через термінал»). Never work around a block.
   - Exception (autoMode rule, 12-16): files I created myself in the Biedronka projects on X: and on D: I delete or rename myself via Bash `rm` / `mv -n`, one file per full path. He is annoyed by doing my steps by hand.
 - **No extra folders on X:** (12-15: «на Х не створювати лишні папки, якщо це не папки шотів зі _shotcode»): new folders only as shot folders named with the shot code; inside a shot folder anything for that shot (backups, temp, tests). Date/spot folders in `output\` are allowed (12-16). Everything else goes to D: (`D:\Biedr\_backup_onedrive`, `D:\Biedr\_backup\...`). First-level folders in a project root can only be removed by IT.
