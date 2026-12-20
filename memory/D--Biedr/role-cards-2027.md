@@ -25,3 +25,4 @@ The digest is frozen as an archive since 12-19. `branch_comm_rules.md` stays val
 Still open: may sessions create date folders in output\ themselves? The card keeps the New-Item line.
 
 Related: [[feedback-branch-hierarchy]], [[feedback-ae-slot-lock]].
+- 12-19: Flow takes and stills go straight from the Flow jobs into the shot's `genai\` (take_in.py), only the ones Artem picks. Never via D: first (Artem: «файли з флоу не переганяються на Д, а потім в генаі»). Recorded in shot_tech.md.

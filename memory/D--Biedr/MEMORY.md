@@ -34,7 +34,7 @@
 - [On-set photos](on-set-photos-2027.md) — vfx\assets\_on_set days + AKTORZY actor photos
 - [Biedronka 2027 production](biedronka-2027-production.md) — plan from Weronika's breakdown, Artem's shots only
 - [Frames first](workflow-frames-first-2027.md) — product/aisle approved on stills; actors straight to video
-- [Delivery rules](delivery-rules-2027-shot-spot.md) — source in PRODUCTION, ProRes to _out\SHOT_SPOT, labels/4K after OK
+- [Delivery rules](delivery-rules-2027-shot-spot.md) — source in PRODUCTION, ProRes to _out\SHOT_SPOT; Artem approves, no waiting for client OK
 - [fish0060 = _out fish0070](fish0060-breakdown-vs-out-name.md) — render krewetki _out as fish0070.mov
 - [Output folders](output-folders-2027.md) — previews to output\_WIECEJ|_MOJA_MA\<SPOT>\<today>, 15 Mbps
 - [Render words](feedback-vypusty-render.md) — «випусти» = render to a new file, «надпиши» = overwrite; _out always overwritten
@@ -58,7 +58,7 @@
 - [AE undo mismatch](feedback-ae-undo-mismatch.md) — no save/open/render in eval.run; purge undo silently
 - [AE open on dirty Untitled](feedback-ae-open-dirty-untitled.md) — save the empty project to D: before opening
 - [PSD handed to Artem](feedback-psd-artem-edits.md) — never overwrite it; fixes into his placeholder
-- [AE MCP fork](ae-mcp-fork-dirty-patch.md) — patched AE MCP fork; re-patch on upgrade
+- [AE MCP fork](ae-mcp-fork-dirty-patch.md) — patched fork; resident agent = no focus steal; re-patch / re-install on upgrade
 - [AE MCP Status panel](ae-mcp-status-panel.md) — status panel, guard, AE queue hook
 - [Session structure](feedback-branch-hierarchy.md) — 2027 starts one shot session per task; branch_comm_rules.md
 - [Propose optimizations](feedback-watch-process-optimize.md) — log frictions in optimization_log.md
@@ -76,3 +76,5 @@
 - [Shot names = camera clip](feedback-shot-names-camera-clip.md) — new shot folders/records named by the camera clip, never ask Artem for a code; folder = _shotcode copy
 - [Seedance: one still ref](feedback-seedance-one-still-ref.md) — one approved still per edit; two stills of different frames look different and Seedance distorts
 - [Role cards](role-cards-2027.md) — since 12-19 shot briefs from D:\Biedr\_tools\cards\shot_brief.md; Artem's 8 decisions (4K finalize everywhere, previews 1920x1080, wait+ask on others' AE projects, notes in _tools\notes)
+- [Seedance: no conflicting refs](feedback-seedance-no-conflicting-refs.md) — one object = one ref; stills with other labels cause morphing
+- [Seedance add-person reframes](seedance-add-person-reframes.md) — A032C004 left take moved the man, x1.23, used full frame

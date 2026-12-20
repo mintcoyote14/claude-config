@@ -23,3 +23,7 @@ In the breakdowns Artem is listed as **"Artem"** (column OSOBA ODPOWIEDZIALNA).
 No standing permission; the same rule applies to shot branches.
 
 Trial (Artur 12-19): Piotr's corrections as Katalog tasks. The format is in `_zadania\<YYYYMMDD_HHMMSS_xxxxxx>.json`, with `artysta` "Wszyscy" or a login, `zlecil` = login, status Do zrobienia/W trakcie/Gotowe. `PROGRAM\v07\zapis_dozwolony.txt` lists where the program itself may write.
+- Field use (Artem 12-19):
+  - `sciezki` holds bare full paths only, one per line (double-click opens them; no "_out:" prefixes).
+  - `wynik` ("Opis wykonania", shown on Gotowe) holds a short Polish summary of what was done plus notes.
+  - Writing to `_zadania` on X: is blocked by auto mode. Prepare the files on D:, Artem copies them with one Copy-Item line, then 2027 checks MD5.

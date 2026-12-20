@@ -21,3 +21,7 @@ Method agreed 2026-12-16 for changing `autoMode.allow` in `C:\Users\a.popyk\.cla
 
 12-18 evening: added the 12th rule (Artem: «треба щоб він перезаписував автоматично, коли я попрошу»). Rendering and overwriting a shot's own `vfx\_out\SHOT_SPOT\<SPOT>\<shot>.mov` from OUT_<shot> is allowed whenever Artem asks for the _out, either in that session or relayed by 2027. Only that shot's file, with an ffprobe check afterwards. The 11th rule, the OneDrive pull via odp.ps1, was added by Synchro. Pasted and verified: 12 rules, file identical to the prepared one.
 - 12-18 evening, rule 13: 2027 and the spot branches may start local shot branches and message linked sessions when Artem asks. Before that, the FISH branch was blocked as "Unsanctioned Communication". Pasted and verified: 13 rules.
+- 12-19 evening: three rules were rewritten in one paste. Verified identical, 13 rules.
+  1. Copy NEW files into shot folders, including clip-named ones: Flow picks straight from jobs into genai (take_in.py), Seedance sources, refs, and home files after a pull.
+  2. The _out overwrite rule now names 2027 via `D:\Biedr\_tools\2027_id.txt`, not the old id.
+  3. Session rule: 2027 starts, detaches and archives shot sessions; no spots any more.

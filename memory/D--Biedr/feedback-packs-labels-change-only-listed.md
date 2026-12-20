@@ -17,4 +17,4 @@ Pay special attention to packaging and lettering (pack labels, logos, price tags
 - Name only the listed changes in WHAT CHANGES.
 - When checking a take, look at labels and packs first (zoomed frames, or `ai_region.py diff` on the cart/shelf zone) and report any drift before it goes to AE/output.
 
-Related: [[delivery-rules-2027-shot-spot]] (labels after client OK), [[ai-video-edit-pipeline]].
+Related: [[delivery-rules-2027-shot-spot]] (waiting for the client's OK is cancelled since 12-19, Artem approves), [[ai-video-edit-pipeline]].

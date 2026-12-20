@@ -33,3 +33,12 @@ The old OCIO path also left an empty `Solids` folder in home0200. I removed it a
 The ungroup patches (1, 2) are harmless but not needed. They stay in place.
 
 **Verified 12-18 after the 2nd restart:** open → ae_version_info → eval read: dirty stays false. All four patches are live.
+
+**Resident agent, no focus steal (2026-12-19, Artem: AE jumped to the front on every MCP call and broke his typing).**
+- Cause: the default "push" transport runs `AfterFX.exe -r dispatcher.jsx` per call, and that activates the AE window (measured: AE took the foreground twice per call).
+- Fix: the package's own "pull" mode. `node <fork>\dist\index.js install-agent --version 27.0` wrote the stub `%APPDATA%\Adobe\After Effects\27.0\Scripts\Startup\mcp-aftereffects-agent.jsx`; it loads `jsx\agent.jsx` from the fork at every AE start. The agent polls its mailbox (`%TEMP%\mcp-aftereffects\runtime\instances\<id>\`) from a scheduled task, so nothing is spawned. The MCP server picks pull by itself whenever exactly one agent has a live heartbeat; no config change, no Claude restart. Measured after: 0 foreground changes to AE over version_info, project_info, eval and render_frame; project stays clean.
+- Start it in an already running AE without a restart: `AfterFX.exe -r D:\_SCRIPTS_\_system\mcp_agent_start.jsx` (a path without spaces; `-r` with the Startup path, which has spaces, silently did nothing).
+- Check: `node <fork>\dist\index.js instances` (or `agent-status`); `ae_version_info` returns `agent: {id…}` when the call went through the agent, `agent: null` on push.
+- Falls back to push (AE pops up again) when the agent's heartbeat is older than 5 s: AE in a modal dialog, agent not loaded. Two AE 2027 instances with agents: calls fail until `instance` is named.
+- Not tested on 12-19: an AE restart loading the stub, `render.start` through the agent.
+- After an AE version change (27.x folder) or moving the fork: run `install-agent` again.
