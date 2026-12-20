@@ -14,4 +14,4 @@ metadata:
 
 **How to apply:** «забирай/прибери/викреслено» щодо оферти = просто пропустити її в роботі. Раніше зроблені файли й output не чіпати. Видаляти лише на пряму вказівку «видали файли».
 
-Пов'язане: [[x-drive-careful]], [[biedronka-carry-over-wizki]].
+Пов'язане: [[x-drive-careful]], [[biedronka-wizki-rules]].

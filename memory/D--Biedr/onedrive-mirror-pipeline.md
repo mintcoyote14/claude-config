@@ -13,7 +13,7 @@ Artem's decisions that stay:
 - Push and pull only when he asks (12-08 «туди кидаємо тільки за командою»). Words in the shot window: «в дом» = push, «з дому» / «синхронізуй на Х» = pull. «роб» = work PC, «дом» = home PC.
 - The pipeline (12-08): assemble everything at work on X: → push → he checks at home → if he fixed something, pull back to X:.
 - Home edits overwrite X: on pull with no extra approval; the X: version is backed up first to `D:\Biedr\_backup_onedrive\<timestamp>\` with MD5 on both copies. If X: also changed, it is a conflict and he decides per file.
-- Open/close (12-08): before a push, save and close the .aep at work; after a pull, leave it open in AE at work.
+- Open/close (12-08): before a push, save and close the .aep at work; after a pull, leave it open in AE at work. Only the project being pushed must be closed and is blocked (its ae_sync_lock line); other projects stay free and other agents keep working in AE in them (Artem 12-20). Check by the AE window title.
 - Push only what is current in the shot's master: the current .aep and the footage it really uses (12-18).
 - After a pull, home-made files the .aep uses go into the shot's own `source\` on X:, then relink and save (12-19).
 - On X: the .aep always links to X: files (`aep_relink.py` on pull).

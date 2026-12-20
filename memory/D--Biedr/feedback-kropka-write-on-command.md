@@ -5,7 +5,7 @@ metadata:
   node_type: memory
   type: feedback
   originSessionId: ce8738f3-f744-4b56-a947-6488c983d1c3
-  modified: 2026-12-07T08:48:16.327Z
+  modified: 2026-12-20T12:28:45.562Z
 ---
 
 In KROPKA I may do what Artem would do in the program — create a task, set W trakcie / Gotowe, fill in sciezki / wynik (paths to the result, full X:\ paths), comment, mark Approved — but **only when he tells me to** for that task. Otherwise read only. Never write `_katalog.csv` directly (it has its own lock/merge); tasks are separate JSON files in `PROGRAM\KATALOG\_zadania\` (same fields as `app\tasks_core.py`, user login `a.popyk` in zlecil/zmienil/komentarze), or via the task server if Artur switches v06 to it — check `zadania_serwer` in the active version's config.json first. Back up a task JSON before changing it.
@@ -21,6 +21,8 @@ In the breakdowns Artem is listed as **"Artem"** (column OSOBA ODPOWIEDZIALNA).
 2. Discuss it with Artem.
 3. Write only after his explicit confirmation of that exact set.
 No standing permission; the same rule applies to shot branches.
+
+**12-20 tags/approved/notatka route (Artur: «можемо керувати каталогом через Claude Code»):** change file in `D:\Biedr\_tools\katalog_changes\*.json` → `py -I D:\Biedr\_tools\katalog_write.py preview <file>` (I run, read-only) → Artem OKs → Artem runs `... apply <file> --yes` in his terminal (uses Artur's `catalog.py`: lock, merge, backup, log with his login) → I re-run preview. I never run apply (X: write blocked by org policy). Details: `D:\Biedr\_tools\offers_2027.md`.
 
 Trial (Artur 12-19): Piotr's corrections as Katalog tasks. The format is in `_zadania\<YYYYMMDD_HHMMSS_xxxxxx>.json`, with `artysta` "Wszyscy" or a login, `zlecil` = login, status Do zrobienia/W trakcie/Gotowe. `PROGRAM\v07\zapis_dozwolony.txt` lists where the program itself may write.
 - Field use (Artem 12-19):

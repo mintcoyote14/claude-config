@@ -38,3 +38,11 @@ Flow board ★ Pick copies takes into genai with this naming (target from the ge
 2. `_out` variants (`_b`, `_fix_v00N`): he will think about a readable grouping. For now keep the names.
 3. genai: he doesn't scan `shots\PRODUCTION` on purpose (heavy folders, the production shots are not expected to change much). Approved still/video in the Katalog is only for packshots shown with price tags. So don't copy our Flow takes to `shots\2027`.
 4. Tasks: «możemy spróbować wrzucić w program i zobaczyć czy ma sens». A trial of keeping the corrections as Katalog tasks. Write to the Katalog only on Artem's command.
+
+**Artur's changes 12-20 (v07 code + CZYTAJ.txt 11:22):**
+- Output now `output\<WIECEJ|MOJA_MA>\<RRRRMMDD>\` (overrides answer 1); subfolders inside a date folder allowed (e.g. spot); old tree moved to `output\2026\`, not in the Katalog sidebar. Ours: `<SPOT>_<shot>.mp4` in the date folder ([[output-folders-2027]]).
+- `_out` variants grouped (answer 2): names differing only by `_a`/`_b` or `_v001`/`_v002` = one shot (main file + "+N wariantow"); other endings (`_fixed`, `_pot_fix`) stay separate shots. Card rule: alternative `_out` = `<shot>_b.mov` / `<shot>_v002.mov`.
+- Tasks: "Kto wykonuje" is a name list (stored as login, names in config.json `osoby`: a.popyk Artem, p.radkevich Pavel, a.swierczewski Artur, p.klosowicz Piotr, a.smolinska Agnieszka, w.pawlowska Weronika); "W trakcie" on a Wszyscy task assigns the clicker. Tasks are in use now (Artur assigns, e.g. fish0080 → Pavel).
+- Writing a task JSON into `_zadania` on X: is blocked for Claude by the org X: policy: prepare it on D: (UTF-8, CRLF, indent 1) and give Artem a Copy-Item line.
+
+- Task paths (Artem 12-20): only the `_out` and the preview in `output\`; never genai takes, stills or the `.aep`.

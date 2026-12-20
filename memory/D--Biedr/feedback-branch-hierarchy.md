@@ -21,3 +21,5 @@ Structure since 2026-12-19 (Artem «прибираємо»): main session 2027 �
 **Why:** Artem works directly in each shot window («я конкретно в шоті працюю», 12-18). Long sessions, relays and cross-session wake-ups were the main cost (12-19), and the spot sessions mostly relayed things.
 
 **How to apply:** follow `branch_comm_rules.md`; don't restate its content here. Related: [[feedback-ae-slot-lock]], [[feedback-watch-process-optimize]], [[pipeline-scripts]].
+
+**Scope split (Artem 2026-12-20):** 2027 controls the post-production of our spots (shot corrections, branches, `_out`, previews, edits, pipeline rules). Weekly offers (ORKA Katalog offer tags, wizki, price tags) are owned by the branch «Weekly offers 2027 · control via ORKA Katalog» (`local_408e24c1…`); 2027 does not steer it, only prepares Katalog files for Artem to copy when it asks.

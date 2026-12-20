@@ -79,4 +79,18 @@
 - [Premiere Pro MCP](reference_premiere_mcp.md) — premiere-pro-mcp 1.32.0 через CEP-панель, сервер premiere-pro; перший виклик verify_premiere_connection
 - [Biedronka вдома: дзеркало OneDrive](reference_biedronka_onedrive_mirror.md) — без X:, спершу CLAUDE.md і _pipeline\STATUS.txt у дзеркалі
 - [Кеш і темп на D:](feedback_cache_temp_on_d.md) — усе тимчасове й службові папки інструментів на D:, не на C:; захищені — окремою папкою в корені D:
+<<<<<<< Updated upstream
 - [Premiere: найнижча вільна доріжка](feedback_premiere_lowest_free_track.md) — нові кліпи й варіанти одразу над футажем, не на Video 7–9
+=======
+- [JTI 03 Talent Marketplace](jti03-project.md) — E:\JTI_03, збірка скриптами з _build; JTI 02 читається лише через _noFX-копію (перенесено з D---SCRIPTS- 2026-12-20)
+- [Рецепти моушену JTI (з JTI 02)](jti-motion-recipes.md) — elastic-попи, пульс, орбіти, лінії що розсипаються, gooey; хелпери в _build\lib.jsx
+- [JTI03: папка фіналів і правила рендеру](jti03-final-folder-and-render-rules.md) — `_out\final`, версія з субтитрами як у тизері, один шматок на папку
+- [JTI03: редакторські скорочення — спершу питати](jti03-editorial-cuts-ask-first.md) — не різати цитати самому; запропонувати речення з таймінгами
+- [Лого «Бродяги»: STING_3D](logo-brod-sting-3d.md) — E:\logo_brod, будова компа; друга комета вогняна, seed 7313
+- [Magnific: спершу уточнити акаунт](magnific-confirm-account-before-generation.md) — перед генерацією/апскейлом спитати акаунт (27.11 помилка ≈100 тис. кредитів); Biedronka тепер на Flow
+- [Magnific: генерую в Space, результат дивиться користувач](magnific-user-views-results.md) — генератор+List у ноді, без creations_read, без кредитів
+- [Рендер: чергу ставлю я, Render тисне користувач](render-queue-user-presses-render.md) — загальне правило; Syrenka credits і JTI 03 деталі; Biedronka — D---SCRIPTS-\biedronka-render-rules.md
+- [MCP: працюємо лише на _wip](mcp-work-on-wip-copy.md) — процес vNN + _wip (Syrenka credits); не для Biedronka
+- [AP у назвах файлів Артема](feedback_ap_in_artem_file_names.md) — свої робочі файли (Flow .ofl, борди) з префіксом AP_; офери: окремий AP_OFERTY_W<NN>.ofl на тиждень (остаточно 20.12)
+- [Сесія пайплайну (Fable): роль і нотатки](reference_pipeline_session_role.md) — постійна роль оптимізації процесів; її нотатки лежать у пам'яті D--Biedr
+>>>>>>> Stashed changes

@@ -1,15 +1,16 @@
 ---
 name: biedronka-spot-assembly-skill
-description: "Де лежить скіл складання спотів Biedronka і що в ньому (references), пам'ять-джерело, стан на 2026-10-01"
+description: "Where the Biedronka 2026 price-spot knowledge lives: skill biedronka-spot-assembly (read references/pipeline-rules.md first), glossary of terms, CNC sheet id; which memories are left"
 metadata:
-  node_type: memory
   type: reference
-  originSessionId: 8b735979-9994-46a1-a6e0-bebb634e71eb
-  modified: 2026-10-01T14:46:01.277Z
 ---
 
-Скіл `biedronka-spot-assembly` у `D:\_SCRIPTS_\.claude\skills\biedronka-spot-assembly\`: `SKILL.md` (ролі, золоті правила, схема оформлення, нестандартні випадки, таблиця references) + `references/`: `sheet`, `reg`, `fresh`, `swiezaki`, `festiwale`, `bumper`, `stickers` (в т.ч. святковий значок/DN як ОПЦІЯ), `ae-mcp`, `replace-cenowka` (заміна цінівки, варіант «цілим компом», звірка 1:1), `carry-over` (перенос візок, `_shotcode`, W/T), `wizki-photoshop` (client\_WIZKI, скрипт маски), `render-prep` (DPX, finals) + `scripts/compare_frames.ps1` (піксельна звірка кадрів). Загальні правила також у `D:\Claude\CLAUDE.md` (діє лише в сесіях, відкритих у `D:\Claude`).
+Скіл `biedronka-spot-assembly` у `D:\_SCRIPTS_\.claude\skills\biedronka-spot-assembly\` (консолідовано 2026-12-20): `SKILL.md` (ролі, золоті правила, схема REG, таблиця файлів) + `references/`: **`pipeline-rules`** (єдиний чекліст і зведення, читати першим; там і поточні шаблони за станом диска), `sheet`, `reg`, `fresh`, `swiezaki`, `festiwale`, `bumper`, `stickers`, `replace-cenowka`, `carry-over`, `wizki-photoshop`, `render-prep`, `ae-mcp` + `scripts/compare_frames.ps1`.
 
-Пам'яті-джерела: [[biedronka-spot-assembly-pipeline]], [[biedronka-cnc-sheet-and-shows]], [[biedronka-wizki-rules]], [[biedronka-carry-over-wizki]], [[biedronka-stage3-checks]], [[biedronka-backgrounds-by-product]], [[biedronka-jpg-comparison-for-whole-comp-offers]], [[biedronka-dont-edit-rendered-spots]], [[x-drive-careful]], [[render-queue-user-presses-render]], [[work-in-real-project-with-backup]], [[biedronka-session-state-2026-10-01]].
+**Терміни** (оферта, цінівка / price card, «wizka» = фото пачки проти борду, plansza, W/T, A/B/C, KA, MD, blat…): глосарій `D:\Claude\Orka\biedronka-glossary.md`. Не перевизначати в пам'яті.
 
-**How to apply:** у задачах зі складання/правки спотів спершу підключай скіл; якщо користувач поправляє правило — оновлюй `SKILL.md`/потрібний `references/*.md` і відповідну пам'ять.
+Таблиця CNC 2026: Google Sheets id `14sx3NGmiSQVzUtOWI2aBmjG_xbHPhfWlQWPSDVFwvw4`, читати лише Sheets-конектором (`references/sheet.md`). Вкладки `CNC T<NN> oferty` → борди (dmp), `CNC T<NN> TVC` → споти (compo).
+
+Пам'ять Biedronka після консолідації: [[biedronka-wizki-rules]] (перенос бордів), [[work-in-real-project-with-backup]], [[biedronka-dont-edit-rendered-spots]], [[biedronka-offer-checklist-feedback]], [[biedronka-render-rules]], [[biedronka-crossed-out-offer-ignore-old-files]]. Звіт і таблиця відповідностей старих файлів: `D:\Biedr\_tmp\scripts_docs_review_20261220.md`; бекап `D:\Biedr\_backup\scripts_docs_20261220\`.
+
+**How to apply:** у задачах складання/правки спотів, бордів і цінівок спершу скіл; нове правило від користувача записувати в профільний `references/*.md` (і в `pipeline-rules.md`, якщо воно на кожен раз), у пам'ять лише «чому» й коли це не очевидно з скілу. Скіл веде й інша сесія: перед правкою перечитувати з диска.

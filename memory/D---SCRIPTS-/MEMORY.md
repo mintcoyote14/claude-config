@@ -1,46 +1,16 @@
 - [Нові скрипти — в D:\_SCRIPTS_, без інструкцій](new-scripts-go-to-scripts-folder.md) — куди класти файл і чого не писати у відповіді
 - [Слот разових задач !TASK.jsx](task-slot-workflow.md) — архів перед перезаписом, лише блок task(), UTF-8 BOM
-- [Інтерфейс скриптів — англійською](english-ui-in-scripts.md) — усі user-facing рядки EN, коментарі можна українською
-- [Скрипти Biedronka — в іншій сесії](biedronka-scripts-other-session.md) — файли можуть змінюватися без мене, перечитувати з диска
-- [Візки з таблиці CNC 2026](biedronka-wizki-rules.md) — що переносимо скриптом, а що руками; частина A/B з колонки A
-- [Стан і домовленості на 01.10.2026](biedronka-session-state-2026-10-01.md) — що зроблено по W41, як працюємо, відкриті питання, що далі
+- [Інтерфейс скриптів — англійською](english-ui-in-scripts.md) — усі user-facing рядки й коментарі EN
 - [D:\Claude це git-репо з памʼяттю, скілами, CLAUDE.md](claude-config-repo.md) — глобальний CLAUDE.md імпортує його; правити загальне там
 - [Диск X: максимально обережно](x-drive-careful.md) — сервер компанії: не видаляти/не псувати, резерв, MD5, без масових операцій
-- [Не правити відрендерені споти наосліп](biedronka-dont-edit-rendered-spots.md) — нове правило до майбутніх; поправки лише коли видно, що правиш
-- [Етап 3 після монтажу (B-споти)](biedronka-stage3-checks.md) — маркери переходів = старт оферти; DN-значок на 3-й оферті
-- [Фони за типом продукту](biedronka-backgrounds-by-product.md) — миючі засоби/порошки = EDEN, не CHEMIA; решта відповідностей
-- [Звірка оферт колег із JPG агенції](biedronka-jpg-comparison-for-whole-comp-offers.md) — цінівка цілим компом: JPG першим шаром 50% + guide або наша схема
-- [Перенос візок в новий тиждень (як DMP)](biedronka-carry-over-wizki.md) — A/B сам, C питати, пошук у Plansze_Do_Spotu; лише за командою
-- [Робота в compo\_ai_progress, затверджене в compo](work-in-real-project-with-backup.md) — у compo лише проєкти споту; резерв у `_ai_progress\_backup`; пісочниця лише для читання
-- [MCP: працюємо лише на _wip](mcp-work-on-wip-copy.md) — інший процес (проєкти з vNN і _wip, напр. credits); для спотів Biedronka діє `compo\_ai_progress` та дозвіл правити в compo
-- [Таблиця CNC: oferty vs TVC, REG/FRESH/GANG](biedronka-cnc-sheet-and-shows.md) — як читати таблицю, де шаблони, назви спотів
-- [Скіл складання спотів Biedronka](biedronka-spot-assembly-skill.md) — `D:\_SCRIPTS_\.claude\skills\biedronka-spot-assembly\`: REG/FRESH/Świeżaki/фестивалі/бампери
-- [Складання REG-спота через AE MCP](biedronka-spot-assembly-pipeline.md) — кроки пайплайну Oferta N (у процесі)
 - [Звертатися на «ти»](address-user-informal.md) — українською, неформально
-- [Рендер: чергу ставлю я, Render тисне користувач](render-queue-user-presses-render.md) — без render.start, щоб було видно превʼю/пасок; явна тривалість, перевірка шляхів
-- [FRESH: лада-beautyshot, маркер, люди](biedronka-fresh-rules-2026-10-01.md) — перед ладою beautyshot ~2,36 с; маркер на коротких переходах; без коротких рукавів/шортів
-- [Бампери W41](biedronka-bumpers-w41.md) — 4 бампери зібрано в _ai_progress; регуляр→регуляр, фреш→фреш; рендер-шлях питати
-- [Перевірка тексту легалу](biedronka-legal-text-check.md) — синтаксис і дати в кожній оферті; правка через convert to text + paste_range
-- [Świeżaki W41B_1](biedronka-swiezaki-b1-w41.md) — Winogrona+Cytryny зібрано, тема Polish_Orchards; чекає монтажу
-- [Спершу звірити візку в Plansze_Do_Spotu](biedronka-wizki-check-before-transfer.md) — уваги з іншого шоу: шукати, чи вже була; Mleko не правило
-- [Назви папок латиницею](biedronka-folder-names-latin.md) — без польських знаків; візки з лінка в client\ШОУ\дата_WIZKI\Назва
+- [Скіл складання спотів Biedronka + глосарій](biedronka-spot-assembly-skill.md) — скіл, `references/pipeline-rules.md` першим, глосарій `D:\Claude\Orka\biedronka-glossary.md`, id таблиці CNC
+- [Перенос бордів (dmp, «wizki») у новий тиждень](biedronka-wizki-rules.md) — лише за командою; A/B з блоку цільового тижня, C питати, спершу Plansze_Do_Spotu, стіл старих бордів
+- [Робота в compo\_ai_progress, затверджене в compo](work-in-real-project-with-backup.md) — у compo лише проєкти споту; резерв у `_ai_progress\_backup`; пісочниця лише для читання
+- [Не правити відрендерені споти наосліп](biedronka-dont-edit-rendered-spots.md) — нове правило до майбутніх; поправки лише коли видно, що правиш
+- [Чекліст оферти перед звітом](biedronka-offer-checklist-feedback.md) — pipeline-rules §1; прев'ю 50% через property.set, стікери зсув, data/legal нові, Cenowka N, фони, люди
+- [Рендер Biedronka](biedronka-render-rules.md) — черга, слова «випусти»/«надпиши», Work Area Only, бампер 144 кадри, завжди шлях до кадрів
+- [Викреслена оферта: старі файли не видаляти](biedronka-crossed-out-offer-ignore-old-files.md) — «забирай» = пропустити, а не видалити зроблене
 - [Обмін скриптами Photoshop через OneDrive](photoshop-scripts-exchange-folder.md) — `<OneDrive>\_scripts_\photoshop` + `D:\Claude\sync-ps-scripts.ps1`, як перенести Actions
 - [Папка обміну OneDrive\Sync](onedrive-sync-folder.md) — місце для файлів між домашнім і робочим компом, яких немає в git
-- [JTI 03 Talent Marketplace](jti03-project.md) — E:\JTI_03, збірка скриптами з _build; JTI 02 читається лише через _noFX-копію
-- [Рецепти моушену JTI (з JTI 02)](jti-motion-recipes.md) — elastic-попи, пульс, орбіти, лінії що розсипаються, gooey; хелпери в _build\lib.jsx
-- [Лого «Бродяги»: STING_3D](logo-brod-sting-3d.md) — E:\logo_brod, будова компа; друга комета вогняна, seed 7313, затримка 0,15 с (зроблено 09.10)
-- [Планші: звіряти висоту блатів](biedronka-plansza-blat-height-check.md) — старі планші на нижчих столах; перевіряти кожну; template `Template_PRODUCTS_v03_AE2026`, тла `BEAUTYSHOT_TLA\KREACJA`
-- [Викреслена оферта: старі файли не видаляти](biedronka-crossed-out-offer-ignore-old-files.md) — «забирай» = пропустити, а не видалити зроблене
-- [Різні люди в оферт одного споту](biedronka-different-people-per-offer.md) — людина не повторюється; фон-комп дублювати й міняти кліп
-- [Дані Claude на D: (домашній ПК)](claude-data-on-d.md) — `C:\Users\tequi\.claude` = junction на `D:\ClaudeHome\.claude`; робочий ПК не переносимо
-- [JTI03: папка фіналів і правила рендеру](jti03-final-folder-and-render-rules.md) — `_out\final`, версія з субтитрами як у тизері, один шматок на папку (нумерація кадрів)
-- [Magnific: спершу уточнити акаунт](magnific-confirm-account-before-generation.md) — перед генерацією/апскейлом спитати акаунт; не мовчки міняти конектор (27.11 помилка на ≈100 тис. кредитів)
-- [JTI03: редакторські скорочення — спершу питати](jti03-editorial-cuts-ask-first.md) — не різати цитати самому; запропонувати речення з таймінгами; техн. нотатки про TZ/ripple
-- [Помилки збірки 27.10: PREVIEW 50% і стікери](biedronka-spot-assembly-mistakes-2026-10-27.md) — Opacity через property.set; стікер зсувати, не обрізати
-- [Чужі споти — за нашою інструкцією](biedronka-colleague-spots-follow-our-scheme.md) — правлячи спот колег, доводити оферту до нашої схеми + чекліст
-- [Перевіряти файли агенції](biedronka-check-agency-files.md) — розміри, краї альфи, зайві шари, fps, legal; агенція часто помиляється
-- [Зведення правил пайплайну Biedronka](biedronka-pipeline-rules-summary.md) — єдиний чекліст у skill references/pipeline-rules.md
 - [Жодної російської мови](no-russian-language.md) — категорично, ніколи, за жодних обставин; записано й у CLAUDE.md
-- [Нові шаблони 11.2026 (v11 - demo, Fresh v13 - beta)](biedronka-new-templates-2026-11.md) — Cenowka N комп-и, бампер без порожнього кадру; що ще перевірити
-- [Лінк на фрейми після рендеру](biedronka-render-link-always.md) — завжди давати повний шлях до папки з кадрами
-- [Magnific: генерую в Space, результат дивиться користувач](magnific-user-views-results.md) — генератор+List у ноді, без creations_read, без кредитів; зведено в skill magnific-spaces

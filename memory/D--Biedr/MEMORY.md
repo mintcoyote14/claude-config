@@ -36,14 +36,14 @@
 - [Frames first](workflow-frames-first-2027.md) — product/aisle approved on stills; actors straight to video
 - [Delivery rules](delivery-rules-2027-shot-spot.md) — source in PRODUCTION, ProRes to _out\SHOT_SPOT; Artem approves, no waiting for client OK
 - [fish0060 = _out fish0070](fish0060-breakdown-vs-out-name.md) — render krewetki _out as fish0070.mov
-- [Output folders](output-folders-2027.md) — previews to output\_WIECEJ|_MOJA_MA\<SPOT>\<today>, 15 Mbps
+- [Output folders](output-folders-2027.md) — previews to output\WIECEJ|MOJA_MA\<today>\<SPOT>_<shot>.mp4 (Artur 12-20, no spot folders), 15 Mbps
 - [Render words](feedback-vypusty-render.md) — «випусти» = render to a new file, «надпиши» = overwrite; _out always overwritten
 - [One version per spot](feedback-one-version-per-spot.md) — fixes overwrite the same .aep/render
-- [Keep the render queue](feedback-keep-render-queue.md) — never clear the queue; no backup when told to overwrite
+- [Keep the render queue](feedback-keep-render-queue.md) — never clear the queue, except broken items (output folder gone); no backup when told to overwrite
 - [_out timecodes](feedback-out-timecodes.md) — comp start TC = plate TC; ffprobe TC + frames after every _out
 - [Edit timecodes](feedback-edit-timecodes.md) — seams and tech frames only outside EDIT IN-5..OUT+5
 - [Watch offline edits](feedback-watch-offline-edits.md) — edit_watch.py every morning and before every _out
-- [Pipeline scripts](pipeline-scripts.md) — take_in, import_take.jsx, release, shot_index, edit_watch
+- [Pipeline scripts](pipeline-scripts.md) — take_in, import_take.jsx, release, shot_index, edit_watch, x_block (X: blocks for Artem), new_shot
 - [Per-shot AE projects](feedback-per-shot-ae-projects.md) — <shot>_AP_v001.aep in the shot's compo; files per shot
 - [AE slot = lock file](feedback-ae-slot-lock.md) — self-service ae_slot.txt; leave the project open
 - [AE takes on command](feedback-ae-takes-only-on-command.md) — takes into AE only when he says
@@ -61,7 +61,7 @@
 - [AE MCP fork](ae-mcp-fork-dirty-patch.md) — patched fork; resident agent = no focus steal; re-patch / re-install on upgrade
 - [AE MCP Status panel](ae-mcp-status-panel.md) — status panel, guard, AE queue hook
 - [Session structure](feedback-branch-hierarchy.md) — 2027 starts one shot session per task; branch_comm_rules.md
-- [Propose optimizations](feedback-watch-process-optimize.md) — log frictions in optimization_log.md
+- [Propose optimizations](feedback-watch-process-optimize.md) — Fable pipeline-review session watches + optimizes all his work; one morning check a day (cron, re-create if lost); PCs never sleep
 - [One shot at a time](feedback-one-shot-at-a-time.md) — finish a shot's passes before the next one
 - [Queue new tasks](feedback-task-queue.md) — new task mid-work goes in the queue; deliver it unasked
 - [KROPKA = ORKA Katalog](orka-katalog-naming.md) — Artur's Katalog v07, katalog_read.py; never write its csv
@@ -78,3 +78,11 @@
 - [Role cards](role-cards-2027.md) — since 12-19 shot briefs from D:\Biedr\_tools\cards\shot_brief.md; Artem's 8 decisions (4K finalize everywhere, previews 1920x1080, wait+ask on others' AE projects, notes in _tools\notes)
 - [Seedance: no conflicting refs](feedback-seedance-no-conflicting-refs.md) — one object = one ref; stills with other labels cause morphing
 - [Seedance add-person reframes](seedance-add-person-reframes.md) — A032C004 left take moved the man, x1.23, used full frame
+- [Stutter = conform first](feedback-stutter-conform-first.md) — «błąd płynności» shots: 25 fps 1:1 plate conform before other fixes
+- [Magnific connector: account-wide](feedback-magnific-connector-stays-on.md) — he turns it on at home; off at work only on his word
+- [Find shots in the edit](feedback-find-shots-in-edit.md) — unknown shot: edit mp4 contact sheet (burned-in clip/TC) or Artur's Katalog; spot labels can be wrong
+- [D: cleanup after X: copy](feedback-d-cleanup-after-x-copy.md) — branches delete own D: copies once on X: with MD5 match; keep backups/snippet refs
+- [Weekly offers 2027](weekly-offers-2027-branches.md) — offers branch + week branches W01…; not via 2027; output vfx\shots\2027; Fable optimizes
+- [Flow batch](feedback-snippet-batch-one.md) — stills batchCount 3, video drafts 1; never raise video on my own
+- [New pipeline pieces → Fable](feedback-pipeline-pieces-to-fable.md) — when we form a new workflow/tool/rule set, tell Fable (local_1abb35f2…) with source paths
+- [Weekly offers 2027 = new pipeline](weekly-offers-2027-new-pipeline.md) — new project on Artur's Katalog: generated shots with price cards, not the live-action shot pipeline; 2026 skill = technique only

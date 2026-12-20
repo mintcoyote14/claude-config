@@ -140,6 +140,7 @@ Project `X:\BiedronkaMojaMaWiecej2027_233050`, stillomatics/edits in `X:\Biedron
 | `vfx\assets\_on_set\AKTORZY\<Name Surname>\` | Rights-purchased actors' photos (Artur copies them, 2026-12-07; folder names with spaces, e.g. `Grzegorz Kasprzyk`) | **Faces for actor swaps** — names as in the breakdown AKTORZY column |
 | `vfx\shots\2027\<KAMPANIA>\<KATEGORIA>\<MM_MIESIAC>\genai\` | Picked generations named by ORKA Katalog (`WIECEJ_DAIRY_STYCZEN_MLEKO_V01.png`); Artur's program `X:\BiedronkaMojaMaWiecej2027_233050\ORKA_Katalog.lnk` | Approved/picked stills of the campaign; Artur's SER_V01–V23 in DAIRY are his |
 | AITest spot folders, e.g. `X:\BiedronkaAITest_231450\vfx\shots\RYBY\source\WIECEJ_FISH_v007_reduce\(Footage)\IMAGES…`, `…\Wiecej Dairy\genai\20261123\`; renders `X:\BiedronkaAITest_231450\output\<YYYYMMDD>\` | Stillomatic frames of each 30" spot (locations, cast, current packshots and price-card slots) | WIECEJ location consistency: packshot backgrounds come from these |
+| `X:\BiedronkaPricesOnGoing2026_231510\client\` and `X:\BiedronkaPricesOnGoing2026_231510\vfx\shots\2026\NISKIE CENY\` (other project, read only) | 2026 agency wizki and cenówki (`client\<SECTION>\<date>_WIZKI\`, `_CENOWKI\`); NISKIE CENY offer shots of 2026 searchable by product name | **Wizki / pack refs for 2027 weekly offers** (Artem 12-20) |
 
 ## Still missing (asked, not yet supplied)
 - Torba AP 01: skyr pack (scene 7), checkout/receipt (10).
