@@ -5,7 +5,7 @@ metadata:
   node_type: memory
   type: project
   originSessionId: 281e2937-24c9-4d95-b814-02ef663630db
-  modified: 2026-12-19T11:44:29.079Z
+  modified: 2026-12-19T19:39:18.461Z
 ---
 
 **Фриланс Артема (Coyote Media), до Orka Film не відноситься:** не застосовувати правила Biedronka/Orka, X:, скіли й борди Orka; рахунки йдуть від Артема особисто.
@@ -47,5 +47,15 @@ metadata:
 **18.12 пізно, v012 (`event_v012.prproj` + `event_ae_v006.aep`; v011/ae_v005 лишились, копія `proj\_backup\event_v011_final_20261218.prproj`):** паузи-діри (без розтягування футажів): після качки +2 с від 4,48; після Вершини +1,52 (відео від 48,12 ориг., звук від 46,60); перед лісом +3 с від 64,40 (дудка); після «sunset» +1,52. Таймлайн 2:08. Музика: на качці лише вода, входить на MESSAGES (12,2), стишується в паузу перед лісом. AE v006: `STRIKES_POLY` (поліекран 2,48 с, V5 84,04), `FLYOUT_DJI0061` (виліт із зали з блюром), ARCHIVE_GRID ретро (Film Look+Vignette увімкнено, `ADJ Old TV`, `SCANLINES`). SFX дудки/сирени/вибухів/вогню згенеровані в ElevenLabs (`audio\SFX\gen_20261218`): Artlist без SFX-підписки, Epidemic API-ключ (developer portal) дав 401, MCP Epidemic потребує окремий ключ з Account → API keys.
 
 **19.12:** footage moved to `D:\EVENT\footage` (E: copy deleted except 15 files locked by AE); all prproj v001–v013 and aep v001–v006 point to D:, originals of the project files in `proj\_backup\before_relinkD_20261219`. Pauses rolled back in `event_v013` (2:01, duck SH01 trimmed to 0–4.48, ES flute disabled); `event_v012` keeps the version with pauses.
+
+**Script source:** Google Sheet `1QP7mheHNuPoWyfyQS6e6erhUzNZAQBGmCOOu1B_17Bk`, tab V2. Voice text = column E «Текст UPDATE» (highlighted in green; the unlabelled column F is the older version that was voiced in v005). On-screen text = column H (EN). VO lines_v007 (19.12): new L01b/L01c/L07/L09 (George JBFqnCBsd6RMkjVDRZzb, multilingual_v2, stab 0.5, style 0.15, speed 1.0); other lines copied from v005. Not yet in the edit.
+
+**19.12 evening:** `event_v014.prproj` = new VO v007 placed. Edits: +1.2 s before the messages (black hole 12.4–13.6), the C7302/C7283 tail of block 8 removed (−3.08 s), block markers moved; length 2:00.32. Logo intro: `event_ae_logo_v001.aep` / comp `__MASTER/FILOSOFIA_LOGO_INTRO`. Shapes come from `gfx\LOGOS\filosofia\*.svg` (FILOSOFIA + dot, no tag). Reference: D:\DOWNLOADS\ScreenRecording_12-19-2026 17-43-26_1.mp4 (orange "event group" tag swings from the ring). In v014 it sits on V5 (AE_GFX_2) at 0–2.2 over the old Filosofia intro and covers it completely. The comp is opaque: BG goes dark→white→black like the old intro, FADE_TO_BLACK runs 1.2–1.6.
+
+**Duck, Vira's notes (19.12):**
+- Opening: the duck swims sideways across the lake so it is recognisable (beak and tail visible). Keep the light blinding the frame, and shorten the current shot by 1 s.
+- Ending: match cut from C7347 (inflatable ducks in the pool, the shot before SH02). The glass duck takes the same spot, then turns and swims into the sunset.
+- Stills are in `gfx\GEN\duck_vira_20261219` and on the board.
+- Magnific Coyote is now Premium: 20,000 credits, an image costs 135, Seedance 2.5 1080p costs about 790 per second.
 
 **Colour, AE vs Premiere:** drone DJI = Rec.2100 HLG, Sony C7xxx = S-Log3/S-Gamut3.Cine (Premiere auto-detects both). The sequence is Rec.709 with Auto Tone Map ON (highlights roll off to about 207). AE (Adobe CM, Rec.709 G2.4) does no such tone mapping, so highlights clip. Toggling compensateForSceneReferredProfiles makes no difference, and per-footage colour interpretation is not scriptable. Workaround in ae_v006: `LEVELS match PR` effect on the hook layers and FLYOUT_DJI0061 (drone 20/255/1.18/9/205, Sony 18/255/1.16/23/210), calibrated against Premiere frames.

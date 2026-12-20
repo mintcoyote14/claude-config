@@ -49,6 +49,7 @@
 - [AE: папка __MASTER](feedback_ae_master_folder_name.md) — головні томи в `__MASTER` (два підкреслення), щоб була вгорі
 - [Розмір упаковки дуже важливий](feedback_pack_size_matters.md) — Biedronka-пакшоти: продукт у правильному масштабі до руки, 1 кг має виглядати як 1 кг; пачка ніколи не виходить за кадр і safe zones
 - [Python на робочому ПК](reference_python_work_pc.md) — Python312 per-user + pillow/numpy; кликати повним шляхом
+- [Magnific: результати в списках](feedback_magnific_results_in_lists.md) — генератори підключати до List перед запуском, підписувати варіанти
 - [Відступи під винесені варіанти](feedback_board_spacing_for_picks.md) — генератори рядками з кроком 1000, List праворуч, далі вільно
 - [Więcej Dairy: поправки стіломатіку](project_wiecej_dairy_stilomatic_fixes.md) — лише стілки, борд Pavel_R a312b4f4, блоки KITCHEN / DAD-FRIDGE-STORE
 - [Старий PICK видаляти з борду](feedback_delete_superseded_pick_on_board.md) — після виносу нового шоту стару creation-ноду прибирати, список лишається
@@ -62,6 +63,7 @@
 - [Garage spot-sharing app](garage-sharing-app.md) — E:\garage\app, PWA for 29a neighbours; layout 54–105, lifts, demo vs Supabase
 - [Garaż: публікація лише після погодження](feedback_garage_publish.md) — на сайт, у живу базу й функцію тільки після «так» і перевірки
 - [Сайт Warsaw Cheerleaders](wawcheers-site.md) — `G:\WAWCHEERS\Claude`; спершу польські сторінки, тексти за SEO-скілами й переклад потім, дизайн звіряти з UI-скілами
+- [AE MCP: resident agent удома](ae-mcp-resident-agent.md) — agent 27.0 стоїть, перевірка `instances`/`agent.id`, оживлення через mcp_agent_start.jsx з D:\Temp
 - [AE Bridge: guard і save-as](ae-bridge-guard.md) — нова версія .aep блокує правки, потрібен користувач у панелі; масиви не склеювати в рядок у jsx
 - [JTI03: коментарі клієнта в брифі](jti03-brief-sheet-comments.md) — Sheets API їх не віддає, читати через Drive-експорт xlsx (threadedComments)
 - [Не чіпати чергу рендеру AE](feedback_keep_render_queue.md) — не видаляти й не чистити елементи render queue
@@ -77,3 +79,4 @@
 - [Premiere Pro MCP](reference_premiere_mcp.md) — premiere-pro-mcp 1.32.0 через CEP-панель, сервер premiere-pro; перший виклик verify_premiere_connection
 - [Biedronka вдома: дзеркало OneDrive](reference_biedronka_onedrive_mirror.md) — без X:, спершу CLAUDE.md і _pipeline\STATUS.txt у дзеркалі
 - [Кеш і темп на D:](feedback_cache_temp_on_d.md) — усе тимчасове й службові папки інструментів на D:, не на C:; захищені — окремою папкою в корені D:
+- [Premiere: найнижча вільна доріжка](feedback_premiere_lowest_free_track.md) — нові кліпи й варіанти одразу над футажем, не на Video 7–9
