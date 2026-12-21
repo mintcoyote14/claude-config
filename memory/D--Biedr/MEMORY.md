@@ -1,6 +1,6 @@
 - [Biedronka LAB stillomatic](biedronka-lab-stillomatic.md) — LAB/granola stillomatic (Nov 2026) paths
-- [Magnific board layout](magnific-board-layout-preference.md) — column per spot, List right, 3 gens, no cost talk
-- [Magnific boards AP NN](magnific-boards-ap-numbering.md) — new Magnific boards named AP 01, AP 02…
+- [Magnific board layout](magnific-board-layout-preference.md) — column per spot, List right, 3 gens, no cost talk; refs + result wired on the board
+- [Magnific boards AP NN](magnific-boards-ap-numbering.md) — boards named "AP NN <shot codes>" (AP 03 froz0090)
 - [Magnific: run on command](feedback-magnific-run-on-command.md) — build nodes freely; spaces_run only on his command per node
 - [Orkan-x Flow app](orkan-flow-app.md) — 0.1.23, conforming OFF, doc AP_003.ofl
 - [Flow tools on D:](flow-tools-on-d.md) — board, snippets, shot records only in D:\Biedr\_tools
@@ -19,25 +19,27 @@
 - [Stills: Nano Banana](feedback-stills-model-nano-banana.md) — Nano Banana default; GPT Image only on his request
 - [Colour: Artem grades in AE](feedback-colour-in-ae-artem.md) — no colour fx in his comps; stop magenta in prompts
 - [Packshot rules 2027](packshot-rules-2027.md) — Darya designs packshots, we animate; older packshot rules
+- [Packshots from film footage](packshots-from-film-footage.md) — Piotr 12-21: footage first, photos only colour-matched; no time for grading
 - [Sheets: hand on white](feedback-sheet-hand-panel.md) — every product sheet has a hand holding the product on white
 - [No food styling ref](feedback-no-foodstyling-ref.md) — no FOODSTYLING_TROUT ref in piekarnik stills
 - [Label fix = 1:1 crop](feedback-label-fix-1to1-crop.md) — garbled label: Castorama 1:1 crop fix on that label only
 - [Packs: change only listed](feedback-packs-labels-change-only-listed.md) — change only what the breakdown names
 - [Store photos = loose guide](feedback-store-photos-loose-guide.md) — look/filling only; shelves, light, grade from the plate
-- [SUPER CENA tags](price-tags-super-cena-2027.md) — readable close-up prices → SUPER CENA; scope and method
+- [SUPER CENA tags](price-tags-super-cena-2027.md) — readable close-up prices → SUPER CENA; look = Fussini clip (2026 MP4_KREACJA); scope and method
 - [Piotr review rules](review-rules-piotr-20261211.md) — 95 % vs grading source, readable labels, alternatives OK
-- [Actor refs: long sleeves](feedback-actor-refs-long-sleeves.md) — AKTORZY refs with covered arms or tight face crops
+- [Actor refs: long sleeves](feedback-actor-refs-long-sleeves.md) — swapped people always long sleeves (client 12-21); AKTORZY refs covered arms / face crops
 - [Wizki base](wizki-base-by-company.md) — PRODUKTY\WIZKI_PNG_PSD by company: first source for pack refs
 - [FISH wizki](fish-wizki-client-folder.md) — shrimp client\WIECEJ\WIZKI_FISH, salmon MARINERO; never delete a pasted ref
 - [Shoot catalog 11-29](shoot-20261129-reference-catalog.md) — 995 camera stills + CC examples
 - [On-set catalog 12-09](on-set-refs-catalog-20261209.md) — 1464 categorised on-set photos
 - [On-set photos](on-set-photos-2027.md) — vfx\assets\_on_set days + AKTORZY actor photos
 - [Biedronka 2027 production](biedronka-2027-production.md) — plan from Weronika's breakdown, Artem's shots only
+- [Production table](production-table-gsheet.md) — Google Sheet to read when he says «дивись в таблиці»
 - [Frames first](workflow-frames-first-2027.md) — product/aisle approved on stills; actors straight to video
 - [Delivery rules](delivery-rules-2027-shot-spot.md) — source in PRODUCTION, ProRes to _out\SHOT_SPOT; Artem approves, no waiting for client OK
 - [fish0060 = _out fish0070](fish0060-breakdown-vs-out-name.md) — render krewetki _out as fish0070.mov
 - [Output folders](output-folders-2027.md) — previews to output\WIECEJ|MOJA_MA\<today>\<SPOT>_<shot>.mp4 (Artur 12-20, no spot folders), 15 Mbps
-- [Render words](feedback-vypusty-render.md) — «випусти» = render to a new file, «надпиши» = overwrite; _out always overwritten
+- [Render words](feedback-vypusty-render.md) — _out always overwritten; shot previews NO versions: overwrite with _out, next day new date folder (12-21); «випусти»/«надпиши» only for other renders
 - [One version per spot](feedback-one-version-per-spot.md) — fixes overwrite the same .aep/render
 - [Keep the render queue](feedback-keep-render-queue.md) — never clear the queue, except broken items (output folder gone); no backup when told to overwrite
 - [_out timecodes](feedback-out-timecodes.md) — comp start TC = plate TC; ffprobe TC + frames after every _out
@@ -67,7 +69,7 @@
 - [KROPKA = ORKA Katalog](orka-katalog-naming.md) — Artur's Katalog v07, katalog_read.py; never write its csv
 - [KROPKA writes on command](feedback-kropka-write-on-command.md) — preview, discuss, write only after his OK
 - [OneDrive mirror](onedrive-mirror-pipeline.md) — push/pull only on his words; sync_protocol.md
-- [Drives X: / D:](feedback-drives-x-d.md) — D: free; X: edits on D:, deletes via his terminal; no extra X: folders
+- [Drives X: / D:](feedback-drives-x-d.md) — work ON X: (shot source\, source\ref\); no D: paths in Flow snippets (12-21); D: scratch only; no extra X: folders
 - [autoMode via clipboard](automode-rules-clipboard-method.md) — whole validated settings.json, he pastes it
 - [Claude org policy](claude-org-policy.md) — managed policy; check CHANGES.log mornings
 - [Chat style](feedback-chat-style.md) — «ти», English VFX terms, full paths, only what was done
@@ -94,3 +96,5 @@
 - [Price cards: AI legal](feedback-price-card-ai-legal.md) — AI_LEGAL.png as the next line under the card legal, in every price-card comp
 - [Price-card base = KAWA](price-card-base-kawa.md) — KAWA AE project = base; agency card PSD only (own versions were pre-prod); card_zones/still_crop/offer_check/x_block tools
 - [TV safe zones sacred](feedback-tv-safe-zones.md) — nothing crosses the inner safe frame; AI_LEGAL fixed at 960,540; card legal moves up from it
+- [Account switch back-sync](account-switch-back-sync.md) — other Claude account logs in _tools\account_switch.md BACK-SYNC; read it first on return
+- [Frames as in AE](feedback-frames-as-in-ae.md) — give frames as AE shows them (absolute TC frame count, 1392038), not plate indices

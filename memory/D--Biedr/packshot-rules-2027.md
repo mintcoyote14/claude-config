@@ -43,3 +43,5 @@ Also from Piotr's brief (2026-11-30): each of Artem/Pavel prepares 5 packshots p
 **How to apply:** build every packshot prompt around a person's action in an everyday scene, hero product, wide lens, spot-consistent location; in-store ones on a store background. Generation runs in Orkan-x Flow, see [[orkan-flow-app]]; general shot rules in [[biedronka-lab-stillomatic]].
 
 **Length update (Artem 2026-12-20):** a 2027 price-card shot is 4 seconds (100 frames at 25 fps), not 62 frames; see [[weekly-offers-2027-new-pipeline]].
+
+**Source update (Piotr 2026-12-21):** packshots come first from the film footage; photos only colour-matched to the grade. See [[packshots-from-film-footage]].

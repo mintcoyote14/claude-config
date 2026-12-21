@@ -1,6 +1,6 @@
 ---
 name: feedback-actor-refs-long-sleeves
-description: Actor ref photos from AKTORZY must have long sleeves / covered arms or be tight face crops; short sleeves bleed bare arms into the generation (Artem 12-19)
+description: Swapped people always wear LONG SLEEVES (client 12-21); actor refs from AKTORZY long-sleeve or tight face crops (Artem 12-19)
 metadata:
   node_type: memory
   type: feedback
@@ -13,3 +13,5 @@ When picking actor photos from `X:\BiedronkaMojaMaWiecej2027_233050\vfx\assets\_
 **Why:** Artem, 2026-12-19 (char0150, Magda Dabrowska's short-sleeve T-shirt refs): a short-sleeve ref bleeds bare arms into the generated person.
 
 **How to apply:** every actor swap. The rule is digest entry G6 in `D:\Biedr\_tools\branch_wakeup_digest.md`. Related: [[on-set-photos-2027]].
+
+**Client rule 2026-12-21** (Teams, Artem: «це записуємо в правило при виборі одягу»): «pamiętajcie przy wymianie osób, że muszą oni być ubrani w DŁUGIE RĘKAWY». Every swapped person wears long sleeves: choose a long-sleeve outfit, write «long sleeves» in the prompt, and reject takes with bare forearms. Card: `D:\Biedr\_tools\cards\shot_gen.md` (actor section).

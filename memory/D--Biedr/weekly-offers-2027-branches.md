@@ -16,3 +16,11 @@ New format 2027 (Artem 12-20): only graphics (price cards, stickers) carry over 
 
 **Why:** 2027 is busy with production spots; Artem wants a cheap, scripted weekly routine.
 **How to apply:** don't route offer details through 2027; start week branches from `cards\week_brief.md`; send optimization points to Fable. Related: [[orka-katalog-naming]], [[feedback-kropka-write-on-command]], [[feedback-watch-process-optimize]].
+
+**Update 2026-12-21 (Artem):**
+- «всі генерації йдуть окремими гілками»: every offer product's generation runs in its own branch (started by WO 2027 from `cards\price_card_shot.md`), never in WO 2027 itself.
+- Source of truth for offers = Artem's table «2027 offer streams» (tabs `WIĘCEJ T1 oferty`, `MOJA MA T1 oferty`; see [[production-table-gsheet]]): product, card text, mechanism, legal, sticker, wizka link, deadline.
+- «оновляєш завдання в каталогу»: each product gets an ORKA Katalog task (`KATALOG\_zadania\<id>.json`, CRLF, indent 1, UTF-8), drafted in `D:\Biedr\_tools\offers\katalog_tasks\` and copied by Artem's `x_block.py` block; updated as the work moves (status, sciezki, wynik). x_block can't overwrite `_zadania` yet (only new files).
+- «стілки планші кидай в окремий бок розгортки … відповідно до таблиці»: plansza records sit on board 8766 in a sidebar section per table tab, e.g. spot `WIĘCEJ T1 OFERTY` (record id `WIZKI_<PRODUCT>`, kind offer, so tools still treat it as an offer). Pre-production tests KAWA/MAKA/OLEJ stay in spot `WIZKI`.
+- Home or store (Weronika 12-21): the client's number next to each product in tab `<KAMP> T1` (e.g. «pomidor (6)») = the category's VO line (tab `SKRYPTY MOJA MA_WIĘCEJ`); the scene under that line in the accepted edit gives home vs store and the location. WIĘCEJ F&V: lines 1-5 home, 6 store aisle.
+- «ці інструкції мають бути перевірені гілками з таблиці перед створенням планш»: every plansza branch checks the table (offer row + number → location + UWAGI FOTO) BEFORE the first snippet; section «BEFORE ANY PLANSZA» in `cards\price_card_shot.md`.

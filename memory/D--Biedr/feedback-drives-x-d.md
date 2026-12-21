@@ -22,3 +22,13 @@ metadata:
 **Why:** X: is the company server and project roots must stay tidy; D: is his local working drive, and asking about it only slows him down.
 
 **How to apply:** pick the drive by the rules above before every write; changes to settings go via [[automode-rules-clipboard-method]].
+
+**2026-12-21, Artem again** («знову ж - не тримати файли на Д - працювати на Х»; «не робити лінки на рефи з Д у флоу»): branches still staged sources and refs in `D:\Biedr\_tmp\<shot>\` and pointed Flow snippets at them, about 1 GB. Rule now:
+- Every snippet path (ref, source video, guide frame) must be on X:, in the shot's `source\` or `source\ref\`.
+- D: only for scratch (contact sheets, checks, scripts), deleted at DONE.
+- If X: is blocked: one x_block for all files, verify, delete the D: copies, then write the snippet with X: paths.
+- Card: `cards\shot_tech.md`, X: section.
+- One-off move of the old D: refs: `x_blocks\refs_to_x_20261221.ps1`, plan in `D:\Biedr\_tmp\refs_to_x\`.
+- Clarified the same day:
+  - «можна працювати з Д і вкидати туди файли тимчасові, але потім скидувати на Х і перелінковувати»: temp work on D: is OK, then copy to X: and relink snippets, Flow doc nodes and .aep.
+  - «на Д зберігається наші файли і те, що не треба буде, якщо колеги захочуть підняти проект чи офл»: the test is whether a colleague opening our .aep / .ofl would need the file. If yes, it goes on X:.

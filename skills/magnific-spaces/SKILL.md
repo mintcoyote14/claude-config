@@ -126,6 +126,7 @@ Rules the user has given for this workflow; they override the generic habits abo
 - **No credit reports.** Do not mention what a run costs.
 - **Node and board names in English** (Polish only when the name is literally Polish: a brand, text on the pack). Rename a `List` right away after what it holds (`Bauble text 2 lines · list`), never leave `List #N`.
 - **Leave room around the generators**: generator, its List to the right, and free space further right for the variants the user pulls out of the list.
+- **Every generation is on a board with its refs and its result (Artem 2026-12-21, froz0090: «складай борд так щоб я бачив рефки і результат»).** Each run, video modify included, lives in the shot's board (`AP NN <shot codes>`, in the job's project): the source `creation` node and every ref node wired into the generator node, and the result visible on that generator (or its List). If a run was started outside the board (MCP `video_modify`, `images_generate`), put it on the board right after it completes with `spaces_add_creations` + `asGenerator: true` (it brings its inputs, wired), delete any loose duplicates of the same inputs, name the nodes (`<gen name> (model res)`, `<file> (src)`, `<file> (wizka)`), `spaces_arrange_nodes`, and give the board link. Never leave a result only in the library.
 
 ## Reading someone else's board
 

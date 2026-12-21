@@ -32,3 +32,5 @@ Artwork: `X:\BiedronkaMojaMaWiecej2027_233050\client\MOJA_MA\20261210\SUPER_CENA
   5. In AE: the take under a luma matte from the same mask; wrong cards are dropped via homography tracking.
 - Prompting the colour or lettering alone was unstable (v2–v6).
 - Use it for groc0140, groc0150 and the HOME CARE tags.
+
+**THE look reference (Artem, again 2026-12-21: «тут приклад як мають виглядати ці цінники», about the yellow SUPER CENA tags on the shelf rails):** `X:\BiedronkaPricesOnGoing2026_231510\vfx\assets\BEAUTYSHOT_PRODUKT\MP4_KREACJA\4_B001C040_251019_ROKM_Fussini.mp4`. Every SUPER CENA rail tag (Seedance logo pass, AE corner pins, approval stills) must look like that clip: small cards in slim dark holders flush in the rail, about 3x smaller than ordinary price tags, one per 2-3 packs, plain rail between them. Give it to every branch that does tags, and check takes against it.

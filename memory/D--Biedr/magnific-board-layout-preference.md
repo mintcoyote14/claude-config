@@ -18,3 +18,5 @@ Layout of a stillomatic board in Magnific Spaces:
 
 **Why:** he reviews takes per shot and pulls picks next to the list; wide/scattered layouts were "inconvenient to look at".
 **How to apply:** set this up before the first run on any new board; when fixing a shot, edit its prompt and rerun only that generator. See [[biedronka-lab-stillomatic]].
+
+**Refs + result on the board (Artem 2026-12-21, froz0090):** «складай борд так щоб я бачив рефки і результат». Every Magnific run (video modify included) sits on the shot's AP board: source + ref nodes wired into the generator, result visible on it. A run started via MCP outside the board goes onto the board after completion (`spaces_add_creations` asGenerator), loose duplicates removed, nodes named, arranged. Also in skill `D:\Claude\skills\magnific-spaces\SKILL.md` (House rules). Related: [[magnific-boards-ap-numbering]].
