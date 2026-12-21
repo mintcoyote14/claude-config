@@ -5,7 +5,7 @@ metadata:
   node_type: memory
   type: project
   originSessionId: 1c8c43a3-b7f6-43cb-bac7-40880af7f537
-  modified: 2026-10-14T15:20:24.435Z
+  modified: 2026-12-21T14:56:07.076Z
 ---
 
 JTI 03 (Filosofia → JTI, NDA, freelance — not ORKAFILM). Working project `E:\JTI_03\proj\jti_03_v05.aep` (2026-10-14); rules in `E:\JTI_03\CLAUDE.md`, data in `data\jti03_structure.json` (I added `people` + `speaker`/`side` fields on 2026-10-13, backup in `data\_backup`).
@@ -53,3 +53,4 @@ Open: PV02-04 not built; GPU whisper needs cuBLAS12/cuDNN9; the Launch master st
 - 2026-10-22 (v13) SC_map: 3D-версію (камера, нахил) користувач відхилив → відкат до плану: пласка 2D карта 09_map.jsx (MAPROOT, наїзд 100→111%, точки Spain/UAE/Brazil/Poland/China/Indonesia у випадковому порядку з пульсом, пунктирна лінія + плашка, x=845+(lon+17.5)*4.2, y=736.6-233.8*ln(tan)); 3D лежить у 09_map.3d_version.jsx (урок: 3D-діти нахиленого батька в AE отримують компенсацію Orientation — скидати вручну). WAVEFORM: make_waveform.py → data/jti03_waveform.json (12 смуг/кадр, з чистого аудіо за часом IV-компа), 10_waveform.jsx додає шар WAVEFORM (23 білі бари, дзеркально від центру, y=625) зверху кожного IV_*, читає sourceData[thisComp.name]; у run_chain після 07. Якщо tS чи кліп змінились — перерахувати make_waveform.py.
 - 2026-10-22 SC_map v3 (09_map.jsx): маркери як у референсі клієнта — precomp EL_map_marker (білий диск + зелене кільце + "talent marketplace logo 2" з анімацією, стартує з шаром) над зеленою точкою, назва регіону під точкою; карта на площині з нахилом 18°, камера CAM: огляд → Америки → Європа/Близький Схід → Азія → назад в огляд (6,6 с); маркери й назви autoOrient до камери. УВАГА: collapseTransformation на 3D-маркері ламає камеру (маркер стоїть на місці) — не вмикати. Попередні версії: 09_map.2d_plates.jsx, 09_map.3d_version.jsx.
 - 2026-11-22 АКТУАЛЬНИЙ СТАН — читати E:\JTI_03\_handoff\JTI03_HANDOFF_2026-11-22.md (він новіший за все вище): проєкт jti_03_v31.aep, 5 відео (LAUNCH 75,88 с + LAUNCH_SUBS, PV01 v008, PV02–04 v002), рендер через PNG+AIFF з render queue → ffmpeg, render queue не чистити, VO тепер Artlist голос 13, музика з music\crop.
+- 2026-12-21 НАЙНОВІШИЙ СТАН — `E:\JTI_03\_handoff\JTI03_HANDOFF_2026-12-21.md` (інший агент, сесія D---SCRIPTS-, роботи 24–30.11): проєкт **jti_03_v33.aep** (зібрано в AE 26.3, але **з 21.12 користувач сказав: JTI 03 працюємо в AE 2027** — пункт handoff «не відкривати в 2027» скасовано), PV01 затверджено (v009 + FINAL EN-subs без звуку в `_out\final`), PV02–04 v004 від 30.11 (наступні v005, PV01 v010). Відкрите: відгук Аліни на v004, конектори на PV01?, превʼю-сторінка застаріла.
