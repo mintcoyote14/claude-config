@@ -10,8 +10,10 @@ metadata:
 
 Every price-card comp (AI-generated shot) gets the AI legal: `X:\BiedronkaPricesOnGoing2026_231510\vfx\assets\AI_LEGAL\AI_LEGAL.png` (1920x1080 RGBA, one line «Animacja stworzona przy pomocy AI.» at x 105-456, y 1005-1028). Artem 2026-12-20: «треба всюди додавати цей аі легал».
 
-The PNG's own position overlaps the card legal (cards end around y 1016), so place it as the next line under the card's legal, left-aligned with it: in the 2026 SUPERCENA / NOWA CENA cards that is layer position (964, 553) (= +13 px down, +4 px right). Check the legal band on a rendered frame (readable, under Artem's blurred shape if there is one).
+The PNG's own position overlaps the card legal (cards end around y 1016), so SUPERSEDED 12-20: the AI line never moves — layer at 960,540, scale 100 % (TV safe zone, see [[feedback-tv-safe-zones]]); the card legal moves UP above it. Check the legal band on a rendered frame (readable, under Artem's blurred shape if there is one).
 
 **Only if missing** (Artem 2026-12-20: «якщо в легалі це є, то не додаємо»): many 2026 cards already end with «Animacja stworzona przy pomocy AI.» in their legal (e.g. W33A, W37A, W43B oil cards) — read the card legal first; add AI_LEGAL.png only when the line is not there.
+
+**Gap (Artem 2026-12-20):** «між основним легалом і аі має бути 1 рядок відступу» — one empty line (one line pitch, ~25 px for FuturaPT 9 pt) between the last line of the card legal and the AI line: AI text top = legal bottom + ~27 px. AI_LEGAL stays at 960,540 (text top 1005); last legal line top = 955 → MAKA 2-line legal top 930.
 
 **How to apply:** add layer `AI_LEGAL` (Sandstone, above the take, under or next to the card) to every price-card `_MASTER` comp before output; done 12-20 in MAKA and KAWA projects. Related: [[feedback-price-card-legal-readable]], [[feedback-price-card-fit-still-first]].

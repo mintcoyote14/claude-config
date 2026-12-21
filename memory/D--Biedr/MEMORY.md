@@ -92,3 +92,5 @@
 - [Price cards: fit still first](feedback-price-card-fit-still-first.md) — still under the card in AE + frame check before any video
 - [Branches: hand over at the end](feedback-branch-collect-handover-at-end.md) — collect rules/findings in the branch note, one handover to 2027 at the end
 - [Price cards: AI legal](feedback-price-card-ai-legal.md) — AI_LEGAL.png as the next line under the card legal, in every price-card comp
+- [Price-card base = KAWA](price-card-base-kawa.md) — KAWA AE project = base; agency card PSD only (own versions were pre-prod); card_zones/still_crop/offer_check/x_block tools
+- [TV safe zones sacred](feedback-tv-safe-zones.md) — nothing crosses the inner safe frame; AI_LEGAL fixed at 960,540; card legal moves up from it

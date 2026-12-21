@@ -19,3 +19,5 @@ Since 2026-12-20 (Artur in Teams to Artem + Pavel: «róbmy tylko dwa foldery na
 **Why:** Artur: splitting by category is too much clicking; what matters in output is quick access to the files of a given day. He is reorganising output for good and adapting the Katalog to it. (Before: Weronika 12-07 per spot and date; 12-15 Artem «чому не на Х?» after a preview went to D:.)
 
 **How to apply:** every render queue item that is a preview; rules in `D:\Biedr\_tools\cards\shot_tech.md` (Renders). Naming/overwrite words in [[feedback-vypusty-render]].
+
+**Price-card variants (Artem 2026-12-20):** several card styles of one shot go into a product subfolder of the date folder (e.g. `output\WIECEJ\20261220\kawa\`), each file named fully like its comp so it is clear what it is: `<KAMPANIA>_<KATEGORIA>_<MIESIAC>_<PRODUKT>_<ACTUAL|SEMI_TRANSPARENT|WHITE>.mp4` — not bare `ACTUAL.mp4` like Pavel's borówka.
