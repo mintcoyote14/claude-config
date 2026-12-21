@@ -5,7 +5,7 @@ metadata:
   node_type: memory
   type: project
   originSessionId: 281e2937-24c9-4d95-b814-02ef663630db
-  modified: 2026-12-19T19:39:18.461Z
+  modified: 2026-12-21T07:59:44.630Z
 ---
 
 **Фриланс Артема (Coyote Media), до Orka Film не відноситься:** не застосовувати правила Biedronka/Orka, X:, скіли й борди Orka; рахунки йдуть від Артема особисто.
@@ -57,5 +57,7 @@ metadata:
 - Ending: match cut from C7347 (inflatable ducks in the pool, the shot before SH02). The glass duck takes the same spot, then turns and swims into the sunset.
 - Stills are in `gfx\GEN\duck_vira_20261219` and on the board.
 - Magnific Coyote is now Premium: 20,000 credits, an image costs 135, Seedance 2.5 1080p costs about 790 per second.
+
+**20.12 state + handoff:** full handoff for another agent in `E:\EVENT\_handoff\HANDOFF.md` (helper scripts in `_handoff\tools`). New logo `FILOSOFIA_TAG` (letters one by one, tag spins once) at 0–1.68 in v014; glass titles T01–T07 from column H (+ `_YELLOW` twins) in `event_ae_v005`; previews v010_glass / v010_yellow sent for approval; `event_ae_v006` switched to 32 bpc with two Levels on every DJI layer (cut at 33:12 matches Premiere).
 
 **Colour, AE vs Premiere:** drone DJI = Rec.2100 HLG, Sony C7xxx = S-Log3/S-Gamut3.Cine (Premiere auto-detects both). The sequence is Rec.709 with Auto Tone Map ON (highlights roll off to about 207). AE (Adobe CM, Rec.709 G2.4) does no such tone mapping, so highlights clip. Toggling compensateForSceneReferredProfiles makes no difference, and per-footage colour interpretation is not scriptable. Workaround in ae_v006: `LEVELS match PR` effect on the hook layers and FLYOUT_DJI0061 (drone 20/255/1.18/9/205, Sony 18/255/1.16/23/210), calibrated against Premiere frames.
