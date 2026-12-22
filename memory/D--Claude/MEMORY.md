@@ -63,7 +63,7 @@
 - [Garage spot-sharing app](garage-sharing-app.md) — E:\garage\app, PWA for 29a neighbours; layout 54–105, lifts, demo vs Supabase
 - [Garaż: публікація лише після погодження](feedback_garage_publish.md) — на сайт, у живу базу й функцію тільки після «так» і перевірки
 - [Сайт Warsaw Cheerleaders](wawcheers-site.md) — `G:\WAWCHEERS\Claude`; спершу польські сторінки, тексти за SEO-скілами й переклад потім, дизайн звіряти з UI-скілами
-- [AE MCP: resident agent удома](ae-mcp-resident-agent.md) — agent 27.0 стоїть, перевірка `instances`/`agent.id`, оживлення через mcp_agent_start.jsx з D:\Temp
+- [AE MCP: resident agent удома](ae-mcp-resident-agent.md) — agent 27.0 стоїть; з 22.12 хук `AppData\Local\MCP_Status\mcp_status_hook.js` сам піднімає мертвого агента перед AE-викликом
 - [AE Bridge: guard і save-as](ae-bridge-guard.md) — нова версія .aep блокує правки, потрібен користувач у панелі; масиви не склеювати в рядок у jsx
 - [JTI03: коментарі клієнта в брифі](jti03-brief-sheet-comments.md) — Sheets API їх не віддає, читати через Drive-експорт xlsx (threadedComments)
 - [Не чіпати чергу рендеру AE](feedback_keep_render_queue.md) — не видаляти й не чистити елементи render queue
@@ -91,3 +91,4 @@
 - [MCP: працюємо лише на _wip](mcp-work-on-wip-copy.md) — процес vNN + _wip (Syrenka credits); не для Biedronka
 - [AP у назвах файлів Артема](feedback_ap_in_artem_file_names.md) — свої робочі файли (Flow .ofl, борди) з префіксом AP_; офери: окремий AP_OFERTY_W<NN>.ofl на тиждень (остаточно 20.12)
 - [Сесія пайплайну (Fable): роль і нотатки](reference_pipeline_session_role.md) — постійна роль оптимізації процесів; її нотатки лежать у пам'яті D--Biedr
+- [Перед генерацією питати](feedback_ask_before_generation.md) — нода й промпт готові, далі чекати «так» Артема, лише тоді запуск

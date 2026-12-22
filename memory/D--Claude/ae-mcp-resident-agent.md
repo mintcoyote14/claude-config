@@ -20,6 +20,10 @@ Run install/uninstall from the user's terminal (`run_in_terminal`). From this ap
 
 2026-12-20 failure mode: the agent loaded at AE start (11:32), made ~527 ticks, then its scheduled task stopped while `$.global.AE_MCP_AGENT` stayed set. `instances` showed nothing, every call went the old `-r` way and AE popped up again. `mcp_agent_start.jsx` does nothing then (the global guard returns), so use `D:\Temp\mcp_agent_restart.jsx` (stops the old task, clears the global, re-evaluates the stub); best run by the user via File > Scripts > Run Script File. Always call npx with the same spec as the config (no `@0.3.3`): with `@0.3.3` `agent-status` falsely says "stale" because that is a different npx cache folder (a07a… vs 6fba…). A second AfterFX.exe without a window is the Premiere Dynamic Link server.
 
-Instructions: `_pipeline\AE_AGENT_SETUP.md` (W-045). Reply sent as H-003. Still not verified: whether the agent loads by itself after an AE restart.
+Instructions: `_pipeline\AE_AGENT_SETUP.md` (W-045). Reply sent as H-003. Verified 2026-12-21: after an AE restart the agent loaded by itself.
 
 2026-12-21: died again (instances empty, AE popped up on every call). Fixed without the user: copy `D:\OneDrive - STUDIO PRODUKCYJNE ORKA Sp. z o.o\Claude\mcp_agent_start.jsx` (current copy of the instruction `AE_AGENT_SETUP.md` lives in the same folder) to `D:\Temp\mcp_agent_start.jsx`, then `ae_do eval.run` with `$.evalFile(...)` on it: one last pop-up, then `instances` showed `live`.
+
+2026-12-21 23:49: agent dead again, last heartbeat 31 s after AE start, about when a project was opened (cause not proven; likely `app.open`). Practice: right after opening a project through MCP, eval `D:/Temp/mcp_agent_start.jsx`; if AE pops up, first check `npx -y @kumoproductions/mcp-aftereffects instances`.
+
+**22.12:** AE still jumped to the front because the agent died after opening a project. The home hook was the old version without the watchdog; replaced with `D:\_SCRIPTS_\_system\mcp_status_hook.js` (restarts a dead agent before an AE call). Old copy: `mcp_status_hook_before_20261222.js` next to it. A heartbeat of `ae-*` older than ~20 s = dead.
