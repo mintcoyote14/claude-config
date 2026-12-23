@@ -11,7 +11,7 @@ metadata:
 Since 2026-12-16 (Artem: «розбили композиції в ае по окремих шотах … але загальний проект щоб зберегли») every shot has its own project `X:\BiedronkaMojaMaWiecej2027_233050\vfx\shots\PRODUCTION\<SPOT>\<shot>\compo\<shot>_AP_v001.aep` (name with `_AP` confirmed 12-16; colleagues' projects there stay without it). The shared `vfx\shots\2027\<CAMP>\<SPOT>\01_STYCZEN\compo\*_STYCZEN_AP_v00N.aep` stays as it is and is not edited any more.
 
 - Split method: copy the shared project and delete the other shots' comps and footage (keeps takes that are not on layers); frame check against the shared one.
-- Structure, start TC, EDIT IN/OUT, OUT comp, labels and TECH renders: `D:\Biedr\_tools\ae_new_shot_project_rules.md` (reference project home0200_AP_v001.aep). 2027 keeps that file current when a rule changes.
+- Structure, start TC, EDIT IN/OUT, OUT comp, labels and TECH renders: `D:\Biedr\_tools\cards\shot_tech.md` (section AE; reference project home0200_AP_v001.aep). The long old text is archived: `D:\Biedr\_tools\_archive\ae_new_shot_project_rules.md`.
 - Every file goes into the shot's PRODUCTION folder (Artem 2026-12-10): work files (24 fps cuts, TECH renders, intermediate takes) → `source\`, refs → `source\ref\`, accepted takes → `genai\`.
 - Refs are read straight from their originals on X: (Artem 2026-12-10); only derived files (crops, padded packs, marked stills) are written into `source\ref\`.
 

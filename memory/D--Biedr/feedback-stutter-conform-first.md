@@ -12,4 +12,4 @@ For every shot Piotr flags as «błąd płynności klatek», the first step is c
 
 **Why:** Artem 2026-12-20. The jumps come from colleagues' 24 fps pipeline (every 25th frame dropped, _out at TC 00:00:00:00), see frui0030 / meat0120.
 
-**How to apply:** in the shot brief for these shots, put conform first; list in D:\Biedr\_tools\poprawki_201226.md. Related: [[seedance-stutter-byteplus-smoothness]], [[feedback-out-timecodes]].
+**How to apply:** in the shot brief for these shots, put conform first; the rule with the check numbers is in `D:\Biedr\_tools\cards\shot_tech.md`, section Takes (since 12-22; the 12-20 brief is archived in `D:\Biedr\_tools\_archive\brief_conform_201226.md`). Related: [[seedance-stutter-byteplus-smoothness]], [[feedback-out-timecodes]].

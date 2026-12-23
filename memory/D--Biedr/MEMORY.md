@@ -17,18 +17,19 @@
 - [No product colour in Seedance](feedback-seedance-no-product-colour.md) — recolours the whole frame
 - [Seedance stutter](seedance-stutter-byteplus-smoothness.md) — no stutter allowed; local check; BytePlus repair only full-AI
 - [Stills: Nano Banana](feedback-stills-model-nano-banana.md) — Nano Banana default; GPT Image only on his request
-- [Colour: Artem grades in AE](feedback-colour-in-ae-artem.md) — no colour fx in his comps; stop magenta in prompts
+- [Magenta watch + AE grading](feedback-colour-in-ae-artem.md) — measure every Nano Banana take for magenta before showing/releasing; no colour fx in his comps
 - [Packshot rules 2027](packshot-rules-2027.md) — Darya designs packshots, we animate; older packshot rules
 - [Packshots from film footage](packshots-from-film-footage.md) — Piotr 12-21: footage first, photos only colour-matched; no time for grading
 - [Sheets: hand on white](feedback-sheet-hand-panel.md) — every product sheet has a hand holding the product on white
 - [No food styling ref](feedback-no-foodstyling-ref.md) — no FOODSTYLING_TROUT ref in piekarnik stills
-- [Label fix = 1:1 crop](feedback-label-fix-1to1-crop.md) — garbled label: Castorama 1:1 crop fix on that label only
+- [Label fix = 1:1 crop](feedback-label-fix-1to1-crop.md) — garbled label: Castorama 1:1 crop fix on that label only; plansza: check logos + small print before the agency, always patch what drifted (12-22)
 - [Packs: change only listed](feedback-packs-labels-change-only-listed.md) — change only what the breakdown names
 - [Store photos = loose guide](feedback-store-photos-loose-guide.md) — look/filling only; shelves, light, grade from the plate
 - [SUPER CENA tags](price-tags-super-cena-2027.md) — readable close-up prices → SUPER CENA; look = Fussini clip (2026 MP4_KREACJA); scope and method
 - [Piotr review rules](review-rules-piotr-20261211.md) — 95 % vs grading source, readable labels, alternatives OK
 - [Actor refs: long sleeves](feedback-actor-refs-long-sleeves.md) — swapped people always long sleeves (client 12-21); AKTORZY refs covered arms / face crops
-- [Wizki base](wizki-base-by-company.md) — PRODUKTY\WIZKI_PNG_PSD by company: first source for pack refs
+- [Table wizka → 2026 planches](feedback-wizka-check-2026-planches.md) — «wizka T41A» = PricesOnGoing2026 …\NISKIE_CENY\W41; check there
+- [Wizki base](wizki-base-by-company.md) — PRODUKTY\WIZKI_PNG_PSD by company: first source for pack refs; offers: table column N first («wizka T41A» = 2026 Plansze_Do_Spotu\NISKIE_CENY|FRESH\W41)
 - [FISH wizki](fish-wizki-client-folder.md) — shrimp client\WIECEJ\WIZKI_FISH, salmon MARINERO; never delete a pasted ref
 - [Shoot catalog 11-29](shoot-20261129-reference-catalog.md) — 995 camera stills + CC examples
 - [On-set catalog 12-09](on-set-refs-catalog-20261209.md) — 1464 categorised on-set photos
@@ -38,7 +39,7 @@
 - [Frames first](workflow-frames-first-2027.md) — product/aisle approved on stills; actors straight to video
 - [Delivery rules](delivery-rules-2027-shot-spot.md) — source in PRODUCTION, ProRes to _out\SHOT_SPOT; Artem approves, no waiting for client OK
 - [fish0060 = _out fish0070](fish0060-breakdown-vs-out-name.md) — render krewetki _out as fish0070.mov
-- [Output folders](output-folders-2027.md) — previews to output\WIECEJ|MOJA_MA\<today>\<SPOT>_<shot>.mp4 (Artur 12-20, no spot folders), 15 Mbps
+- [Output folders](output-folders-2027.md) — CHANGED 12-23: one folder per category output\<WIECEJ_DAIRY|MOJA_GROCERIES|…>\<today>\ (no _B versions), 15 Mbps; date folders via x_block
 - [Render words](feedback-vypusty-render.md) — _out always overwritten; shot previews NO versions: overwrite with _out, next day new date folder (12-21); «випусти»/«надпиши» only for other renders
 - [One version per spot](feedback-one-version-per-spot.md) — fixes overwrite the same .aep/render
 - [Keep the render queue](feedback-keep-render-queue.md) — never clear the queue, except broken items (output folder gone); no backup when told to overwrite
@@ -72,29 +73,52 @@
 - [Drives X: / D:](feedback-drives-x-d.md) — work ON X: (shot source\, source\ref\); no D: paths in Flow snippets (12-21); D: scratch only; no extra X: folders
 - [autoMode via clipboard](automode-rules-clipboard-method.md) — whole validated settings.json, he pastes it
 - [Claude org policy](claude-org-policy.md) — managed policy; check CHANGES.log mornings
-- [Chat style](feedback-chat-style.md) — «ти», English VFX terms, full paths, only what was done
+- [Chat style](feedback-chat-style.md) — «ти», «планша / планші / планш» (never «плансз»), English VFX terms, full paths, only what was done; 12-23: 1–4 lines, no how-to for Flow/board/snippets, read `D:\Biedr\_tools\cards\reply_style.md`
+- [Folder links clickable](feedback-folder-links-clickable.md) — every folder/file mention = markdown link with full path (right-click → Explorer)
 - [No assets talk](feedback-no-assets-talk.md) — don't raise Flow assets / real-person filter
-- [Shot folder = camera clip name](feedback-shot-folder-camera-name.md) — A032C004_261217PU, not groc codes
-- [Shot names = camera clip](feedback-shot-names-camera-clip.md) — new shot folders/records named by the camera clip, never ask Artem for a code; folder = _shotcode copy
-- [Seedance: one still ref](feedback-seedance-one-still-ref.md) — one approved still per edit; two stills of different frames look different and Seedance distorts
-- [Role cards](role-cards-2027.md) — since 12-19 shot briefs from D:\Biedr\_tools\cards\shot_brief.md; Artem's 8 decisions (4K finalize everywhere, previews 1920x1080, wait+ask on others' AE projects, notes in _tools\notes)
-- [Seedance: no conflicting refs](feedback-seedance-no-conflicting-refs.md) — one object = one ref; stills with other labels cause morphing
+- [Shot names = camera clip](feedback-shot-names-camera-clip.md) — new shot folders/records/proxy/AE project named by the camera clip (A032C004_261217PU), never ask Artem for a code; folder = _shotcode copy via new_shot.py
+- [Role cards](role-cards-2027.md) — shot briefs from D:\Biedr\_tools\cards\shot_brief.md; Artem's 8 decisions (4K finalize everywhere, previews 1920x1080, wait+ask on others' AE projects, notes in _tools\notes); old docs in _tools\_archive
+- [Seedance: no conflicting refs](feedback-seedance-no-conflicting-refs.md) — one object = one ref; ONE approved still per edit (two stills of different frames distort); stills with other labels cause morphing
 - [Seedance add-person reframes](seedance-add-person-reframes.md) — A032C004 left take moved the man, x1.23, used full frame
-- [Stutter = conform first](feedback-stutter-conform-first.md) — «błąd płynności» shots: 25 fps 1:1 plate conform before other fixes
+- [Stutter = conform first](feedback-stutter-conform-first.md) — «błąd płynności» shots: 25 fps 1:1 plate conform before other fixes; rule in cards\shot_tech.md Takes
 - [Magnific connector: account-wide](feedback-magnific-connector-stays-on.md) — he turns it on at home; off at work only on his word
 - [Find shots in the edit](feedback-find-shots-in-edit.md) — unknown shot: edit mp4 contact sheet (burned-in clip/TC) or Artur's Katalog; spot labels can be wrong
 - [D: cleanup after X: copy](feedback-d-cleanup-after-x-copy.md) — branches delete own D: copies once on X: with MD5 match; keep backups/snippet refs
-- [Weekly offers 2027](weekly-offers-2027-branches.md) — offers branch + week branches W01…; not via 2027; output vfx\shots\2027; Fable optimizes
+- [Weekly offers 2027](weekly-offers-2027-branches.md) — WO 2027 controls; one branch per product and stage on board 8766 (week branches + board 8767 paused 12-21); not via 2027; output vfx\shots\2027
+- [WO 2027: milestones only](feedback-wo2027-milestones-only.md) — branches log milestones in offers\plansza_status.md; no reading branch details
 - [Flow batch](feedback-snippet-batch-one.md) — stills batchCount 3, video drafts 1; never raise video on my own
-- [New pipeline pieces → Fable](feedback-pipeline-pieces-to-fable.md) — when we form a new workflow/tool/rule set, tell Fable (local_1abb35f2…) with source paths
-- [Weekly offers 2027 = new pipeline](weekly-offers-2027-new-pipeline.md) — new project on Artur's Katalog: generated shots with price cards, not the live-action shot pipeline; 2026 skill = technique only
+- [New pipeline pieces → Fable](feedback-pipeline-pieces-to-fable.md) — only the main 2027 sessions tell Fable about new workflow/tool/rule sets; shot branches never message Fable
+- [Weekly offers 2027 = new pipeline](weekly-offers-2027-new-pipeline.md) — new project on Artur's Katalog: generated shots with price cards, not the live-action shot pipeline; 2026 skill = technique only; order (12-22): still → agency approves → animation at once, no waiting for the card; accepted files in genai\Approved STILL / Approved VIDEO
 - [PSD = Retain Layer Sizes](feedback-psd-import-retain-layer-sizes.md) — every PSD into AE as Composition - Retain Layer Sizes (COMP_CROPPED_LAYERS)
 - [Price-card legal readable](feedback-price-card-legal-readable.md) — check legal before export; blurred dark shape 50 % under it on light bg
-- [Price cards: static camera](feedback-price-card-static-camera.md) — every plansza video locked-off; motion only from people/hands, pack front to camera
+- [Price cards: static camera](feedback-price-card-static-camera.md) — every plansza video locked-off; living scene at normal speed, NOT slow-mo (12-23): shoppers walk/pick, at home someone takes food/drink; pack front to camera
 - [Price cards: fit still first](feedback-price-card-fit-still-first.md) — still under the card in AE + frame check before any video
+- [Price cards: AE scale → outpaint](feedback-price-card-scale-then-outpaint.md) — pack too big: he scales the take under the card in AE, then fill the edges
 - [Branches: hand over at the end](feedback-branch-collect-handover-at-end.md) — collect rules/findings in the branch note, one handover to 2027 at the end
 - [Price cards: AI legal](feedback-price-card-ai-legal.md) — AI_LEGAL.png as the next line under the card legal, in every price-card comp
 - [Price-card base = KAWA](price-card-base-kawa.md) — KAWA AE project = base; agency card PSD only (own versions were pre-prod); card_zones/still_crop/offer_check/x_block tools
 - [TV safe zones sacred](feedback-tv-safe-zones.md) — nothing crosses the inner safe frame; AI_LEGAL fixed at 960,540; card legal moves up from it
 - [Account switch back-sync](account-switch-back-sync.md) — other Claude account logs in _tools\account_switch.md BACK-SYNC; read it first on return
 - [Frames as in AE](feedback-frames-as-in-ae.md) — give frames as AE shows them (absolute TC frame count, 1392038), not plate indices
+- [Producers 2027](producers-2027.md) — Agnieszka Smolińska, Anna Stachowiak, Mateusz Romanowicz, Weronika Pawłowska: run the process, give comments, send stills to the agency
+- [Seedance: video as reference](feedback-seedance-video-as-reference.md) — edit can't change motion (head turn) → plate as reference video (Jędrzej 12-21), fallback only
+- [Take in the 4K, not the draft](feedback-take-in-final-not-draft.md) — no take_in --draft unasked; finalize job = «Finalize Draft» (draftTaskId)
+- [Plansza: spot background](feedback-plansza-spot-background.md) — «tło jak w spocie» = same world, new angle, product first, actors small and soft
+- [No collage refs](feedback-no-collage-refs-size-in-prompt.md) — pack size fix = regenerate from prompt with % numbers, no collage comp ref (Artem 12-22)
+- [Plansza: pack + card matter](feedback-price-card-pack-and-card-matter.md) — people hidden behind the price card are fine; judge the pack and the card
+- [Misdirected messages](feedback-misdirected-messages.md) — Artem mixes up windows: check a message fits this session; else forward it to the owner and say so
+- [Patch: Artem picks](feedback-patch-artem-picks.md) — flat PSD into AE as one file (not comp); he cuts the patches, I work with them
+- [Plansza colour = spot edit](feedback-plansza-colour-matches-spot.md) — generated stills match the colour of the spot edit (frame of the newest spot mp4 as reference)
+- [Approved pipeline: no unasked tools](feedback-approved-pipeline-no-unasked-tools.md) — peer proposal is not a go; Photoshop tests only at night, never while Artem works there; ps_patch parked until he decides (12-22)
+- [Plansza: pack further, air](feedback-plansza-pack-further-air.md) — pack ~half the frame height, air on all sides, 4K, room for long legal / date / card / extra super; agency scales itself; gouda = good example
+- [Hand holds the pack = store](feedback-hand-holds-pack-in-store.md) — hand-held pack only in store shots, pomidor still is the example; home = on the table / top shot
+- [AE: save at once](feedback-ae-save-immediately.md) — a new AE project is saved to its place right after building, no asking
+- [Take shorthand 13-3](feedback-take-shorthand.md) — «13-3» or «13 3» = generation v13, take 3; use it back to him
+- [Plansza: reuse a good composition](feedback-plansza-reuse-good-composition.md) — take a picked still (gouda) as the layout example, describe it in words, rework for our product
+- [File names T1A + output per category](file-names-t1a-output-per-category.md) — RULE 12-23: STILL_/VIDEO_T1A_<KAMP>_<KAT>_<PRODUCT>_Vnn; 01_STYCZEN → T1; output\<KAMP_KAT>\<date>; edits in output\_MONTAZE
+- [Green-sweater actress: no bag](feedback-swap-green-actress-no-bag.md) — swapping her = remove the crossbody strap and handbag too (Artem 12-23)
+- [Katalog tasks: folder links](feedback-katalog-task-folder-links.md) — done task = folder + file paths in `wynik` (sciezki is hidden at Gotowe)
+- [No generation from a generation](feedback-no-generation-from-generation.md) — still fix = new prompt on the clean plate, never the generated variant as input (12-23)
+- [2027 hands shot work to the branch](feedback-2027-hands-shot-work-to-branch.md) — pack choice, refs, shot idea = the branch, not 2027 (Artem 12-23)
+- [Branches sleep: updates doc](feedback-branches-sleep-updates-doc.md) — no messages to plansza branches; updates go to offers\branch_updates.md, read on waking (12-23)
+- [Plansza video → output + Approved VIDEO for the edit](plansza-video-to-edit-approved.md) — at once, no approval wait; change = new Vnn in output, overwrite the same file in Approved VIDEO (12-23)

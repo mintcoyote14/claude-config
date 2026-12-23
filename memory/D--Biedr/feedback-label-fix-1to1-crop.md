@@ -22,3 +22,5 @@ The method is in skill `castorama` §4–6 and `ai-patch-retouch`:
 - Generate stills normally (full frame).
 - If a pack logo or label comes out garbled, offer a 1:1 crop spot-fix snippet for just that label, with the real pack photo / wizka as the reference.
 - Don't use it by default as the main generation route.
+
+**Plansza stills (Artem 2026-12-22, evening, replaces the same day's «small print does not block»):** «перед відправкою до агенції треба звіряти чительність логотипів і дрібних написів на візках. якщо щось поплило - робити патч поправку». Check logos and small print at 1:1 against the wizka before the still goes to output; anything garbled = 1:1 patch fix. Never warp the packshot label by eye or script. Steps: `D:\Biedr\_tools\cards\price_card_shot.md` step 4a. Who does what (Artem 12-22, final): branch = check, flat PSD, PSD into AE as footage, takes all his patches (squares 1:1, Smart Objects) into 1:1 nodes, puts the generations into the same Smart Object fitted to its size; Artem = cuts the patches, runs the nodes, adjusts and saves the PSD.

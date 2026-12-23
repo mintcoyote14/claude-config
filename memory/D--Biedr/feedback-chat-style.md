@@ -1,6 +1,6 @@
 ---
 name: feedback-chat-style
-description: "How to write to Artem: «ти» without his name, VFX terms in English, spot names untranslated, full paths, only what was done, names capitalised in drafts"
+description: "How to write to Artem: «ти» without his name, VFX terms in English, spot names untranslated, full paths, only what was done, 1-4 lines with nothing he already knows (reply_style.md), names capitalised in drafts"
 metadata:
   type: feedback
 ---
@@ -10,8 +10,13 @@ metadata:
 - **Spot names as they are** (11-30): WIECEJ, MOJA MA, DAIRY, CHARCUTERIE…, never translated; translated names made it unclear which spot was meant.
 - **Full paths from the drive letter** (12-02: «шлях пиши повністю, починаючи з Х»), in chat and in texts he forwards to colleagues; he pastes them into Explorer. Ideally in their own code block.
 - **Report only what was done** (12-09: «і не роби рапорт на того шо ти не робив»): result, paths, real problems. No lines like "didn't push / didn't touch / render not started"; mention a skipped step only if it blocks him or needs his decision.
+- **Short and by the fact, nothing he already knows** (Artem 2026-12-23: «оптимізуй відповіді гілок до мене - щоб це було коротко і лаконічно, щоб гілки не повторювали щоразу інформацію, яку я й так знаю, наприклад, натисни кнопку в сніпеті - я знаю як працювати в сніпетах … щоб це було чітко і по факту»): result first, 1 to 4 lines; no how-to for Flow, the board, snippets, blocks or /compact; no housekeeping, passed checks (MD5, codec, TC), history of attempts, «Прийнято», «Коли скажеш …», prompt retelling. Full list and patterns: `D:\Biedr\_tools\cards\reply_style.md` (the list is the pipeline session's reading of 483 branch replies, 12-21 to 12-23).
 - **Names with a capital in drafted messages** (12-17: «ну не пиши імена з малої літери :)»): people (Bartek, Piotr, Weronika, Artur) and products/brands (Flow, Seedance, BytePlus) as spelled, even in his lowercase style; sentence starts may stay lowercase.
 
 **Why:** short status replies he can act on and forward without fixing them.
 
 **How to apply:** every message to Artem and every draft he sends as himself (skill `my-writing-style`).
+
+**Links (Artem 12-21):** «посилання на папку завжди давай синьою доріжкою» — every folder or file I point him at is a clickable markdown link with the FULL path (he right-clicks → show in Explorer), e.g. [D:\Biedr\_tools\offers](D:\Biedr\_tools\offers). Also in cards\price_card_shot.md Hard rules.
+
+**Слово «планша» (Artem 2026-12-23):** однина «планша», множина «планші», родовий множини «планш» (не «плансз», не «плансзи»).

@@ -17,13 +17,13 @@ Everything in this skill applies to both 2.0 and 2.5. What differs is capacity, 
 |---|---|---|
 | Duration | 4–15s | **4–30s in one pass**, no stitching |
 | Reference images / videos / audio | 9 / 3 / 3 | **30 / 10 / 10** |
-| Resolution ceiling | 480p, 720p, 1080p, **4K** | 480p, 720p, **1080p only** |
+| Resolution ceiling | 480p, 720p, 1080p, **4K** | 480p, 720p, 1080p; **4K through Finalize Draft in Orkan Flow** (see below) |
 | Native audio | yes | yes, `generate_audio` defaults to on |
 
 Two consequences worth planning around:
 
 - **2.5 doubled the clip length**, so a 30-second beat that used to need three chained generations is now one generation with identity intact throughout. Prefer one long generation over a chain whenever it fits.
-- **2.5 dropped 4K.** If a deliverable needs 4K, 2.0 is currently the only 2.x route — or finish in 1080p on 2.5 and upscale.
+- **2.5 and 4K: check the interface (corrected Dec 2026).** This skill recorded 1080p as the 2.5 ceiling at launch. In Orkan Flow, the studio route, a picked 2.5 draft (480p) is finalized to 4K, and Biedronka 2027 is delivered that way. Where an interface stops at 1080p: 2.0, or 1080p on 2.5 and upscale.
 
 Shared parameter shape across the 2.x line: `duration` (`auto` on some providers, `-1` on others, meaning let the model choose), `resolution`, `aspect_ratio` (`auto`, 21:9, 16:9, 4:3, 1:1, 3:4, 9:16), `generate_audio`, `bitrate_mode` (`standard` / `high`), and the reference URL lists. **`negative_prompt`, `seed` and `camera_fixed` do not exist in the 2.x line** — they were 1.x parameters. Everything negative has to be phrased inside the prompt (see Negatives below), and there is no seed to lock, so reproducibility comes from locked references and locked prompt blocks, not from a number.
 
@@ -37,6 +37,8 @@ Variants: `2.0`, `2.0-fast`, `2.0-mini`, `2.5`. Nothing above 2.5 exists yet. Pr
 | **Structured** | Universal Reference with character/environment refs, recurring characters, dialogue, multi-shot | 2500–12000 characters in labelled blocks |
 
 The compact ceiling exists because loose adjectives conflict. Structured prompts don't break that rule — they avoid conflict by putting every instruction in exactly one labelled block, so nothing is restated in two voices. Production boards run hundreds of generations at 2500–12000 characters with no degradation; mature boards sit at the top of that band. Never pad a compact prompt to get there; never compress a reference-locked one down to 100 words. Neither number is a target — write the length the shot needs.
+
+**Edit and image-to-video prompts are short (added Dec 2026).** The official Seedance 2.5 prompt guide (BytePlus) writes an edit as a trigger word plus «A to B» plus «leave the rest unchanged», and says to follow an accurate reference instead of describing it again. Measured on Biedronka 2027: edit prompts had a median of 610 words, 219 of them re-describing the references; image-to-video drafts of up to 250 words were finalized 4 of 4, over 350 words 3 of 29 (small sample). Budgets: image-to-video 250 words, video edit 300 (`snippet_new.py --check`). The 2500–12000 band is for multi-shot generation with dialogue, never for an edit.
 
 ## Core formula
 
@@ -143,7 +145,7 @@ Keyword-triggered effects: `Hitchcock zoom`, `robotic arm multi-angle circular m
 
 ## Negatives and quality killers
 
-Always include: `avoid jitter` (all), `avoid bent limbs` (characters), `avoid temporal flicker` (long clips), `avoid identity drift` (consistency), `avoid chaotic composition` (complex scenes).
+**Positive wording first (corrected Dec 2026).** The official Seedance 2.5 guide asks for positive descriptions and documents negative control for subtitles and audio only (`no subtitles`, `no BGM`). Say what is seen. Add an `avoid …` phrase only for a failure a take has actually shown: one phrase, naming that failure. The old default list (`avoid jitter`, `avoid bent limbs`, `avoid temporal flicker`, `avoid identity drift`, `avoid chaotic composition`) is no longer added by default.
 
 Words that kill quality: `fast` alone, `cinematic` alone, `epic`, `amazing`/`beautiful`, `lots of movement`. Replace each with something concrete.
 
@@ -254,7 +256,7 @@ Good for VFX-heavy and POV work, and for templating programmatically. The `vfx_f
 | Video | MP4, MOV | ≤3 / ≤10 | <50MB | total 2–15s |
 | Audio | MP3, WAV | ≤3 / ≤10 | <15MB | total ≤15s |
 
-Output: 4–15s on 2.0 (up to 4K), 4–30s on 2.5 (up to 1080p); native sound effects + BGM, stereo, lip-sync across multiple languages. Input quality sets output quality — 1080p+ sharp images, stable well-lit video refs, 256kbps+ clean audio.
+Output: 4–15s on 2.0 (up to 4K), 4–30s on 2.5 (1080p, 4K through Finalize Draft in Orkan Flow); native sound effects + BGM, stereo, lip-sync across multiple languages. Input quality sets output quality — 1080p+ sharp images, stable well-lit video refs, 256kbps+ clean audio.
 
 Aspect ratios: 16:9 (YouTube/cinematic default), 9:16 ("vertical format, 9:16" for TikTok/Reels/Shorts), 1:1 (IG feed), 4:3 (retro), 2.35:1 (widescreen, put it in the style line). Keep one ratio across a whole chain.
 
@@ -290,10 +292,10 @@ Keep three template tiers: Starter (short, validates direction), Production (str
 
 ```
 FORMULA   Subject + Action + Environment + Camera + Style + Constraints
-LENGTH    60-100 words compact / 2500-12000 chars structured, blocks only
+LENGTH    60-100 words compact / 2500-12000 chars structured, blocks only / edit, image-to-video: 250-300 words at most
 CAMERA    ONE instruction + pacing words; name lens character
 LIGHTING  always include one — highest leverage; continuity line for multi-shot
-NEGATIVE  "avoid jitter and bent limbs" + the last real failure, named
+NEGATIVE  positive wording first; "avoid ..." only for the last real failure, named
 TIMECODES [00:00-00:05] for anything > 5s
 STYLE     name a tradition, not adjectives; stack 2-3; never contradictory ones
 REFS      2.0: 9/3/3 * 2.5: 30/10/10 (img/vid/audio); scope each one

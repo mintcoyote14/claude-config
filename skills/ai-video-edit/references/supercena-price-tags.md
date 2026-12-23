@@ -2,7 +2,23 @@
 
 Use when the client asks to hide readable prices on the shelf rails of a live-action store shot (Piotr 12-10: readable shelf prices -> the generic Biedronka SUPER CENA tag). Worked on MOJA MA GROCERIES groc0090 (A006C005, 97 fr 4K source) and was released to _out and the preview.
 
-## Why the plain prompt route fails
+## Which route to try first (2026-12-22)
+
+The mask pipeline below is the fallback, not the first thing to try. Three other shots got the tags by prompting with a tag reference:
+- snac0040: one pass «empty rails», then a pass for the tags on the empty-rails 4K with ONE image ref (holder and card cropped from the Fussini clip). The first draft was good. The tags take was 13-19 % brighter than the clean shelf take and squeezed (sx 1.0100); the tags are readable only in the close-up.
+- snac0050: the whole aisle was replaced in one pass with a Fussini crop among the refs; the prompt asked only for blank cards and the tags came anyway (Artem: tags OK).
+- home0210: a pass with a Fussini frame as ref replaced the EXISTING tags on a shelf that stayed (v1 without the frame: tags 3x too big; v2 right); comped through 9 tracked masks, one white e-label missed.
+
+Order:
+- (a) The whole aisle is replaced in the pass: ask for the tags in that same pass, a Fussini crop among the refs.
+- (b) The shelf stays, or the old tags survive the shelf pass (snac0040: 2 of 2 tries): empty rails first, then the tags with the Fussini crop, matte over the clean shelf take. Only if Artem wants to save a pass: first ONE draft straight over the existing tags with the Fussini ref (worked on home0210, failed on groc0090); if it misses, go on with the empty rails.
+- (c) Fallback: the groc0090 pipeline below.
+
+Fussini clip: `X:\BiedronkaPricesOnGoing2026_231510\vfx\assets\BEAUTYSHOT_PRODUKT\MP4_KREACJA\4_B001C040_251019_ROKM_Fussini.mp4`.
+
+## Why the plain prompt route failed on groc0090
+
+This is the case of tags changed over existing tags while the shelf itself stays. Why it failed here is not known. home0210 did the same thing (existing tags, the shelf stays) and it worked, so «old tags on a shelf that otherwise stays» does not explain it; groc0090 had a rail example among its refs too, so the ref alone does not explain it either.
 
 Seedance edit with "replace every price label with the SUPER CENA tag" (marked guide frames with arrows, the tag png, a rail example) is unstable:
 - v1: replaced EVERY label right, but bright, glowing lemon yellow, digits left, no lettering.

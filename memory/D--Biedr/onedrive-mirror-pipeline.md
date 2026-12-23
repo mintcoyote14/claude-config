@@ -19,6 +19,7 @@ Artem's decisions that stay:
 - On X: the .aep always links to X: files (`aep_relink.py` on pull).
 - After every push or pull: a W-NNN entry in `<mirror>\_pipeline\agents\WORK.md` (`sync_log.ps1`); read `HOME.md` first and answer open requests ([[feedback-push-log-and-board-status]]). No sync messages to 2027 except conflicts or stuck locks (12-19).
 - AE Team Projects rejected (12-08); don't propose it again.
+- Home link (12-22, Artem: «щоб я клікнув лінк і афтер відкрив необхідний проект», «щоб можна було без агента відкривати, самому», then «там має бути один актуальний скрипт, сесія яка пушить проект перезаписує шлях до проекту» and «файл кинь в корінь папки на дзеркалі»): ONE link, `OPEN_LAST.cmd` in the mirror root. Each `push -Path` with an `.aep` overwrites `<mirror>\_pipeline\open_last.json` by itself (`home_link.ps1`, called from `odp.ps1`); `_pipeline\open_pushed.ps1` waits for OneDrive and opens that project in AE 2027. No per-shot links, no menu, no Claude session, no watcher. When several projects are pushed, the one wanted at home goes last; say in the push report which project the link opens.
 
 **Trap:** AE rewrites the .aep on close even without edits, so a home edit can show as a conflict. When Artem asks to bring the drive version over, pull with `-Prefer OneDrive`.
 

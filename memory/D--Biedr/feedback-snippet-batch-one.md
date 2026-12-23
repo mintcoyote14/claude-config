@@ -15,3 +15,5 @@ metadata:
 **Why:** Artem 12-20 asked «чому ти запускаєш 2 драфти?» after I set batch 2 on the DAIRY yogurt video snippets (B017C003 v2, both zoom snippets) without asking. A video batch also gives two drafts with the same node name, and take_in.py then picked the wrong one (fixed to prefer the finalized draft). For stills he wants three to pick from.
 
 **How to apply:** image gen nodes go out with batchCount 3; video nodes one draft per node; if a second video variant seems useful, say so and let Artem decide. See [[feedback-magnific-run-on-command]], [[orkan-flow-app]], [[feedback-stills-model-nano-banana]].
+
+**Label patches (Artem 2026-12-23):** «іноді одного тейку вистачає на цих виправленнях»: small patches start with batch 1.

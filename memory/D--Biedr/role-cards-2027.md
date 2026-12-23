@@ -20,9 +20,9 @@ Artem's decisions (12-19, the list is at the end of `_conflicts.md`):
 - keep the DONE line to 2027;
 - the next pass uses only finalized takes, never a 480p draft.
 
-The digest is frozen as an archive since 12-19. `branch_comm_rules.md` stays valid for 2027's own duties. `cards\_migration.md` lists what is redundant elsewhere.
+The digest is frozen since 12-19 and sits in `D:\Biedr\_tools\_archive\` since 12-22 (with `ae_new_shot_project_rules.md`, `new_shot_folder.md`, `_migration.md`, `brief_conform_201226.md`). `branch_comm_rules.md` (trimmed 12-22) stays valid for 2027's own duties.
 
-Still open: may sessions create date folders in output\ themselves? The card keeps the New-Item line.
+Date folders in `output\` (closed 12-20/12-22): sessions do not create them; one `x_block.py make outdirs_<date> --mkdir …` block that Artem runs (2027 gives it every morning). The X: write matrix is in `cards\shot_tech.md`, section X:.
 
 Related: [[feedback-branch-hierarchy]], [[feedback-ae-slot-lock]].
 - 12-19: Flow takes and stills go straight from the Flow jobs into the shot's `genai\` (take_in.py), only the ones Artem picks. Never via D: first (Artem: «файли з флоу не переганяються на Д, а потім в генаі»). Recorded in shot_tech.md.

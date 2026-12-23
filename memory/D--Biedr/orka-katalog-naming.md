@@ -30,7 +30,7 @@ Flow board ★ Pick copies takes into genai with this naming (target from the ge
 **12-19 study:** see `D:\Biedr\_tools\orka_katalog_study.md`.
 - Katalog v07 is a Python + Qt desktop app (`PROGRAM\v07`). Its shots are the `.mov` files in `vfx\_out\SHOT_SPOT`.
 - `KATALOG\_dane\ujecia.json` holds the camera clip + TC. `_wizki.csv` maps wizki to brand and path. `_katalog.csv` is stale.
-- Read-only helper: `py -I D:\Biedr\_tools\katalog_read.py shot|spot|check|wizki`. Shot branches run `shot <id>` at start (digest G9).
+- Read-only helper: `py -I D:\Biedr\_tools\katalog_read.py shot|spot|check|wizki`. Shot branches run `shot <id>` at start (`cards\shot_tech.md`, Start).
 - Open questions to Artur (Artem sends them): the output scheme, `_out` variant naming, our genai under PRODUCTION, Katalog tasks as the corrections tracker.
 
 **Artur's answers (12-19, 14:56):**
@@ -46,3 +46,5 @@ Flow board ★ Pick copies takes into genai with this naming (target from the ge
 - Writing a task JSON into `_zadania` on X: is blocked for Claude by the org X: policy: prepare it on D: (UTF-8, CRLF, indent 1) and give Artem a Copy-Item line.
 
 - Task paths (Artem 12-20): only the `_out` and the preview in `output\`; never genai takes, stills or the `.aep`.
+
+**2026-12-22 (Artem): gen-node names are the SHORT scheme** `<CAT>_<produkt>_vN` (`FV_pomidory_v5`; no `Pnn`, no `_gen`), the one in skill orkan-flow `snippet-and-presets.md`; `flow_board.shot_of` strips `_vN` and `CAT_ALIASES` expands `FV` / `CHARC`. My reading (Fable): this is for nodes whose ★ Pick goes to genai (stills, packshots, offers); shot-edit takes keep `<P>_<what>_vN[_draft]` with the shot prefix. **Offers (Artem 12-22, verbatim answer «F&V_pomidor_sliwkowy_v1»; earlier that day via WO «фрукти і овочі можна позначати як F&V»):** offer gen nodes are `<CAT>_<produkt lower>[_<variant>]_vN`, video `..._vid_vN_draft`; fruits and vegetables = `F&V`. It replaces `<PRODUCT>_gen_vN` of 12-20. `snippet_new.py` emits it since 12-22; `flow_board.shot_of` reads `F&V` / `FV` / `F_V` as one key; `&` never reaches a file name (pick = Katalog name, `take_in.py` drops the category token). Whether Flow keeps `&` in a node name was not verified on 12-22.

@@ -17,3 +17,11 @@ Order for price-card shots: generate the still → put it under the price card i
 **How to apply:** before any video snippet, read the card's PSD bounds (card, date, legal, stickers), place the still under the card in AE, render a frame, check: product not under card / date / legal, product ends ~2/3 of the height, label readable, legal readable. Report the frame to Artem; video only after his OK. Related: [[feedback-price-card-static-camera]], [[feedback-price-card-legal-readable]], [[feedback-psd-import-retain-layer-sizes]].
 
 **Fingers (Artem 2026-12-20):** «пальці не повинні закривати фронт візки» — in hand-held pack stills the fingers hold the pack at its side / back edge only; no finger or thumb over the front label. Put it in every hand-held prompt.
+
+**Artem 2026-12-22:** AE try-ons / fits of a plansza still are saved in the product's `<work>\dmp\`, not in `compo` (stage B project only). Pack size is checked against the card zones before the snippet runs (`card_zones.py zones`, `snippet_new.py --card`); a pack 7-91 % tall was missed on Cafe D'Or.
+
+**Try-on card = red only (Artem 2026-12-22 «приміряємо лише червону ценувку»):** W01 MOJA MA = `X:\BiedronkaMojaMaWiecej2027_233050\client\PRZEDPRODUKCYJNE\20261201_CENOWKI_PACKSHOTY\MOJA_MA_GROCERIES\MAKA_TORTOWA_SUPERCENA_v01.psd`; other red ones `*_playbook_v01.psd` in `X:\BiedronkaMojaMaWiecej2027_233050\client\PRZEDPRODUKCYJNE\20261221\vincent-dudapolska_stilomatic_kawa_bez_apli_v01-jpg_2026-12-21_1617`; not WHITE, SEMI_TRANSPARENT, apla or bez_apli.
+
+**Leave a reserve: the pack a bit SMALLER than the zone limits allow** (Artem 12-22: «всеодно треба робити запас і робити візки трохи меншими, щоб потім скейлити їх в афтері»): the zones are the maximum, not the target; the final size is set by scaling in AE (4K still in a 1920 comp). Keep free room around the pack too, so nothing gets cut when scaled.
+
+**AE project names (Artem 2026-12-22):** week code + product name + number, no suffixes such as `_fit`: `W01_kielbasa_zywiecka_v001.aep`.

@@ -80,13 +80,13 @@ Artem's main page for real production. Left: his shots from `_tools\production_s
 
 ## OneDrive mirror for home review (since 2026-12-07)
 
-Takes, frames and renders still land on X: first. A separate OneDrive sync session owns syncing to the mirror and does it only when Artem asks. Do not push by yourself. Instead, mention which category got new files. Never write into the mirror by hand. Never move files from X:.
+Takes, frames and renders still land on X: first. Since 2026-12-19 there is no separate sync session: each shot branch syncs its own project, only on Artem's «в дом» / «з дому», per `D:\Biedr\_tools\sync_protocol.md`. Do not push without his word. Instead, mention which category got new files. Never write into the mirror by hand. Never move files from X:.
 
 Home edits made in the mirror go back to X: on sync and overwrite it (the old X: version is backed up in `D:\Biedr\_backup_onedrive`). So reload a file from X: before you build on it. Details: memory `onedrive-mirror-pipeline`.
 
 ## Picks → genai (ORKA Katalog naming)
 
-★ copies the take to `vfx\shots\2027\<KAMPANIA>\<KATEGORIA>\<MIESIAC>\genai\<KAMPANIA>_<KATEGORIA>_<MIESIAC name>_<PRODUKT>_Vnn.png` (e.g. `WIECEJ_DAIRY_STYCZEN_MLEKO_V01.png`), versions continue from the highest in the folder, never overwrite, MD5-checked. The target comes from the **generator node name**, so name gen nodes `<KATEGORIA>_Pnn_<produkt>_gen[_vN]` (e.g. `FISH_P03_losos_rodzinna_porcja_gen_v2` → WIECEJ / FISH / 01_STYCZEN / LOSOS_RODZINNA_PORCJA). Default month: 01_STYCZEN. Shots without a category in the name (tests) go to the picks folder. Don't write Artur's catalog CSV — his program picks up new genai files by itself. Other people's files in genai (e.g. Artur's `SER_V01…V23`) are not ours: don't touch them.
+★ copies the take to `vfx\shots\2027\<KAMPANIA>\<KATEGORIA>\<MIESIAC>\genai\<KAMPANIA>_<KATEGORIA>_<MIESIAC name>_<PRODUKT>_Vnn.png` (e.g. `WIECEJ_DAIRY_STYCZEN_MLEKO_V01.png`), versions continue from the highest in the folder, never overwrite, MD5-checked. The target comes from the **generator node name**, so name gen nodes `<KATEGORIA>_Pnn_<produkt>_gen[_vN]` (e.g. `FISH_P03_losos_rodzinna_porcja_gen_v2` → WIECEJ / FISH / 01_STYCZEN / LOSOS_RODZINNA_PORCJA). Default month: 01_STYCZEN. Short-name form of the same scheme (no `Pnn`, no `_gen`, 2026-12-01): `references/snippet-and-presets.md`. Production shot work does not use this scheme: there the names come from `snippet_new.py` (`<P>_<what>_vN`, `D:\Biedr\_tools\cards\shot_gen.md`). Shots without a category in the name (tests) go to the picks folder. Don't write Artur's catalog CSV — his program picks up new genai files by itself. Other people's files in genai (e.g. Artur's `SER_V01…V23`) are not ours: don't touch them.
 
 ## Prompts
 

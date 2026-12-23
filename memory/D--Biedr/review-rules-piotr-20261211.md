@@ -19,3 +19,5 @@ Piotr's notes to the team on released shots (pasted by Artem 2026-12-11):
 **Why:** the client reviews labels and prices closely; a mismatch with the grading source or garbled text gives a "WTF" reaction.
 
 **How to apply:** before a take goes out, compare it with the source at the same name and zoom into the labels. Keep label text unchanged in prompts ([[feedback-packs-labels-change-only-listed]]). Offer a simpler product alternative when a swap keeps failing. Related: [[delivery-rules-2027-shot-spot]], [[fish-wizki-client-folder]].
+
+**Product scale (Piotr, Teams to everyone, 2026-12-22):** when making packshots control the product's scale against the location, objects and the hand, not only against other products; don't propose anything to the client that is evidently out of scale. In the plansza card, step 3.

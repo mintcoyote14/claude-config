@@ -8,7 +8,7 @@ metadata:
   modified: 2026-12-19T14:22:15.124Z
 ---
 
-Route for every Seedance edit (Artem 2026-12-18 evening «Так, повертаємо», digest G3/G5/G7; applies to all spots):
+Route for every Seedance edit (Artem 2026-12-18 evening «Так, повертаємо», now in `D:\Biedr\_tools\cards\shot_gen.md`; applies to all spots):
 
 - **Source:** ProRes cut from the camera plate (`PRODUCTION\<SPOT>\<shot>\source\<shot>.mov`), never an AE render with effects. 24 fps frame for frame, N = s×24+1 frames (min 97), plate resolution, 16:9 with the plate's bars. Flow conforming is all OFF (0.1.23), so the source must be valid as delivered. Over 200 MB fails: cut with `py -I D:\Biedr\_tools\seedance_src.py <plate> <start> <N> <out_base>` (ProRes HQ → 422 → LT → H.264 under 190 MB). Don't turn on Oversize.
 - **Edit range only** (Weronika + Artem 2026-12-09 «де можеш - заощадь»): source = the edit range + a small margin, centred, shortest valid length. Note the start frame S; in AE the take starts at S/25 s.

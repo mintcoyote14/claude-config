@@ -5,8 +5,10 @@ metadata:
   node_type: memory
   type: feedback
   originSessionId: 3a4a1c69-2151-4102-bb00-52c902512ed7
-  modified: 2026-10-29T17:08:16.080Z
+  modified: 2026-12-22T01:03:26.216Z
 ---
+
+**Superseded for Biedronka 2027 stills in Orkan Flow (noted 2026-12-22):** there the default is Nano Banana (Artem 2026-12-14 evening, confirmed 12-19; D--Biedr memory `feedback-stills-model-nano-banana`, card `D:\Biedr\_tools\cards\shot_gen.md`). The text below is the Magnific rule of 2026-10-29.
 
 Стілки (перші/останні кадри, KV-кадри, лімбо, стенди) генерувати на **Seedream 5 Pro**: `mode: seedream-5-pro`, `resolution: 2k`, `aspectRatio: 16:9`, `numberOfGenerations: 2`. Вихід 2560×1440, в AE масштаб 75 %. Nano Banana Pro/2 не брати за замовчуванням. Старі записи в пам'яті, де модель проєкту Nano Banana (Charcuterie та ін.), застарілі для нових генерацій.
 
