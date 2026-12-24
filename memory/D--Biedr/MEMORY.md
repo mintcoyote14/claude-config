@@ -122,3 +122,11 @@
 - [2027 hands shot work to the branch](feedback-2027-hands-shot-work-to-branch.md) — pack choice, refs, shot idea = the branch, not 2027 (Artem 12-23)
 - [Branches sleep: updates doc](feedback-branches-sleep-updates-doc.md) — no messages to plansza branches; updates go to offers\branch_updates.md, read on waking (12-23)
 - [Plansza video → output + Approved VIDEO for the edit](plansza-video-to-edit-approved.md) — at once, no approval wait; change = new Vnn in output, overwrite the same file in Approved VIDEO (12-23)
+- [Plansza clothes: no outerwear](feedback-plansza-clothes-sweaters.md) — no coats/jackets on people, background and hand sleeve included, as in the spot (Agnieszka + Artem 12-23)
+- [AE: tidy the Project panel](feedback-ae-tidy-project-panel.md) — messy project = sort into folders at once, unasked; panel only, working copy only (12-23)
+- [No patch on moving pack video](feedback-no-patch-on-moving-pack-video.md) — hand-held pack moves → release the clean take, no overlay (Artem 12-23)
+- [Plansza = agency size](feedback-plansza-match-agency-size.md) — spot edit: video scale/position from the agency PSD, never flat 50 % (Artem 12-23)
+- [AE: switch projects on permission](feedback-ae-project-switch-on-permission.md) — work in the open project, ask before opening another; __MASTER = only the final comp (12-23)
+- [Spot comp name = all products](feedback-spot-comp-name-lists-products.md) — __MASTER comp name lists every offer in the spot; from DAIRY on, old ones not renamed (12-23)
+- [No keep-open reminders](feedback-no-keep-open-reminders.md) — work PC and Claude are never switched off; don't remind him (12-23)
+- [Artem away until 12-30](artem-vacation-until-20261230.md) — vacation till Wed 2026-12-30; MONTAGE 2027 takes updates from Fable, things needing his hand wait

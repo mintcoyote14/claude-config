@@ -17,3 +17,7 @@ The PNG's own position overlaps the card legal (cards end around y 1016), so SUP
 **Gap (Artem 2026-12-20):** «між основним легалом і аі має бути 1 рядок відступу» — one empty line (one line pitch, ~25 px for FuturaPT 9 pt) between the last line of the card legal and the AI line: AI text top = legal bottom + ~27 px. AI_LEGAL stays at 960,540 (text top 1005); last legal line top = 955 → MAKA 2-line legal top 930.
 
 **How to apply:** add layer `AI_LEGAL` (Sandstone, above the take, under or next to the card) to every price-card `_MASTER` comp before output; done 12-20 in MAKA and KAWA projects. Related: [[feedback-price-card-legal-readable]], [[feedback-price-card-fit-still-first]].
+
+**Wording changed (Artem 2026-12-23, agreed with the agency in Teams, confirmed by lawyers):** for 2027 there is ONE AI legal, the same in the spot and on the cards: «W materiale wykorzystano animację AI». It replaces «Obraz stworzony przy pomocy AI.» / «Animacja stworzona przy pomocy AI.» on every card, so a card that carries an older wording gets that line swapped, not kept.
+
+**In a spot edit (Artem 2026-12-23, «аі легал має бути спільний»):** ONE AI legal layer in the spot comp (`LEGAL_AI_COMMON`, on top of cards and plansze) serves the whole spot; the AI line inside the card comps is off. It runs the whole spot, first frame to last, no opacity keys («легал цілий спот триває, прибери ключі», 12-23). Old agency line stays masked out in the card.
