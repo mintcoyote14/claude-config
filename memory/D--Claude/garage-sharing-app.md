@@ -89,3 +89,7 @@ Released 2026-11-03 (user said "коміть і публікуй"): feedback bat
 - 2026-12-28 RELEASED (user: "Так, публікуй"): snowfall, switch in Profil → Wygląd. Site only: deployment c5fc203f (previous 31ae0c9b), bundle index-BzP7i_tv.js, rollback tag `live-before-snow`. Since the New Year release it stops by itself (1 Dec to end of Feb); no reminder needed.
 
 - 2026-12-28 RELEASED (user: "додай снігу дату завершення і публікуй"): New Year fireworks + confetti + greeting on Home, 31 Dec and 1 Jan by the phone clock, snow pauses then; snow season 1 Dec to end of Feb. Site only: deployment baf9ba95 (previous c5fc203f), bundle index-CL2X1s1R.js, rollback tag `live-before-new-year`. Preview build flag VITE_NEW_YEAR_PREVIEW=1 (never for the site).
+
+- 2026-12-29 RELEASED (user: "Так, публікуй"): threads under messages to the admin (user asked for them; still no neighbour-to-neighbour chat) and co-owners of a spot from the neighbour's card. Migration feedback_replies, notify v9, site deployment 902c202a (previous baf9ba95), bundle index-CRs_LWkH.js, tag `live-before-admin-replies`. Not yet seen: a real reply e-mail.
+
+- 2026-12-29 RELEASED (user: "Так, публікуй"): admin sees account e-mails (RPC admin_emails, admin only) and the inbox is split into current and folded settled messages. Site deployment 7aa56b29 (previous 902c202a), bundle index-DagQiNSJ.js, 13 migrations, tag `live-before-admin-emails`.
