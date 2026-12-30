@@ -15,6 +15,8 @@ Since 2026-12-16 (Artem: «розбили композиції в ае по ок
 - Every file goes into the shot's PRODUCTION folder (Artem 2026-12-10): work files (24 fps cuts, TECH renders, intermediate takes) → `source\`, refs → `source\ref\`, accepted takes → `genai\`.
 - Refs are read straight from their originals on X: (Artem 2026-12-10); only derived files (crops, padded packs, marked stills) are written into `source\ref\`.
 
+**Changed 2026-12-30:** new shot projects have no `AP` in the name; next free version only for a new round, after the producer got the shot and corrections came back («не кожна прям зміна, а глобальна зміна після того як ми віддали продюсеру і отримали поправки»); inside a round save in the same file, never over the delivered version; see [[feedback-offer-ae-project-names]]; existing `_AP_` files stay.
+
 **Why:** branches collided in shared projects; the shot folders are the delivery structure ([[delivery-rules-2027-shot-spot]]).
 
 **How to apply:** open only the shot's own project; take the AE slot first ([[feedback-ae-slot-lock]]).

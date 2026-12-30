@@ -47,7 +47,7 @@
 - [Edit timecodes](feedback-edit-timecodes.md) — seams and tech frames only outside EDIT IN-5..OUT+5
 - [Watch offline edits](feedback-watch-offline-edits.md) — edit_watch.py every morning and before every _out
 - [Pipeline scripts](pipeline-scripts.md) — take_in, import_take.jsx, release, shot_index, edit_watch, x_block (X: blocks for Artem), new_shot
-- [Per-shot AE projects](feedback-per-shot-ae-projects.md) — <shot>_AP_v001.aep in the shot's compo; files per shot
+- [Per-shot AE projects](feedback-per-shot-ae-projects.md) — new projects <shot>_vNNN.aep, no AP, next version only per correction round (12-30), in the shot's compo; files per shot
 - [AE slot = lock file](feedback-ae-slot-lock.md) — self-service ae_slot.txt; leave the project open
 - [AE takes on command](feedback-ae-takes-only-on-command.md) — takes into AE only when he says
 - [Take import checklist](feedback-ae-take-import-checklist.md) — X squeeze, masks/matte, stutter, check frames
@@ -130,3 +130,12 @@
 - [Spot comp name = all products](feedback-spot-comp-name-lists-products.md) — __MASTER comp name lists every offer in the spot; from DAIRY on, old ones not renamed (12-23)
 - [No keep-open reminders](feedback-no-keep-open-reminders.md) — work PC and Claude are never switched off; don't remind him (12-23)
 - [Artem away until 12-30](artem-vacation-until-20261230.md) — vacation till Wed 2026-12-30; MONTAGE 2027 takes updates from Fable, things needing his hand wait
+- [Offer AE project names](feedback-offer-ae-project-names.md) — no AP in plansza / spot-edit / shot projects (shots: next free _vNNN); plansza = new vNN on every change, spot = no new version (12-30)
+- [AE: 24 fps = interpret as 25](feedback-ae-24fps-as-25.md) — our imported files only, right after import; shots already in the edit are not touched (Artem 12-30)
+- [DPX = subfolder with comp name](feedback-dpx-subfolder-comp-name.md) — finals frames always in <spot folder>\<comp name>\ (Artem 12-30, rule)
+- [Legal fix = Convert to Editable Text](feedback-legal-convert-to-editable-text.md) — change only the words, keep the style; «Z kartą lub apką» strip = our animated comp (Artem 12-30)
+- [Render only changed frames](feedback-render-only-changed-frames.md) — part of a spot changed = rerender only that visible range of the DPX (Artem 12-30, rule)
+- [Spots: DPX only, no previews](feedback-spots-dpx-only-no-previews.md) — offer spots: we release and fix only DPX; previews = DI on the producers' request (Artem 12-30)
+- [All card stickers animated](feedback-all-card-stickers-animated.md) — static only: legal, date, price-card base with price / %; everything else = our animated version (Artem 12-30, rule)
+- [AI legal ends with a full stop](feedback-ai-legal-full-stop.md) — every new spot; old assembled ones stay; LEGAL_AI.png already has it, the copied text layer does not (Artem 12-30)
+- [WO 2027: no production branches](feedback-wo2027-no-production-branches.md) — offers only; board watcher only `--main wo`, no relaying production comments (Artem 12-30)
