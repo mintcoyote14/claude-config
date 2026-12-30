@@ -143,3 +143,7 @@ Finale stills "same frame, many ducks" (Magnific node "SH03 END same frame, many
 **29.12, preview v013 rendered** from event_v018 with FINAL_MIX: `_out\preview\HRCamp_MAIN_120s_preview_v013.mp4`, 2:00, checked (length, mix level, stills).
 
 **29.12, 22:28-22:45, last client edits, done in event_v018 (saved):** T43_HART_POLY ("raised for Come Back Alive Foundation × HART", 102.04), T44_FINALE_GLASS (112.2-120: HR CAMP 13 big white on glass, as wide as the 221 plate; 900 people white on glass; 221 and See you yellow). V6 blur, V8 matte (matte value 12), V9 title. Builder finale_glass_v12.jsx. Preview v014 rendered 29.12 (E:\EVENT\_out\preview), checked: only the two title spots differ from v013, sound identical. Brightness seam at 0:37 is accepted, do not raise it.
+
+**30.12, 09:28 client edit:** the "×" removed: "raised for Come Back Alive Foundation HART" (T45_HART_POLY). Working project is now event_v019.prproj; preview v015 is rendered from it. Artem: when reopening for a new edit, open the old project and save it as the next version first (or copy it), then edit.
+
+**30.12, 12:27 client edit:** two lines now: "€30,000 raised for Come Back Alive Foundation" / "HART – adaptive sports for wounded veterans" (T46_HART_POLY). Working project event_v020.prproj, preview v016 rendered.
