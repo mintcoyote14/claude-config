@@ -95,7 +95,7 @@
 - [Price cards: fit still first](feedback-price-card-fit-still-first.md) — still under the card in AE + frame check before any video
 - [Price cards: AE scale → outpaint](feedback-price-card-scale-then-outpaint.md) — pack too big: he scales the take under the card in AE, then fill the edges
 - [Branches: hand over at the end](feedback-branch-collect-handover-at-end.md) — collect rules/findings in the branch note, one handover to 2027 at the end
-- [Price cards: AI legal](feedback-price-card-ai-legal.md) — AI_LEGAL.png as the next line under the card legal, in every price-card comp
+- [Price cards: AI legal](feedback-price-card-ai-legal.md) — one common line «W materiale wykorzystano animację AI»; agency may still send the old one: check finals (12-30)
 - [Price-card base = KAWA](price-card-base-kawa.md) — KAWA AE project = base; agency card PSD only (own versions were pre-prod); card_zones/still_crop/offer_check/x_block tools
 - [TV safe zones sacred](feedback-tv-safe-zones.md) — nothing crosses the inner safe frame; AI_LEGAL fixed at 960,540; card legal moves up from it
 - [Account switch back-sync](account-switch-back-sync.md) — other Claude account logs in _tools\account_switch.md BACK-SYNC; read it first on return
@@ -111,11 +111,11 @@
 - [Plansza colour = spot edit](feedback-plansza-colour-matches-spot.md) — generated stills match the colour of the spot edit (frame of the newest spot mp4 as reference)
 - [Approved pipeline: no unasked tools](feedback-approved-pipeline-no-unasked-tools.md) — peer proposal is not a go; Photoshop tests only at night, never while Artem works there; ps_patch parked until he decides (12-22)
 - [Plansza: pack further, air](feedback-plansza-pack-further-air.md) — pack ~half the frame height, air on all sides, 4K, room for long legal / date / card / extra super; agency scales itself; gouda = good example
-- [Hand holds the pack = store](feedback-hand-holds-pack-in-store.md) — hand-held pack only in store shots, pomidor still is the example; home = on the table / top shot
+- [Hand holds the pack = store](feedback-hand-holds-pack-in-store.md) — hand-held pack only in store shots, pomidor still is the example; home = on the table / top shot; hand = POV from the bottom edge, never from the side (12-30)
 - [AE: save at once](feedback-ae-save-immediately.md) — a new AE project is saved to its place right after building, no asking
 - [Take shorthand 13-3](feedback-take-shorthand.md) — «13-3» or «13 3» = generation v13, take 3; use it back to him
 - [Plansza: reuse a good composition](feedback-plansza-reuse-good-composition.md) — take a picked still (gouda) as the layout example, describe it in words, rework for our product
-- [File names T1A + output per category](file-names-t1a-output-per-category.md) — RULE 12-23: STILL_/VIDEO_T1A_<KAMP>_<KAT>_<PRODUCT>_Vnn; 01_STYCZEN → T1; output\<KAMP_KAT>\<date>; edits in output\_MONTAZE
+- [File names T1A + output per category](file-names-t1a-output-per-category.md) — RULE 12-23: STILL_/VIDEO_T1A_<KAMP>_<KAT>_<PRODUCT>_Vnn; 01_STYCZEN → T1; output\<KAMP_KAT>\<date>; edits in output\2027\POZOSTALE\_MONTAZE (12-29)
 - [Green-sweater actress: no bag](feedback-swap-green-actress-no-bag.md) — swapping her = remove the crossbody strap and handbag too (Artem 12-23)
 - [Katalog tasks: folder links](feedback-katalog-task-folder-links.md) — done task = folder + file paths in `wynik` (sciezki is hidden at Gotowe)
 - [No generation from a generation](feedback-no-generation-from-generation.md) — still fix = new prompt on the clean plate, never the generated variant as input (12-23)
