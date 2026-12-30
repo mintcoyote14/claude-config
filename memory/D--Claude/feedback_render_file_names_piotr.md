@@ -29,3 +29,5 @@ Piotr Kłosowicz у Teams («Everyone», 24.11.2026 09:53, скрін від А�
 **Суфікс `_eng` Артем НЕ ставить** (24.11.2026): його рендери без субтитрів, субтитри додає потім DI, тому `_eng` це не його. Для Dairy назва `WIECEJ_DAIRY` (+ версія за потреби, наприклад `_v011`), аналогічно для інших спотів без `_eng`.
 
 **How to apply:** перед кожним `render.set_output` брати назву з нового списку без `_eng` (для Dairy: `WIECEJ_DAIRY`, суфікс версії/дати за потреби `_v011`, уточнити в Артема). Уже зроблені рендери (наприклад `WIECEJ_DAIRY_SUPPERS_v010.mp4`) не чіпати. Див. [[feedback-no-render-offers]].
+
+Biedronka 2027 (Piotr, Teams 2026-12-29; Artem 2026-12-30): final films, their frame sequences and emission files are named `BIEDR_<KAMPANIA>_<KATEGORIA>_T<n><A|B>_<PRODUKTY>_<seconds>`, e.g. `BIEDR_WIECEJ_MEAT_T1A_UDO_MIELONE_30`. The master comp in AE gets this name from the start. Existing comps and files are not renamed.
