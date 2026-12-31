@@ -13,7 +13,7 @@ One flat colour per thing that must be replaced, filled into the source video; t
 | YELLOW | the whole wall of glass-door fridges on the left | one fill for the area whose CONTENT is replaced (cold cuts) |
 
 Rules that held in the prompt:
-- Colours are LABELS ONLY, never clothes colours: the prompt states it and the AVOID list repeats it ("any mask colour left in the frame, clothes coloured like the masks"). The take must not keep any mask tint.
+- Colours are LABELS ONLY, never clothes colours: the prompt states it in REFERENCES. The take must not keep any mask tint.
 - Several mask colours coincide with the target clothes (green shirt, purple cardigan, blue-grey top), which is why the prompt says explicitly "labels, not clothes colours". Jędrzej's reason for choosing these colours is not documented.
 - One colour per person, plus one for each non-person area to replace. Anything not filled stays as the plate.
 - Fill what must change completely (the whole body incl. hair): more cover = better likeness transfer, fewer plate emotions survive (Jędrzej's own observation).
@@ -23,6 +23,8 @@ Rules that held in the prompt:
 Order of refs = `image 1..N` in the prompt: 1 fridge/shelf ref (cold-cuts photo), 2 daughter, 3 son, 4 father, 5 mother. Colour source video = `Video 1`.
 - Actor refs are sheets (face + full body). `Ola_PATELSKA_v2.png` is a 45° rotated sheet and still worked; an upright crop would be safer.
 - Keep the actor lines in the prompt tied to the ref ("the man from image 4: face, hair, ...") and add the outfit explicitly.
+
+> Section 3 is the old format (WHAT STAYS / STYLE / AVOID) and has rolled-up sleeves: an example of tying colours to people, not a text to copy. Use the generic template below it.
 
 ## 3. The prompt (verbatim, v1 as sent to Flow; one fix vs. Jędrzej: glasses "exactly as in image 2")
 Preset `seedance-2-5-reference` (edit mode, source-video = colour roto). Snippet: `D:\Biedr\_tools\snippets\WIECEJ_CHARCUTERIE_char0150_v1.json`.
@@ -51,16 +53,24 @@ AVOID: any store logos or signs of other supermarket chains (no Lidl, no other b
 No scene cuts throughout, one continuous shot.
 ```
 
-### Generic template (slots in CAPS)
+### Generic template (slots in CAPS; current prompt format since 2026-12-23, at most 300 words)
 ```
-EDIT Video 1. This is a SETTING. Keep the camera move, framing, lens and timing of Video 1 exactly; every person walks and moves exactly as in Video 1.
-If Video 1 has colour masks, they are only labels for who is who, never colours of clothes: COLOUR1 = WHO1, COLOUR2 = WHO2, ... COLOURn = AREA (e.g. the wall of fridges). The content under each mask is replaced completely; no mask colour or tint may remain.
-1) AREA: what it contains in every frame, same products on the same shelves, no morphing, same structure/perspective as Video 1. Forbidden content: ...
-2..n) WHO = the person from image K: face, hair, age; outfit item by item; what they do "exactly like WHO in Video 1"; emotion/looking direction; what they must NOT carry.
-WHAT STAYS EXACTLY THE SAME: ...
-STYLE: ...
-AVOID: any mask colour left in the frame, clothes coloured like the masks, ...
-No scene cuts throughout, one continuous shot.
+EDIT Video 1: change the colour-masked people and areas to the ones below. Modify only the masked regions; leave everything else in Video 1 unchanged.
+
+REFERENCES
+Video 1 = the sole editing master: it defines the place, the action, the framing, the camera movement and the timing. Its flat colours are labels for who is who, not colours of clothes.
+Image K = WHO (only the person, not the background).
+
+CHANGE
+COLOUR1 becomes WHO1 from Image K: OUTFIT item by item, long sleeves; what the hands hold.
+COLOURn becomes AREA: what it contains in every frame, the same products on the same shelves.
+Each new person takes over every appearance, movement, occlusion and exit of the masked one, with the same timing, path and speed. Every mask is replaced completely, in natural colours.
+
+FRAMING
+(the block from shot_gen.md, unchanged)
+
+KEEP AS IN VIDEO 1
+UNMASKED THINGS one by one, the light, colour and grain, every movement at the same speed, one continuous shot.
 ```
 
 ## 4. What worked / what to watch (v1 result, 4K take CHARC_0150_4k_v1)
@@ -68,7 +78,7 @@ No scene cuts throughout, one continuous shot.
 - Despite "NO bag, no handbag, no strap" the mother carries a woven bag on the hip (frame 72): a negative in the person line is not enough; either say "both hands free, her left hip bare" or run a short edit pass on that take.
 - Daughter's glasses: the prompt said "pink", the ref has red-brown frames: always say "exactly as in image N" instead of a colour.
 - The AI also fills the plate's black pillarbox bars (take is full 16:9): geometry vs plate needs an X-scale (+1 % here, was +2.2 %/+3.8 % on the old take). Say in the prompt if the bars must be kept.
-- The take is ~4-6 levels brighter than the previous one: grade in AE.
+- The take is ~4-6 levels brighter than the previous one: Artem grades it in AE.
 - Source files of this setup: refs in `...\char0150\source\ref\`, colour roto in `...\char0150\source\char0150_proxy\`, our cut of it `char0150_kolor_src4K_24fps_f015_97fr.mp4` (cut done the standard way).
 
 ## 5. Suggested skill/memory changes (main session decides)

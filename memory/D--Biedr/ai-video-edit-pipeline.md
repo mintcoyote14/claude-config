@@ -22,4 +22,4 @@ Refs: few (2–3), the most accurate, best-quality images, matched to what the s
 
 **Why:** the 24→25 trick keeps the take 1:1 with the plate; Flow is the studio's tool with accounting.
 
-**How to apply:** load skill `ai-video-edit` (source `D:\Claude\skills\ai-video-edit`, junction in `~/.claude/skills`). Related: [[orkan-flow-app]], [[feedback-one-version-per-spot]], [[feedback-ae-edit-project-only-ours]].
+**How to apply:** load skill `ai-video-edit` (source `D:\Claude\skills\ai-video-edit`, junction in `~/.claude/skills`). Related: [[orkan-flow-app]], [[feedback-offer-ae-project-names]], [[feedback-ae-edit-project-only-ours]].

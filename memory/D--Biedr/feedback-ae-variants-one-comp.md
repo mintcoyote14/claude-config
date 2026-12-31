@@ -12,4 +12,4 @@ When trying a new still or video take under the price card in After Effects, add
 
 **Why:** Artem (2026-12-01): "можна просто поставити різні варіанти одним над одним в одній композиції, не треба багато цих композицій".
 
-**How to apply:** copy layers (copyToComp) so his effects (Levels, Selective Color, grain) come along; one comp per product. Related: [[feedback-colour-in-ae-artem]], [[feedback-one-version-per-spot]].
+**How to apply:** copy layers (copyToComp) so his effects (Levels, Selective Color, grain) come along; one comp per product. Related: [[feedback-colour-in-ae-artem]], [[feedback-offer-ae-project-names]].

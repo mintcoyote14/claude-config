@@ -20,4 +20,4 @@ Nesting changes pixels by ≤2/255 (16 bpc rounding), visually identical.
 **Start them myself** (Artem 2026-12-08: «технічні рендери сам пускай»): queue the TECH item and call `render.start` without asking; releases to `output\` still follow the normal rule (only on «випусти» / his word). Before starting, set the item's time span to the full comp (`timeSpanStart=0`, `timeSpanDuration=comp.duration`): the default follows the comp's work area (2026-12-08 a TECH render came out 94 fr instead of 144 because comp 10 has Artem's EDIT work area). Check the frame count after.
 
 **Why:** in the render queue Artem must see at a glance which items are releases and which are technical.
-**How to apply:** every render that is not a release. Related: [[feedback-ae-edit-project-only-ours]], [[output-folders-2027]], [[feedback-keep-render-queue]].
+**How to apply:** every render that is not a release. Related: [[feedback-ae-edit-project-only-ours]], [[file-names-t1a-output-per-category]], [[feedback-keep-render-queue]].

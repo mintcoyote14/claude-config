@@ -20,4 +20,4 @@ Rules from the team chat of 2026-12-09 21:35–23:00 + 12-10 08:41 (Piotr Kłoso
 - groc numbering ≠ our comp numbers. Matched by timecode: A006C010 (our 14) = groc0110, A006C005 (12) = groc0090, A005C054 (18) = groc0150, A005C038 (19) = groc0160. A005C032 (13) has no TC match (check before use).
 
 **Why:** this replaces the earlier delivery path. Until 12-19 the labels/4K stage was deferred until client acceptance; that waiting is cancelled (see the two-stage bullet).
-**How to apply:** read source from PRODUCTION, write ProRes into _out\SHOT_SPOT only after explicit OK (it overwrites a shared file on X:), preview to output. See [[output-folders-2027]], [[feedback-seedance-gen-route]].
+**How to apply:** read source from PRODUCTION, write ProRes into _out\SHOT_SPOT only after explicit OK (it overwrites a shared file on X:), preview to output. See [[file-names-t1a-output-per-category]], [[feedback-seedance-gen-route]].

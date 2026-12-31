@@ -12,4 +12,4 @@ When Artem sends a new task while another is in progress (e.g. "перепиши
 
 **Why:** Artem (2026-12-01): "якщо я даю тобі нове завдання, став його в чергу" — I had held back the dorsz prompt after "спочатку пструг" and only promised it for later.
 
-**How to apply:** "спочатку X" = reorder, not cancel. After finishing X, immediately continue with the next queued item. Related: [[orka-katalog-naming]], [[feedback-flow-nodes-merge]].
+**How to apply:** "спочатку X" = reorder, not cancel. After finishing X, immediately continue with the next queued item. Related: [[orka-katalog-naming]], [[orkan-flow-app]].

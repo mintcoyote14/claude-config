@@ -1,6 +1,6 @@
 ---
 name: feedback-price-card-ai-legal
-description: "Every price-card shot gets the AI legal line «Animacja stworzona przy pomocy AI.» as the next line under the card's legal"
+description: "One AI legal «W materiale wykorzystano animację AI.» for spot and cards; full stop in every new spot; check what the agency sends"
 metadata:
   node_type: memory
   type: feedback
@@ -20,6 +20,12 @@ The PNG's own position overlaps the card legal (cards end around y 1016), so SUP
 
 **Wording changed (Artem 2026-12-23, agreed with the agency in Teams, confirmed by lawyers):** for 2027 there is ONE AI legal, the same in the spot and on the cards: «W materiale wykorzystano animację AI». It replaces «Obraz stworzony przy pomocy AI.» / «Animacja stworzona przy pomocy AI.» on every card, so a card that carries an older wording gets that line swapped, not kept.
 
-**In a spot edit (Artem 2026-12-23, «аі легал має бути спільний»):** ONE AI legal layer in the spot comp (`LEGAL_AI_COMMON`, on top of cards and plansze) serves the whole spot; the AI line inside the card comps is off. It runs the whole spot, first frame to last, no opacity keys («легал цілий спот триває, прибери ключі», 12-23). Old agency line stays masked out in the card.
+**In a spot edit (Artem 2026-12-23, «аі легал має бути спільний»):** ONE AI legal layer in the spot comp (`LEGAL_AI_COMMON`, on top of cards and plansze) serves the spot; the AI line inside the card comps is off. TIMING, 2026-12-31 15:34 (producer Weronika, Artem: «перероби своє правило про аі легал під це»): first 5 s of the spot + every plansza + 5 s at the end, not counting the part where the couple goes into blur; at the end it fades out on opacity before the end animation (flying title «i dużo więcej», then blur) starts, Artem: «щоб не зачепити анімації». Replaces both «no legal on the last shot» and «whole spot». Only F&V T1B and spots assembled from then on; the other spots are not changed. Old agency line stays masked out in the card.
 
 **Artem 2026-12-30:** the common line is agreed, but the agency sometimes still sends the old one (normal for them): check the legal on what arrives and on the finals, do not trust the delivery. PNG with the new line: `X:\BiedronkaMojaMaWiecej2027_233050\vfx\assets\Skrypty\LEGAL_AI.png` (1920x1080, 960,540); the 2026 `AI_LEGAL.png` has the old wording.
+
+**Full stop (merged from feedback-ai-legal-full-stop):**
+AI legal in every NEW spot ends with a full stop: «W materiale wykorzystano animację AI.» (Artem 12-30). Already assembled spots stay as they are. `vfx\assets\Skrypty\LEGAL_AI.png` (12-29 17:05) already has it; the text layer LEGAL_AI_COMMON copied from older spots does NOT: check and add it. A PNG without it = a corrected copy, never the original overwritten.
+
+**Why:** Mateusz (producer) asked for it in MIX T1A; Artem made it the rule for the next spots.
+**How to apply:** when assembling a spot, read the end of the AI line on a rendered frame. Related: [[feedback-price-card-ai-legal]].

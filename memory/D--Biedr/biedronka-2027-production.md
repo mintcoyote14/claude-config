@@ -27,7 +27,7 @@ Source clips found by matching the frames to the shoot catalog (`D:\Biedr\_tmp\m
 **Pipeline per shot (Artem's rows):**
 1. Read the row → kind of work: live shot with actor/product swap (→ [[ai-video-edit-pipeline]], source clip from NR UJECIA) or FULL AI (→ Flow generation from the stillomatic frame, skill `orkan-flow`).
 2. Refs: actor photos (AKTORZY\<NAME>), wizki from `vfx\assets\PRODUKTY\WIZKI_PNG_PSD` (number/brand from WIZKA or the client note), shoot stills catalog.
-3. Snippets (each with `"shot": "<id>"` from `_tools\production_shots.json`; Artem works from `localhost:8766/work`, tests sit only in its TESTY category — his wish 2026-12-07) on the Flow board → Artem picks → ★ into `vfx\shots\2027\<KAMPANIA>\<KATEGORIA>\<MIESIAC>\genai` with KROPKA names; video into AE, render to `output\<WIECEJ|MOJA_MA>\<SPOT>\<YYYYMMDD>` ([[output-folders-2027]]).
+3. Snippets (each with `"shot": "<id>"` from `_tools\production_shots.json`; Artem works from `localhost:8766/work`, tests sit only in its TESTY category — his wish 2026-12-07) on the Flow board → Artem picks → ★ into `vfx\shots\2027\<KAMPANIA>\<KATEGORIA>\<MIESIAC>\genai` with KROPKA names; video into AE, render to `output\<WIECEJ|MOJA_MA>\<SPOT>\<YYYYMMDD>` ([[file-names-t1a-output-per-category]]).
 4. On his command: KROPKA task status + paths ([[feedback-kropka-write-on-command]]); tell him what to change in the breakdown STATUS (Weronika's file — never edit).
 
 **Why:** Artem wants me to carry the technical side (reading the breakdown, tasks in KROPKA, naming, files, updates) so he only does the creative part.

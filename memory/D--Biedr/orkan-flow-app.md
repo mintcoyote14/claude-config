@@ -1,6 +1,6 @@
 ---
 name: orkan-flow-app
-description: "Orkan-x Flow (Bartek's node app, .ofl docs): installed 0.1.23 (12-18), all conforming OFF, doc AP_003.ofl, 4K queue, 24 h download window; workflow in skill orkan-flow"
+description: "Orkan-x Flow 0.1.27: how sessions work with it now (CLI + skill), what only Artem clicks, job records, standing habits"
 metadata:
   node_type: memory
   type: reference
@@ -8,14 +8,16 @@ metadata:
   modified: 2026-12-19T14:22:33.958Z
 ---
 
-"Orkan" = **Orkan-x Flow**, the studio's Electron node-canvas app (developer Bartek Dąbkowski), installed at `%LOCALAPPDATA%\Programs\orkan-x-flow`, installers in `X:\3d_storage\orkan-flow\releases`. Documents `.ofl` (gzip JSON); never edit an open .ofl. The central config `X:\3d_storage\orkan-flow\config\config-main-v2.json` holds credentials: never read it.
+"Orkan" = **Orkan-x Flow**, the studio's Electron node app (developer Bartek Dąbkowski), installed at `%LOCALAPPDATA%\Programs\orkan-x-flow`, installers in `X:\3d_storage\orkan-flow\releases` (Artem installs). Documents `.ofl`: never edit the file. The central config `X:\3d_storage\orkan-flow\config` holds credentials: never read it.
 
-- Workflow (snippet → Flow board `localhost:8766/work` → Artem copies and pastes into Flow, runs Generate → takes): skill `orkan-flow` (source `D:\Claude\skills\orkan-flow`). Board and snippets live in `D:\Biedr\_tools` ([[flow-tools-on-d]]).
-- Current doc: `X:\BiedronkaMojaMaWiecej2027_233050\production\PROJEKT_ORKAN\GRUDZIEN\AP_003.ofl` (since 12-17); new snippets take `doc` from the board settings.
-- Job records: `%APPDATA%\orkan-flow\jobs\<id>\job.json` (sourceName = gen node, state, outputs). Don't delete the jobs folder by hand (Bartek 12-18).
-- **0.1.23 (12-18):** Artem switched OFF every conform option (Seedance Edit Conforming: Oversize, Timing, Aspect; auto-conform references; Copy to TEMP). Flow sends sources as they are and only reports inputs over the limits; the draft-finalize fix is in.
-- 4K jobs queue at BytePlus with a priority (0.1.21). Results, drafts included, must be downloaded within 24 h; Flow resumes pending jobs after a restart, so reopen it within that window. Finalize refuses a too-old draft.
-- New/Open opens the doc in the current editor (12-17); the arrow opens a new editor. Old background windows caused the AP_002 "Save failed / EBUSY" lock.
-- Flow MCP: Bartek is building it. Ask about it when the time comes, don't push. Until then our bridge stays read-only towards Flow (no .ofl edits, no config, no direct provider calls). Our notes for Bartek: `D:\Biedr\UWAGI_Flow_dla_Bartka.md` (Artem passes them on).
+- **How we work with it (since 12-23, CLI 0.1.27 on 12-30):** skill `orkan-flow` (source `D:\Claude\skills\orkan-flow`) and `D:\Biedr\_tools\flow_cli.py`. A session puts its node set on its page; the old «snippet → Artem copies and pastes» route and the paste-position logic are gone.
+- **Artem's clicks only:** Generate / Regenerate, Finalize, Save, Approve, open in Flow. No session starts a generation, drafts included (Artem 12-30).
+- **Job records:** `%APPDATA%\orkan-flow\jobs\<id>\job.json` (sourceName = gen node, state, outputs). Read only, never clean the folder (Bartek 12-18). The finalize job is named «Finalize Draft» and links to its draft by `plan.context.draftTaskId`.
+- **Settings:** every conform option OFF (Artem, 0.1.23). Results, drafts included, must be downloaded within 24 h; Flow resumes pending jobs after a restart.
+- **Document:** take it from the shot record / board settings, never from an old snippet (12-15: nodes landed in an old document). Production `AP_00x.ofl`, offers `AP_OFERTY_W<NN>.ofl`.
+- **Pending set = same version (Artem 2026-11-30):** while vN has not been generated, new fixes go into that same vN; vN+1 only after vN ran.
+- **He runs and re-runs nodes himself (12-15/12-16):** read the state (`flow_cli.py state`, job records) before answering; never ask whether he will run a node; tell him about new takes and failures unasked. A take he deleted is gone: do not link or copy it.
+- **No assets talk (Artem 12-07):** do not raise Flow assets or the BytePlus «real person» rejection unless a job fails with that error.
+- Notes for Bartek go through Artem.
 
-Related: [[feedback-seedance-gen-route]], [[feedback-check-flow-jobs-first]].
+Related: [[flow-tools-on-d]], [[feedback-seedance-gen-route]], [[feedback-snippet-batch-one]].

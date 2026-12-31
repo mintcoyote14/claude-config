@@ -24,4 +24,4 @@ Route for every Seedance edit (Artem 2026-12-18 evening «Так, поверта
 
 **Why:** after Bartek's conform fix the finalize is sharper than direct 4K (home0200 test, 12-18); drafts are cheap tries; edit range saves generation; reframed takes can't go over the plate.
 
-**How to apply:** every Seedance edit snippet. Related: [[feedback-flow-nodes-merge]], [[mannequin-route-faces]], [[feedback-no-i2v-exact-frame]], [[orkan-flow-app]].
+**How to apply:** every Seedance edit snippet. Related: [[orkan-flow-app]], [[mannequin-route-faces]], [[feedback-no-i2v-exact-frame]], [[orkan-flow-app]].

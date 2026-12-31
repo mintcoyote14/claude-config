@@ -1,13 +1,7 @@
 - [Biedronka LAB stillomatic](biedronka-lab-stillomatic.md) — LAB/granola stillomatic (Nov 2026) paths
-- [Magnific board layout](magnific-board-layout-preference.md) — column per spot, List right, 3 gens, no cost talk; refs + result wired on the board
-- [Magnific boards AP NN](magnific-boards-ap-numbering.md) — boards named "AP NN <shot codes>" (AP 03 froz0090)
-- [Magnific: run on command](feedback-magnific-run-on-command.md) — build nodes freely; spaces_run only on his command per node
-- [Orkan-x Flow app](orkan-flow-app.md) — 0.1.23, conforming OFF, doc AP_003.ofl
-- [Flow tools on D:](flow-tools-on-d.md) — board, snippets, shot records only in D:\Biedr\_tools
-- [Flow board](feedback-flow-board.md) — writes via board_lock.py; a record per shot; he opens it
-- [Merge pending Flow nodes](feedback-flow-nodes-merge.md) — un-generated vN takes new fixes
-- [Flow paste position](feedback-flow-paste-right.md) — stacks under the right-most generator
-- [Check Flow jobs first](feedback-check-flow-jobs-first.md) — he runs nodes himself; read jobs, report new takes unasked
+- [Magnific boards (legacy)](magnific-board-layout-preference.md) — Biedronka is on Flow; layout, AP NN names, spaces_run only on his command
+- [Orkan-x Flow app](orkan-flow-app.md) — 0.1.27; CLI + skill; Generate/Finalize are his clicks; jobs read-only; standing habits
+- [Flow tools on D:](flow-tools-on-d.md) — board, tools, shot records only in D:\Biedr\_tools; one board; writes via board_lock
 - [Push log + board status](feedback-push-log-and-board-status.md) — W-NNN after push/pull; snippet steps, ae path current
 - [Seedance gen route](feedback-seedance-gen-route.md) — plate ProRes, edit range, 480p draft → 4K, FRAMING
 - [Mannequin route](mannequin-route-faces.md) — plate face/pack sticks: pass 1 blank mannequin, pass 2 actor or product
@@ -17,19 +11,18 @@
 - [No product colour in Seedance](feedback-seedance-no-product-colour.md) — recolours the whole frame
 - [Seedance stutter](seedance-stutter-byteplus-smoothness.md) — no stutter allowed; local check; BytePlus repair only full-AI
 - [Stills: Nano Banana](feedback-stills-model-nano-banana.md) — Nano Banana default; GPT Image only on his request
-- [Magenta watch + AE grading](feedback-colour-in-ae-artem.md) — measure every Nano Banana take for magenta before showing/releasing; no colour fx in his comps
+- [Magenta watch + AE grading](feedback-colour-in-ae-artem.md) — measure every Nano Banana take for magenta; no colour fx in his comps
 - [Packshot rules 2027](packshot-rules-2027.md) — Darya designs packshots, we animate; older packshot rules
 - [Packshots from film footage](packshots-from-film-footage.md) — Piotr 12-21: footage first, photos only colour-matched; no time for grading
 - [Sheets: hand on white](feedback-sheet-hand-panel.md) — every product sheet has a hand holding the product on white
 - [No food styling ref](feedback-no-foodstyling-ref.md) — no FOODSTYLING_TROUT ref in piekarnik stills
-- [Label fix = 1:1 crop](feedback-label-fix-1to1-crop.md) — garbled label: Castorama 1:1 crop fix on that label only; plansza: check logos + small print before the agency, always patch what drifted (12-22)
+- [Label fix = 1:1 crop](feedback-label-fix-1to1-crop.md) — garbled label: 1:1 crop fix on that label only; check logos + small print
 - [Packs: change only listed](feedback-packs-labels-change-only-listed.md) — change only what the breakdown names
 - [Store photos = loose guide](feedback-store-photos-loose-guide.md) — look/filling only; shelves, light, grade from the plate
-- [SUPER CENA tags](price-tags-super-cena-2027.md) — readable close-up prices → SUPER CENA; look = Fussini clip (2026 MP4_KREACJA); scope and method
+- [SUPER CENA tags](price-tags-super-cena-2027.md) — readable close-up prices → SUPER CENA; look = Fussini clip
 - [Piotr review rules](review-rules-piotr-20261211.md) — 95 % vs grading source, readable labels, alternatives OK
-- [Actor refs: long sleeves](feedback-actor-refs-long-sleeves.md) — swapped people always long sleeves (client 12-21); AKTORZY refs covered arms / face crops
-- [Table wizka → 2026 planches](feedback-wizka-check-2026-planches.md) — «wizka T41A» = PricesOnGoing2026 …\NISKIE_CENY\W41; check there
-- [Wizki base](wizki-base-by-company.md) — PRODUKTY\WIZKI_PNG_PSD by company: first source for pack refs; offers: table column N first («wizka T41A» = 2026 Plansze_Do_Spotu\NISKIE_CENY|FRESH\W41)
+- [Actor refs: long sleeves](feedback-actor-refs-long-sleeves.md) — swapped people always long sleeves (client 12-21)
+- [Wizki base](wizki-base-by-company.md) — WIZKI_PNG_PSD first for pack refs; offers: table column N; «wizka T41A» = 2026 W41, two packs
 - [FISH wizki](fish-wizki-client-folder.md) — shrimp client\WIECEJ\WIZKI_FISH, salmon MARINERO; never delete a pasted ref
 - [Shoot catalog 11-29](shoot-20261129-reference-catalog.md) — 995 camera stills + CC examples
 - [On-set catalog 12-09](on-set-refs-catalog-20261209.md) — 1464 categorised on-set photos
@@ -39,15 +32,13 @@
 - [Frames first](workflow-frames-first-2027.md) — product/aisle approved on stills; actors straight to video
 - [Delivery rules](delivery-rules-2027-shot-spot.md) — source in PRODUCTION, ProRes to _out\SHOT_SPOT; Artem approves, no waiting for client OK
 - [fish0060 = _out fish0070](fish0060-breakdown-vs-out-name.md) — render krewetki _out as fish0070.mov
-- [Output folders](output-folders-2027.md) — CHANGED 12-23: one folder per category output\<WIECEJ_DAIRY|MOJA_GROCERIES|…>\<today>\ (no _B versions), 15 Mbps; date folders via x_block
-- [Render words](feedback-vypusty-render.md) — _out always overwritten; shot previews NO versions: overwrite with _out, next day new date folder (12-21); «випусти»/«надпиши» only for other renders
-- [One version per spot](feedback-one-version-per-spot.md) — fixes overwrite the same .aep/render
-- [Keep the render queue](feedback-keep-render-queue.md) — never clear the queue, except broken items (output folder gone); no backup when told to overwrite
+- [Render words](feedback-vypusty-render.md) — _out always overwritten; shot previews no versions; «випусти»/«надпиши» for other renders
+- [Keep the render queue](feedback-keep-render-queue.md) — never clear the queue, except items whose output folder is gone
 - [_out timecodes](feedback-out-timecodes.md) — comp start TC = plate TC; ffprobe TC + frames after every _out
 - [Edit timecodes](feedback-edit-timecodes.md) — seams and tech frames only outside EDIT IN-5..OUT+5
 - [Watch offline edits](feedback-watch-offline-edits.md) — edit_watch.py every morning and before every _out
-- [Pipeline scripts](pipeline-scripts.md) — take_in, import_take.jsx, release, shot_index, edit_watch, x_block (X: blocks for Artem), new_shot
-- [Per-shot AE projects](feedback-per-shot-ae-projects.md) — new projects <shot>_vNNN.aep, no AP, next version only per correction round (12-30), in the shot's compo; files per shot
+- [Pipeline scripts](pipeline-scripts.md) — take_in, import_take, release, shot_index, edit_watch, x_block, new_shot
+- [Per-shot AE projects](feedback-per-shot-ae-projects.md) — <shot>_vNNN.aep in the shot's compo, no AP; new version per correction round
 - [AE slot = lock file](feedback-ae-slot-lock.md) — self-service ae_slot.txt; leave the project open
 - [AE takes on command](feedback-ae-takes-only-on-command.md) — takes into AE only when he says
 - [Take import checklist](feedback-ae-take-import-checklist.md) — X squeeze, masks/matte, stutter, check frames
@@ -61,81 +52,85 @@
 - [AE undo mismatch](feedback-ae-undo-mismatch.md) — no save/open/render in eval.run; purge undo silently
 - [AE open on dirty Untitled](feedback-ae-open-dirty-untitled.md) — save the empty project to D: before opening
 - [PSD handed to Artem](feedback-psd-artem-edits.md) — never overwrite it; fixes into his placeholder
-- [AE MCP fork](ae-mcp-fork-dirty-patch.md) — patched fork; resident agent, hook restarts it, push launch switched off (12-20); re-patch / re-install on upgrade
+- [AE MCP fork](ae-mcp-fork-dirty-patch.md) — patched fork, resident agent; re-patch on upgrade
 - [AE MCP Status panel](ae-mcp-status-panel.md) — status panel, guard, AE queue hook
 - [Session structure](feedback-branch-hierarchy.md) — 2027 starts one shot session per task; branch_comm_rules.md
-- [Propose optimizations](feedback-watch-process-optimize.md) — Fable pipeline-review session watches + optimizes all his work; one morning check a day (cron, re-create if lost); PCs never sleep
+- [Pipeline session role](feedback-watch-process-optimize.md) — optimize into docs and scripts, check credit cost; no background tasks; PCs never sleep
 - [One shot at a time](feedback-one-shot-at-a-time.md) — finish a shot's passes before the next one
 - [Queue new tasks](feedback-task-queue.md) — new task mid-work goes in the queue; deliver it unasked
 - [KROPKA = ORKA Katalog](orka-katalog-naming.md) — Artur's Katalog v07, katalog_read.py; never write its csv
 - [KROPKA writes on command](feedback-kropka-write-on-command.md) — preview, discuss, write only after his OK
 - [OneDrive mirror](onedrive-mirror-pipeline.md) — push/pull only on his words; sync_protocol.md
-- [Drives X: / D:](feedback-drives-x-d.md) — work ON X: (shot source\, source\ref\); no D: paths in Flow snippets (12-21); D: scratch only; no extra X: folders
+- [Drives X: / D:](feedback-drives-x-d.md) — work on X: (shot source\, ref\); D: scratch only; no extra X: folders
 - [autoMode via clipboard](automode-rules-clipboard-method.md) — whole validated settings.json, he pastes it
 - [Claude org policy](claude-org-policy.md) — managed policy; check CHANGES.log mornings
-- [Chat style](feedback-chat-style.md) — «ти», «планша / планші / планш» (never «плансз»), English VFX terms, full paths, only what was done; 12-23: 1–4 lines, no how-to for Flow/board/snippets, read `D:\Biedr\_tools\cards\reply_style.md`
-- [Folder links clickable](feedback-folder-links-clickable.md) — every folder/file mention = markdown link with full path (right-click → Explorer)
-- [No assets talk](feedback-no-assets-talk.md) — don't raise Flow assets / real-person filter
-- [Shot names = camera clip](feedback-shot-names-camera-clip.md) — new shot folders/records/proxy/AE project named by the camera clip (A032C004_261217PU), never ask Artem for a code; folder = _shotcode copy via new_shot.py
-- [Role cards](role-cards-2027.md) — shot briefs from D:\Biedr\_tools\cards\shot_brief.md; Artem's 8 decisions (4K finalize everywhere, previews 1920x1080, wait+ask on others' AE projects, notes in _tools\notes); old docs in _tools\_archive
-- [Seedance: no conflicting refs](feedback-seedance-no-conflicting-refs.md) — one object = one ref; ONE approved still per edit (two stills of different frames distort); stills with other labels cause morphing
-- [Seedance add-person reframes](seedance-add-person-reframes.md) — A032C004 left take moved the man, x1.23, used full frame
-- [Stutter = conform first](feedback-stutter-conform-first.md) — «błąd płynności» shots: 25 fps 1:1 plate conform before other fixes; rule in cards\shot_tech.md Takes
-- [Magnific connector: account-wide](feedback-magnific-connector-stays-on.md) — he turns it on at home; off at work only on his word
-- [Find shots in the edit](feedback-find-shots-in-edit.md) — unknown shot: edit mp4 contact sheet (burned-in clip/TC) or Artur's Katalog; spot labels can be wrong
-- [D: cleanup after X: copy](feedback-d-cleanup-after-x-copy.md) — branches delete own D: copies once on X: with MD5 match; keep backups/snippet refs
-- [Weekly offers 2027](weekly-offers-2027-branches.md) — WO 2027 controls; one branch per product and stage on board 8766 (week branches + board 8767 paused 12-21); not via 2027; output vfx\shots\2027
+- [Chat style](feedback-chat-style.md) — «ти», 1–4 lines, «планша», paths as clickable links; cards\reply_style.md
+- [Shot names = camera clip](feedback-shot-names-camera-clip.md) — new shots named by the camera clip; folder via new_shot.py
+- [Role cards](role-cards-2027.md) — cards in _tools\cards; Artem's 8 decisions (4K finalize, 1080 previews…)
+- [Seedance: no conflicting refs](feedback-seedance-no-conflicting-refs.md) — one object = one ref; one approved still per edit
+- [Seedance add-person reframes](seedance-add-person-reframes.md) — added person can move others / reframe; check against the plate
+- [Stutter = conform first](feedback-stutter-conform-first.md) — «błąd płynności»: 25 fps 1:1 plate conform before other fixes
+- [Magnific connector: account-wide](feedback-magnific-connector-stays-on.md) — he uses it at home; switch off at work only on his word
+- [Find shots in the edit](feedback-find-shots-in-edit.md) — unknown shot: edit mp4 contact sheet or Artur's Katalog
+- [D: cleanup after X: copy](feedback-d-cleanup-after-x-copy.md) — delete own D: copies once on X: with MD5 match
+- [Weekly offers 2027](weekly-offers-2027-branches.md) — WO 2027 controls; one branch per product and stage; output vfx\shots\2027
 - [WO 2027: milestones only](feedback-wo2027-milestones-only.md) — branches log milestones in offers\plansza_status.md; no reading branch details
 - [Flow batch](feedback-snippet-batch-one.md) — stills batchCount 3, video drafts 1; never raise video on my own
-- [New pipeline pieces → Fable](feedback-pipeline-pieces-to-fable.md) — only the main 2027 sessions tell Fable about new workflow/tool/rule sets; shot branches never message Fable
-- [Weekly offers 2027 = new pipeline](weekly-offers-2027-new-pipeline.md) — new project on Artur's Katalog: generated shots with price cards, not the live-action shot pipeline; 2026 skill = technique only; order (12-22): still → agency approves → animation at once, no waiting for the card; accepted files in genai\Approved STILL / Approved VIDEO
-- [PSD = Retain Layer Sizes](feedback-psd-import-retain-layer-sizes.md) — every PSD into AE as Composition - Retain Layer Sizes (COMP_CROPPED_LAYERS)
-- [Price-card legal readable](feedback-price-card-legal-readable.md) — check legal before export; blurred dark shape 50 % under it on light bg
-- [Price cards: static camera](feedback-price-card-static-camera.md) — every plansza video locked-off; living scene at normal speed, NOT slow-mo (12-23): shoppers walk/pick, at home someone takes food/drink; pack front to camera
+- [New pipeline pieces → pipeline session](feedback-pipeline-pieces-to-fable.md) — only the main sessions report them; shot branches never
+- [Weekly offers 2027 = new pipeline](weekly-offers-2027-new-pipeline.md) — generated shots with price cards on Artur's Katalog; still → agency OK → animation
+- [PSD = Retain Layer Sizes](feedback-psd-import-retain-layer-sizes.md) — every PSD into AE as COMP_CROPPED_LAYERS
+- [Price-card legal readable](feedback-price-card-legal-readable.md) — check legal before export; blurred dark shape under it on light bg
+- [Price cards: static camera](feedback-price-card-static-camera.md) — locked-off camera, living scene at normal speed, pack front to camera
 - [Price cards: fit still first](feedback-price-card-fit-still-first.md) — still under the card in AE + frame check before any video
 - [Price cards: AE scale → outpaint](feedback-price-card-scale-then-outpaint.md) — pack too big: he scales the take under the card in AE, then fill the edges
 - [Branches: hand over at the end](feedback-branch-collect-handover-at-end.md) — collect rules/findings in the branch note, one handover to 2027 at the end
-- [Price cards: AI legal](feedback-price-card-ai-legal.md) — one common line «W materiale wykorzystano animację AI»; agency may still send the old one: check finals (12-30)
-- [Price-card base = KAWA](price-card-base-kawa.md) — KAWA AE project = base; agency card PSD only (own versions were pre-prod); card_zones/still_crop/offer_check/x_block tools
-- [TV safe zones sacred](feedback-tv-safe-zones.md) — nothing crosses the inner safe frame; AI_LEGAL fixed at 960,540; card legal moves up from it
-- [Account switch back-sync](account-switch-back-sync.md) — other Claude account logs in _tools\account_switch.md BACK-SYNC; read it first on return
-- [Frames as in AE](feedback-frames-as-in-ae.md) — give frames as AE shows them (absolute TC frame count, 1392038), not plate indices
-- [Producers 2027](producers-2027.md) — Agnieszka Smolińska, Anna Stachowiak, Mateusz Romanowicz, Weronika Pawłowska: run the process, give comments, send stills to the agency
-- [Seedance: video as reference](feedback-seedance-video-as-reference.md) — edit can't change motion (head turn) → plate as reference video (Jędrzej 12-21), fallback only
-- [Take in the 4K, not the draft](feedback-take-in-final-not-draft.md) — no take_in --draft unasked; finalize job = «Finalize Draft» (draftTaskId)
-- [Plansza: spot background](feedback-plansza-spot-background.md) — «tło jak w spocie» = same world, new angle, product first, actors small and soft
-- [No collage refs](feedback-no-collage-refs-size-in-prompt.md) — pack size fix = regenerate from prompt with % numbers, no collage comp ref (Artem 12-22)
-- [Plansza: pack + card matter](feedback-price-card-pack-and-card-matter.md) — people hidden behind the price card are fine; judge the pack and the card
-- [Misdirected messages](feedback-misdirected-messages.md) — Artem mixes up windows: check a message fits this session; else forward it to the owner and say so
-- [Patch: Artem picks](feedback-patch-artem-picks.md) — flat PSD into AE as one file (not comp); he cuts the patches, I work with them
-- [Plansza colour = spot edit](feedback-plansza-colour-matches-spot.md) — generated stills match the colour of the spot edit (frame of the newest spot mp4 as reference)
-- [Approved pipeline: no unasked tools](feedback-approved-pipeline-no-unasked-tools.md) — peer proposal is not a go; Photoshop tests only at night, never while Artem works there; ps_patch parked until he decides (12-22)
-- [Plansza: pack further, air](feedback-plansza-pack-further-air.md) — pack ~half the frame height, air on all sides, 4K, room for long legal / date / card / extra super; agency scales itself; gouda = good example
-- [Hand holds the pack = store](feedback-hand-holds-pack-in-store.md) — hand-held pack only in store shots, pomidor still is the example; home = on the table / top shot; hand = POV from the bottom edge, never from the side (12-30)
-- [AE: save at once](feedback-ae-save-immediately.md) — a new AE project is saved to its place right after building, no asking
-- [Take shorthand 13-3](feedback-take-shorthand.md) — «13-3» or «13 3» = generation v13, take 3; use it back to him
-- [Plansza: reuse a good composition](feedback-plansza-reuse-good-composition.md) — take a picked still (gouda) as the layout example, describe it in words, rework for our product
-- [File names T1A + output per category](file-names-t1a-output-per-category.md) — RULE 12-23: STILL_/VIDEO_T1A_<KAMP>_<KAT>_<PRODUCT>_Vnn; 01_STYCZEN → T1; output\<KAMP_KAT>\<date>; edits in output\2027\POZOSTALE\_MONTAZE (12-29)
-- [Green-sweater actress: no bag](feedback-swap-green-actress-no-bag.md) — swapping her = remove the crossbody strap and handbag too (Artem 12-23)
-- [Katalog tasks: folder links](feedback-katalog-task-folder-links.md) — done task = folder + file paths in `wynik` (sciezki is hidden at Gotowe)
-- [No generation from a generation](feedback-no-generation-from-generation.md) — still fix = new prompt on the clean plate, never the generated variant as input (12-23)
-- [2027 hands shot work to the branch](feedback-2027-hands-shot-work-to-branch.md) — pack choice, refs, shot idea = the branch, not 2027 (Artem 12-23)
-- [Branches sleep: updates doc](feedback-branches-sleep-updates-doc.md) — no messages to plansza branches; updates go to offers\branch_updates.md, read on waking (12-23)
-- [Plansza video → output + Approved VIDEO for the edit](plansza-video-to-edit-approved.md) — at once, no approval wait; change = new Vnn in output, overwrite the same file in Approved VIDEO (12-23)
-- [Plansza clothes: no outerwear](feedback-plansza-clothes-sweaters.md) — no coats/jackets on people, background and hand sleeve included, as in the spot (Agnieszka + Artem 12-23)
-- [AE: tidy the Project panel](feedback-ae-tidy-project-panel.md) — messy project = sort into folders at once, unasked; panel only, working copy only (12-23)
-- [No patch on moving pack video](feedback-no-patch-on-moving-pack-video.md) — hand-held pack moves → release the clean take, no overlay (Artem 12-23)
-- [Plansza = agency size](feedback-plansza-match-agency-size.md) — spot edit: video scale/position from the agency PSD, never flat 50 % (Artem 12-23)
-- [AE: switch projects on permission](feedback-ae-project-switch-on-permission.md) — work in the open project, ask before opening another; __MASTER = only the final comp (12-23)
-- [Spot comp name = all products](feedback-spot-comp-name-lists-products.md) — __MASTER comp name lists every offer in the spot; from DAIRY on, old ones not renamed (12-23)
-- [No keep-open reminders](feedback-no-keep-open-reminders.md) — work PC and Claude are never switched off; don't remind him (12-23)
-- [Artem away until 12-30](artem-vacation-until-20261230.md) — vacation till Wed 2026-12-30; MONTAGE 2027 takes updates from Fable, things needing his hand wait
-- [Offer AE project names](feedback-offer-ae-project-names.md) — no AP in plansza / spot-edit / shot projects (shots: next free _vNNN); plansza = new vNN on every change, spot = no new version (12-30)
-- [AE: 24 fps = interpret as 25](feedback-ae-24fps-as-25.md) — our imported files only, right after import; shots already in the edit are not touched (Artem 12-30)
-- [DPX = subfolder with comp name](feedback-dpx-subfolder-comp-name.md) — finals frames always in <spot folder>\<comp name>\ (Artem 12-30, rule)
-- [Legal fix = Convert to Editable Text](feedback-legal-convert-to-editable-text.md) — change only the words, keep the style; «Z kartą lub apką» strip = our animated comp (Artem 12-30)
-- [Render only changed frames](feedback-render-only-changed-frames.md) — part of a spot changed = rerender only that visible range of the DPX (Artem 12-30, rule)
-- [Spots: DPX only, no previews](feedback-spots-dpx-only-no-previews.md) — offer spots: we release and fix only DPX; previews = DI on the producers' request (Artem 12-30)
-- [All card stickers animated](feedback-all-card-stickers-animated.md) — static only: legal, date, price-card base with price / %; everything else = our animated version (Artem 12-30, rule)
-- [AI legal ends with a full stop](feedback-ai-legal-full-stop.md) — every new spot; old assembled ones stay; LEGAL_AI.png already has it, the copied text layer does not (Artem 12-30)
-- [WO 2027: no production branches](feedback-wo2027-no-production-branches.md) — offers only; board watcher only `--main wo`, no relaying production comments (Artem 12-30)
+- [Price cards: AI legal](feedback-price-card-ai-legal.md) — one line «W materiale wykorzystano animację AI.»; in spots: first 5 s + planszas + 5 s before the end blur, fade out
+- [Price-card base = KAWA](price-card-base-kawa.md) — KAWA AE project = base; agency card PSD; card_zones/still_crop/offer_check
+- [TV safe zones sacred](feedback-tv-safe-zones.md) — nothing crosses the inner safe frame; AI legal at 960,540
+- [Account switch back-sync](account-switch-back-sync.md) — other account logs in _tools\account_switch.md; read it first on return
+- [Frames as in AE](feedback-frames-as-in-ae.md) — absolute TC frame count as AE shows, not plate indices
+- [Producers 2027](producers-2027.md) — Agnieszka, Anna, Mateusz, Weronika: run the process, send stills to the agency
+- [Seedance: video as reference](feedback-seedance-video-as-reference.md) — edit can't change motion → plate as reference video, fallback only
+- [Take in the 4K, not the draft](feedback-take-in-final-not-draft.md) — no take_in --draft unasked; finalize job = «Finalize Draft»
+- [Plansza: spot background](feedback-plansza-spot-background.md) — same world, new angle, product first, actors small and soft
+- [Plansza: pack + card matter](feedback-price-card-pack-and-card-matter.md) — people hidden behind the card are fine; judge pack and card
+- [Misdirected messages](feedback-misdirected-messages.md) — message doesn't fit this session → forward to the owner, say so
+- [Patch: Artem picks](feedback-patch-artem-picks.md) — flat PSD into AE as one file; he cuts the patches
+- [Plansza colour = spot edit](feedback-plansza-colour-matches-spot.md) — stills match the colour of the newest spot edit
+- [Approved pipeline: no unasked tools](feedback-approved-pipeline-no-unasked-tools.md) — peer proposal is not a go; no Photoshop scripts while he works
+- [Plansza: pack further, air](feedback-plansza-pack-further-air.md) — packs a bit under half the frame height (4K, zoomed in later in AE), LEFT part, lit into the scene, air for legal / card
+- [Hand holds the pack = store](feedback-hand-holds-pack-in-store.md) — hand-held pack only in store shots; hand POV from the bottom edge
+- [AE: save at once](feedback-ae-save-immediately.md) — new AE project saved to its place right after building
+- [Take shorthand 13-3](feedback-take-shorthand.md) — «13-3» = generation v13, take 3
+- [Plansza: reuse a good composition](feedback-plansza-reuse-good-composition.md) — describe a picked still's layout in words, rework for our product
+- [File names T1A + output folders](file-names-t1a-output-per-category.md) — STILL_/VIDEO_T1A_<KAMP>_<KAT>_<PRODUCT>_Vnn; output\<KAMP_KAT>\<date>; 15 Mbps; new day = new folder
+- [Green-sweater actress: no bag](feedback-swap-green-actress-no-bag.md) — swapping her = remove the strap and handbag too
+- [Katalog tasks: folder links](feedback-katalog-task-folder-links.md) — done task = folder + file paths in `wynik`
+- [Still fix = new prompt](feedback-no-generation-from-generation.md) — clean inputs + sizes in %; no generated variant or collage as input
+- [2027 hands shot work to the branch](feedback-2027-hands-shot-work-to-branch.md) — pack choice, refs, shot idea = the branch, not the main
+- [Branches sleep: updates doc](feedback-branches-sleep-updates-doc.md) — no messages to plansza branches; updates in offers\branch_updates.md
+- [Plansza video → output + Approved VIDEO](plansza-video-to-edit-approved.md) — at once; change = new Vnn in output, overwrite in Approved
+- [Plansza clothes: no outerwear](feedback-plansza-clothes-sweaters.md) — no coats/jackets on anyone, as in the spot
+- [AE: tidy the Project panel](feedback-ae-tidy-project-panel.md) — messy project: sort into folders unasked, working copy only
+- [No patch on moving pack video](feedback-no-patch-on-moving-pack-video.md) — hand-held pack moves → release the clean take, no overlay
+- [Plansza = agency size](feedback-plansza-match-agency-size.md) — video scale/position from the agency PSD, never flat 50 %
+- [AE: opening another project](feedback-ae-project-switch-on-permission.md) — saved / nothing open + free slot = open yours, no question (12-31); dirty project in work = ask
+- [Spot comp name = all products](feedback-spot-comp-name-lists-products.md) — __MASTER comp name lists every offer in the spot
+- [AE project names + versions](feedback-offer-ae-project-names.md) — no AP; plansza = new vNN per change; spot = one version, overwrite
+- [AE: 24 fps = interpret as 25](feedback-ae-24fps-as-25.md) — our imported files only; shots already in the edit untouched
+- [DPX = subfolder with comp name](feedback-dpx-subfolder-comp-name.md) — finals frames in <spot folder>\<comp name>\
+- [Legal fix = Convert to Editable Text](feedback-legal-convert-to-editable-text.md) — change only the words, keep the style
+- [Render only changed frames](feedback-render-only-changed-frames.md) — part of a spot changed = rerender only that DPX range
+- [Spots: DPX only, no previews](feedback-spots-dpx-only-no-previews.md) — offer spots: only DPX; previews = DI on producers' request
+- [All card stickers animated](feedback-all-card-stickers-animated.md) — static only legal, date, price base; the rest = our animated version
+- [WO 2027: no production branches](feedback-wo2027-no-production-branches.md) — offers only; watcher `--main wo`
+- [«вибране» = Darya's WYBRANE](wybrane-means-darya-folder.md) — client\MOJA_MA\20261217_packshoty_wybrane_Darya\WYBRANE, POV hand packs as composition examples
+- [New change = new node version](feedback-new-node-version-per-change.md) — never edit a node already reported ready
+- [Label patches after agency OK](feedback-label-patches-after-agency-ok.md) — plansza still to output unpatched; patch after acceptance
+- [Released versions start at V01](feedback-released-versions-start-at-01.md) — only releases count, generated takes do not
+- [Plansza packs not flat](feedback-plansza-packs-not-flat.md) — the generation = a beautiful ad picture, pack lit as a real object; labels patched later
+- [One run block](feedback-one-run-block.md) — copy + delete for Artem = one command, delete only after an MD5 match
+- [Correction folder by time](feedback-correction-folder-by-time.md) — Teams link → client\<cat>\<date>_CENOWKI\<HHMM>, path to him, unzip after; colleagues' layouts: card only
+- [Card entry: MOJA MA at once, WIĘCEJ dissolve](feedback-card-entry-moja-ma-wiecej.md) — price card in spots: no fade in MOJA MA, dissolve in WIĘCEJ
+- [Shelf with many packs: KONSERWY V02](plansza-shelf-many-packs-example.md) — Piotr praised it; full lit shelf, mixed products, heroes in front left
+- [Meat on a board, not packaged](feedback-meat-on-board-not-packaged.md) — «mega paka» / «pakowany próżniowo» = card text, not the look, unless told otherwise

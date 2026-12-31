@@ -20,3 +20,12 @@ metadata:
 **Links (Artem 12-21):** «посилання на папку завжди давай синьою доріжкою» — every folder or file I point him at is a clickable markdown link with the FULL path (he right-clicks → show in Explorer), e.g. [D:\Biedr\_tools\offers](D:\Biedr\_tools\offers). Also in cards\price_card_shot.md Hard rules.
 
 **Слово «планша» (Artem 2026-12-23):** однина «планша», множина «планші», родовий множини «планш» (не «плансз», не «плансзи»).
+
+**Paths as clickable links (merged, Artem 2026-12-21):**
+When pointing Artem at a folder or file, give it as a clickable markdown link with the full path, e.g. `[pomidor_sliwkowy](X:\...\pomidor_sliwkowy)`, not as a plain code span or text.
+
+**Why:** Artem (12-21): «посилання на папку завжди давай синьою доріжкою, щоб я міг відкрити правою кнопкою і показати в експлорері». Plain paths cannot be opened in Explorer from the chat.
+
+**How to apply:** every folder/file mention in a reply to him (outputs, genai, art_direction, blocks) is a link; PowerShell commands to run stay in fenced blocks. Written into `D:\Biedr\_tools\cards\price_card_shot.md` (section Hard rules, language line). See [[feedback-chat-style]].
+
+**Messages he will send himself (Artem 2026-12-31):** «і повідомлення пиши завжди в моєму стилі». Any text for colleagues or clients goes through the skill `my-writing-style:my-writing-style`: lowercase start, short separate lines, no final full stop, no bullets or bold, also in Polish. And answer exactly what was asked: Artur's «czy wszystkie plansze mają pobrane wizki» = only whether the links in the table are downloaded.

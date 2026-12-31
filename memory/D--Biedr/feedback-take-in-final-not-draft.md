@@ -12,4 +12,4 @@ Artem 2026-12-21 (A016C021): «а ти чого затягнув драфт а �
 
 **Why:** Flow names the finalize job «Finalize Draft» (sourceName), not after the gen node; it links to the draft only via `plan.context.draftTaskId` = the draft job's `requestId`. A grep for the node name in `jobs\*\job.json` misses it. take_in.py finds it by itself.
 
-**How to apply:** run `take_in.py <node>` without `--draft` (it picks the finalize when one exists; dry-run shows «Finalized draft: using …»). Use `--draft` only when Artem asks for the draft. When listing takes, also check «Finalize Draft» jobs. See [[feedback-ae-take-import-checklist]], [[feedback-check-flow-jobs-first]].
+**How to apply:** run `take_in.py <node>` without `--draft` (it picks the finalize when one exists; dry-run shows «Finalized draft: using …»). Use `--draft` only when Artem asks for the draft. When listing takes, also check «Finalize Draft» jobs. See [[feedback-ae-take-import-checklist]], [[orkan-flow-app]].

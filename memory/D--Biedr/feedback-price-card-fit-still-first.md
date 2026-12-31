@@ -25,3 +25,5 @@ Order for price-card shots: generate the still → put it under the price card i
 **Leave a reserve: the pack a bit SMALLER than the zone limits allow** (Artem 12-22: «всеодно треба робити запас і робити візки трохи меншими, щоб потім скейлити їх в афтері»): the zones are the maximum, not the target; the final size is set by scaling in AE (4K still in a 1920 comp). Keep free room around the pack too, so nothing gets cut when scaled.
 
 **AE project names (Artem 2026-12-22):** week code + product name + number, no suffixes such as `_fit`: `W01_kielbasa_zywiecka_v001.aep`.
+
+**Always, unasked (Artem 2026-12-31):** «коли кидаємо стілку в ае - приміряємо ценувку»: a still in AE = still + price card over it, never the bare still.

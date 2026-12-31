@@ -18,6 +18,6 @@ What a price-card shot gets (pre-production test pipeline):
 - `…_WHITE`: the same white text in the same column layout, no glass (NOT Pavel's horizontal white layout; Artem picked ours).
 - In both new versions the **date sticker is white** (copy of the card's `data` precomp: Fill white on the plate, Fill #898989 on the text); ACTUAL keeps the original date.
 - Do NOT edit the agency PSD text by script (smart-object text overflows / breaks layout; Artem sets text himself); restyle in AE instead.
-- Output: product subfolder in the date folder, full names = comp names (see [[output-folders-2027]]).
+- Output: product subfolder in the date folder, full names = comp names (see [[file-names-t1a-output-per-category]]).
 
 Related: [[feedback-price-card-fit-still-first]], [[feedback-price-card-ai-legal]], [[feedback-price-card-legal-readable]], [[feedback-price-card-static-camera]], [[feedback-psd-import-retain-layer-sizes]].
