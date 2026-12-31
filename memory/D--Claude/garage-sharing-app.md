@@ -94,3 +94,4 @@ Released 2026-11-03 (user said "коміть і публікуй"): feedback bat
 
 - 2026-12-29 RELEASED (user: "Так, публікуй"): admin sees account e-mails (RPC admin_emails, admin only) and the inbox is split into current and folded settled messages. Site deployment 7aa56b29 (previous 902c202a), bundle index-DagQiNSJ.js, 13 migrations, tag `live-before-admin-emails`.
 - 2026-12-29 RELEASED (user: "так, деплой"): snow and fireworks no longer stretch after the app was in the background (`FxCanvas` checks its size every frame). Site 717b1af2, bundle index-AL35F6on.js, rollback tag `live-before-snow-resize` / 7aa56b29. Not yet confirmed on a real iPhone.
+- 2026-12-31 RELEASED (user: "Так, публікуй"): a neighbour who has a spot must say in a spot request whether it replaces the old one or is an extra one (his request: he could not tell). Migration claim_wish, notify v10, site 41f0bbf2, bundle index-B4wF-cvZ.js, rollback tag `live-before-claim-wish` / 717b1af2.
